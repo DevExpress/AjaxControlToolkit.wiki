@@ -57,7 +57,7 @@ To reduce the number of dependencies, we have moved Html Sanitizer out to an ext
 For security concerns, we recommend that you always use Html Editor together with Html Sanitizer.
 
 ### Reporting Issues
-If you have any questions regarding upgrading your projects then open a ticket in the [[Issue Tracker]].
+If you have any questions regarding upgrading your projects then open a ticket in the [Issue Tracker](https://github.com/DevExpress/AjaxControlToolkit/issues).
 
 ### ToolkitScriptManager Removed in v15.1, Use ScriptManager
 
