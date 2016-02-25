@@ -4,7 +4,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 
 ## Installation
 * [[Step-by-Step Installation Guide]]
-* [[Upgrade your project to AjaxControlToolkit v16.1]]
+* [[Upgrading from v7.x and below]]
 * [[Uninstalling the AJAX Control Toolkit]]
 * [[Troubleshooting Installer Issues]]
 
