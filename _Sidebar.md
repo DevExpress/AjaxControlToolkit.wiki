@@ -2,7 +2,7 @@
 
 ### Installation
 * [[Step-by-Step Installation Guide]]
-* [[Upgrade your project to AjaxControlToolkit v16.1]]
+* [[Upgrading from v7.x and below]]
 * [[Uninstalling the AJAX Control Toolkit]]
 * [[Troubleshooting Installer Issues]]
 
