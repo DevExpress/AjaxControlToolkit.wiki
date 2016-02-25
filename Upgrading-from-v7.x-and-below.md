@@ -12,7 +12,7 @@ To install the ASP.NET AJAX Control Toolkit go to the [Download page]( 	https://
 If you use the fully-qualified name for the ASP.NET AJAX Control Toolkit assembly, then please ensure that all occurrences are updated (this includes references in web.config and @Register directives in the ASPX markup).
 
 ## 2 - Replace ToolkitScriptManager with ScriptManager
-The ToolkitScriptManager has been removed in v15.1. Please use the standard ScriptManager control. It should be sufficient to change the tag name in the markup from <yourTagPrefix>:ToolkitScriptManager -> asp:ScriptManager. If you find any issues, then [please report them here](https://go.devexpress.com/AjaxControlToolkit_Web_Report_Issue.aspx).
+The ToolkitScriptManager has been removed in v15.1. Please use the standard ScriptManager control. It should be sufficient to change the tag name in the markup from <yourTagPrefix>:ToolkitScriptManager -> asp:ScriptManager. If you find any issues, then [please report them here](https://github.com/DevExpress/AjaxControlToolkit/issues).
 
 Refer to the "[ToolkitScriptManager Removed in v15.1, Use ScriptManager](#toolkitscriptmanager-removed-in-v151-use-scriptmanager)" section for details.
 
