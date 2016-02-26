@@ -2,7 +2,8 @@
 
 ## 0 - Remove previous version
 
-Make sure your have removed previous versions before installing ASP.NET AJAX Control Toolkit v15.1 and above:
+Make sure your have removed previous versions before installing ASP.NET AJAX Control Toolkit v16.1:
+
 1. If you have added the toolkit to Toolbox via the “Choose items...” dialog, remove an assembly reference and reset your toolbox.
 1. If you have added the toolkit via the NuGet package manager, simply uninstall the package from the solution.
 
