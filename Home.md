@@ -19,7 +19,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 
 ## Visual Studio support
 
-|  | VS Extension (run the [the installer](https://go.devexpress.com/AjaxControlToolkit_CodePlex_DevExpressPage.aspx)) | NuGet package|
+|  | VS Extension (run the [the installer](https://go.devexpress.com/AjaxControlToolkit_GitHub_DevExpressPage.aspx)) | NuGet package|
 | --- | --- | --- |
 | Versions  | 2010 and higher | 2010 and higher |
 | Editions | Community, Professional, Premium, Ultimate (Enterprise) | Express, Community, Professional, Premium, Ultimate (Enterprise) |

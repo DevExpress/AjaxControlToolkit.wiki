@@ -8,7 +8,7 @@ Make sure your have removed previous versions before installing ASP.NET AJAX Con
 1. If you have added the toolkit via the NuGet package manager, simply uninstall the package from the solution.
 
 ## 1 - Install
-To install the ASP.NET AJAX Control Toolkit go to the [Download page]( 	https://go.devexpress.com/AjaxControlToolkit_CodePlex_DevExpressPage.aspx) and get the new Installer (created by [DevExpress](http://devexpress.com)). 
+To install the ASP.NET AJAX Control Toolkit go to the [Download page]( 	https://go.devexpress.com/AjaxControlToolkit_GitHub_DevExpressPage.aspx) and get the new Installer (created by [DevExpress](http://devexpress.com)). 
 
 If you use the fully-qualified name for the ASP.NET AJAX Control Toolkit assembly, then please ensure that all occurrences are updated (this includes references in web.config and @Register directives in the ASPX markup).
 
