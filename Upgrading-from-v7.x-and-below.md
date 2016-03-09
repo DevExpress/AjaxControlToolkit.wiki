@@ -45,7 +45,7 @@ Note: if you use named [Control Bundles](http://stephenwalther.com/archive/2013/
 
 "~/Scripts/AjaxControlToolkit/\<**ControlBundleName**\>Bundle".
 
-## 5 - Html Editor extender
+## 5 - Html Editor
 
 The following namespaces have been renamed so please update your code accordingly:
 
