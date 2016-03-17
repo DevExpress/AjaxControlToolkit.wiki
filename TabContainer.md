@@ -15,7 +15,7 @@
 | ActiveTabIndex |  The first tab to show <br> |
 | ActiveTabIndexForClient |  The first tab to show <br>_**Remarks:**_ _For the client side_ |
 | AutoPostBack |  Make an auto postback from JavaScript when a tab index changes <br> |
-| CssClass |  The CSS class override used to define custom look and feel for tabs <br>_**Remarks:**_ _See the Tabs Theming section for more details_ |
+| CssTheme |  Gets or sets a CSS theme predefined in a CSS file <br> |
 | Height |  Height of a tab body (does not include TabPanel headers) <br> |
 | OnClientActiveTabChanged |  Fires on the client side when a tab is changed <br> |
 | OnDemand |  Determines whether or not to render/load precise tabs on demand or all tabs on page load <br> |
