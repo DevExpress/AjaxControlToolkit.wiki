@@ -45,6 +45,7 @@ Controls:
 * [[BarChart]]
 * [[BubbleChart]]
 * [[ComboBox]]
+* [[Editor]] (deprecated)
 * [[Gravatar]]
 * [[LineChart]]
 * [[NoBot]]
