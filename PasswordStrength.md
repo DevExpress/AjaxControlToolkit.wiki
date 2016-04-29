@@ -1,6 +1,5 @@
 
 
-
 # PasswordStrength ([demo](http://ajaxcontroltoolkit.devexpress.com/PasswordStrength/PasswordStrength.aspx))
 
  PasswordStrength is an ASP.NET AJAX extender that can be attached to an ASP.NET TextBox control used for the entry of passwords. The PasswordStrength extender shows the strength of the password in the TextBox and updates itself as a user types the password. 

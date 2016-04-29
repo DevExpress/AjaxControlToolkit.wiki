@@ -1,6 +1,5 @@
 
 
-
 # BalloonPopupExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/BalloonPopup/BalloonPopup.aspx))
 
  The BalloonPopupExtender control displays a popup which can contain any content. 

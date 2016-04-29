@@ -1,6 +1,5 @@
 
 
-
 # MultiHandleSliderExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/MultiHandleSlider/MultiHandleSlider.aspx))
 
  The MultiHandleSlider extender provides a feature-rich extension to a regular asp:Textbox control. It allows you to choose a single value or multiple values in a range through a graphical slider interface. It supports one handle, dual handles, or any number of handles bound to values of the asp:TextBox or asp:Label controls. It also provides options for read-only access, custom graphic styling, hover and drag handle styles, as well as the mouse and keyboard support for accessibility. 
@@ -12,6 +11,7 @@
 | Name | Description |
 | --- | --- |
 | BoundControlID |  ID of a control to use for a single handle <br>_**Remarks:**_ _Only used as a backward-compatibility feature for users that wish to upgrade their existing controls. The server control should be a TextBox or Label control_ |
+| ClientMultiHandleSliderTargets |  The list of controls used to bind slider handle values. These should be Label or TextBox controls <br> |
 | CssClass |  A master style to apply to slider graphical elements <br> |
 | Decimals |  The number of decimal digits in a single slider's value <br>_**Remarks:**_ _0 means an integer value. Only used as a backward-compatibility feature for users wishing to upgrade their existing controls_ |
 | EnableHandleAnimation |  Determines if the slider handles display of an animation effect when the position is changed <br> |

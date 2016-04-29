@@ -1,6 +1,5 @@
 
 
-
 # TabContainer ([demo](http://ajaxcontroltoolkit.devexpress.com/Tabs/Tabs.aspx))
 
  TabContainer is an ASP.NET AJAX Control, which creates a set of tabs that can be used to organize page content. TabContainer is a host for a number of TabPanel controls. 

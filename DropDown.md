@@ -1,6 +1,5 @@
 
 
-
 # DropDownExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DropDown/DropDown.aspx))
 
  DropDown is an ASP.NET AJAX extender that can be attached almost to any ASP.NET control to provide a SharePoint-style drop-down menu. 

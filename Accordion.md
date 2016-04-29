@@ -1,6 +1,5 @@
 
 
-
 # Accordion ([demo](http://ajaxcontroltoolkit.devexpress.com/Accordion/Accordion.aspx))
 
  The Accordion control represents a series of panes that can be viewed one at a time. The control is used to create "strongly typed" access to the AccordionBehavior. Its major purpose is to structure the content in a way that the AccordionBehavior can understand it. 

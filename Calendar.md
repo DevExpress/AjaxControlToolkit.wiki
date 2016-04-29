@@ -1,6 +1,5 @@
 
 
-
 # CalendarExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/Calendar/Calendar.aspx))
 
  The Calendar control extender can be attached to any ASP.NET TextBox control. It provides client-side date-picking functionality with a customizable date format and UI in a popup control. 

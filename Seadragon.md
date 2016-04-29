@@ -1,6 +1,5 @@
 
 
-
 # Seadragon ([demo](http://ajaxcontroltoolkit.devexpress.com/Seadragon/Seadragon.aspx))
 
  The SeaDragon control can be used for viewing images in an interactive manner. Use the mouse to pan and zoom around an image. 
@@ -12,7 +11,7 @@
 | Name | Description |
 | --- | --- |
 | AlwaysBlend |  Determines whether or not tiles should always blend in and out, not just when they're first loaded. Default is false <br> |
-| AnimationTime |  The amount of time in seconds during which animations should last. Default is \1\.5 <br> |
+| AnimationTime |  The amount of time in seconds during which animations should last. Default is 1.5 <br> |
 | AutoHideControls |  Determines whether or not controls should be automatically hidden when the user mover the mouse away from the viewer and the image has stopped animating. Default is true <br> |
 | BlendTime |  The amount of time in seconds when new tiles' blend changes from transparent to opaque. Default is 0.5 <br> |
 | clickDistThreshold |  The maximum number of pixels the mouse can move between a mousedown and mouseup for an action to be considered as a quick click. Default is 5 <br> |
@@ -55,7 +54,7 @@
 | Name | Description |
 | --- | --- |
 | [alwaysBlend](#alwaysblend) |  Determines whether or not tiles should always blend in and out, not just when they're first loaded. Default is false <br> |
-| [animationTime](#animationtime) |  The amount of time in seconds that animations should last. Default is \1\.5 <br> |
+| [animationTime](#animationtime) |  The amount of time in seconds that animations should last. Default is 1.5 <br> |
 | [autoHideControls](#autohidecontrols) |  Determines whether or not controls should be automatically hidden when a user moves the mouse away from the viewer and the image has stopped animating. Default is true <br> |
 | [blendTime](#blendtime) |  The amount of time in seconds that new tiles take to blend from transparent to opaque. Default is 0.5 <br> |
 | [clickDistThreshold](#clickdistthreshold) |  Maximum number of pixels the mouse can move between a mousedown and mouseup fo an action to be considered as a quick click. Default is 5 <br> |
@@ -116,7 +115,7 @@ _Getter name:_ get_debugMode()<br>_Setter name:_ set_debugMode(value)
 
 ### animationTime
 
- The amount of time in seconds that animations should last. Default is \1\.5 
+ The amount of time in seconds that animations should last. Default is 1.5 
 
 _Getter name:_ get_animationTime()<br>_Setter name:_ set_animationTime(value)
 

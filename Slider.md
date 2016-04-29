@@ -1,6 +1,5 @@
 
 
-
 # SliderExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/Slider/Slider.aspx))
 
  The Slider extender allows upgrading an asp:TextBox to a graphical slider that allows a user to choose a numeric value from a finite range. 

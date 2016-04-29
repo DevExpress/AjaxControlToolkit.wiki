@@ -1,6 +1,5 @@
 
 
-
 # Rating ([demo](http://ajaxcontroltoolkit.devexpress.com/Rating/Rating.aspx))
 
  The Rating control provides intuitive rating experience that allows users to select the number of stars that represents their rating 
@@ -18,6 +17,7 @@
 | FilledStarCssClass |  A CSS class for a star in filled mode <br> |
 | ID |  Rating control ID <br> |
 | MaxRating |  Maximum rating value <br> |
+| RatingAlign |  Alignment of the stars (Vertical or Horizontal) <br> |
 | RatingDirection |  Orientation of stars (LeftToRightTopToBottom or RightToLeftBottomToTop) <br> |
 | ReadOnly |  Whether or not the rating can be changed <br> |
 | StarCssClass |  A CSS class for a visible star <br> |

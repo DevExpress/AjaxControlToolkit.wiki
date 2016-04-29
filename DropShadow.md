@@ -1,6 +1,5 @@
 
 
-
 # DropShadowExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DropShadow/DropShadow.aspx))
 
  DropShadow is an extender that applies drop shadow to an ASP.NET Panel control. 

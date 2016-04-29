@@ -1,6 +1,5 @@
 
 
-
 # SlideShowExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/SlideShow/SlideShow.aspx))
 
  SlideShow is an extender that targets image controls and dynamically shows each image for a certain amount of time. 

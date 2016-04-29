@@ -1,6 +1,5 @@
 
 
-
 # AjaxFileUpload ([demo](http://ajaxcontroltoolkit.devexpress.com/AjaxFileUpload/AjaxFileUpload.aspx))
 
  AjaxFileUpload is an ASP.NET AJAX Control that allows you to asynchronously upload files to the server. 
@@ -12,9 +11,11 @@
 | Name | Description |
 | --- | --- |
 | AllowedFileTypes |  A comma-separated list of allowed file extensions. The default is an empty string. <br> |
+| AutoStartUpload |  Whether or not automatically start upload files after drag/drop or select in file dialog. The default is false <br> |
 | ChunkSize |  The size of a chunk used by HTML5 to upload large files in bytes. The default is 4096. <br> |
 | ClearFileListAfterUpload |  Whether or not to hide file upload list container after the uploading finished <br> |
 | IsInFileUploadPostBack |  This will be true when a postback will be performed from the control. This can be used to avoid execution of unnecessary code during a partial postback. The default is false. <br> |
+| MaxFileSize |  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. The default is 0. <br> |
 | MaximumNumberOfFiles |  A maximum number of files in an upload queue. The default is 10. <br> |
 | Mode |  How AjaxFileUpload displays a progress bar. The default is Auto. <br> |
 | OnClientUploadComplete |  The name of a JavaScript function executed on the client side after a file is uploaded successfully. <br> |
@@ -47,8 +48,10 @@
 | Name | Description |
 | --- | --- |
 | [allowedFileTypes](#allowedfiletypes) |  A comma-separated list of allowed file extensions. <br> |
+| [autoStartUpload](#autostartupload) |  Whether or not automatically start upload files after drag/drop or select in file dialog. The default is false <br> |
 | [chunkSize](#chunksize) |  The size of a chunk used by HTML5 to upload a large file in bytes. <br> |
 | [clearQueueContainerAfterUpload](#clearqueuecontainerafterupload) |  Whether or not to hide the file upload list container after uploading finished <br> |
+| [maxFileSize](#maxfilesize) |  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. <br> |
 | [maximumNumberOfFiles](#maximumnumberoffiles) |  A maximum number of files in an upload queue. Default value is 10. <br> |
 | [mode](#mode) |  How AjaxFileUpload displays a progress bar. <br> |
 | [postBackUrl](#postbackurl) |  A url of the page where the control is located. <br> |
@@ -65,9 +68,11 @@
 | [attachEvents(elements)](#attacheventselements) |  Attaches the click event hanlder to an upload button. <br> |
 | [cancelUpload()](#cancelupload) |  Cancels upload process. <br> |
 | [confirmFileIsInvalid(fileItem)](#confirmfileisinvalidfileitem) |  Sends alert to a user that the file type is not acceptable. The processor uses this method after validation. <br> |
+| [confirmFileIsTooLarge(fileItem)](#confirmfileistoolargefileitem) |  Sends alert to a user that the file size is too large. The processor uses this method after validation. <br> |
 | [done()](#done) |  Call this method when all files has been uploaded. This method will reset states of the control. <br> |
 | [doneAndUploadNextFile(fileItem)](#doneanduploadnextfilefileitem) |  Marks fileItem as uploaded, and uploads the next file in a queue. <br> |
 | [enableControls(enable)](#enablecontrolsenable) |  If set to true, it will set the control state to enabled (ready to upload), otherwise the control will be disabled and the button state turns to the Cancel button. <br> |
+| [fileSizeExceeded(fileSize)](#filesizeexceededfilesize) |  Checks if the file size is larger than the upload size limit. <br> |
 | [fileTypeIsValid(fileType)](#filetypeisvalidfiletype) |  Checks whether the file type is allowed to be uploaded by checking it against the AlowedFileTypes property. <br> |
 | [getCurrentFileItem()](#getcurrentfileitem) |  Gets a file item based on the current file id. <br> |
 | [getFileItem(id)](#getfileitemid) |  Get file in upload queue by ID <br> |
@@ -78,6 +83,7 @@
 | [setFileStatus(fileItem, fileStatusText, text)](#setfilestatusfileitem-filestatustext-text) |  Sets file item status text. <br> |
 | [setPercent(percent)](#setpercentpercent) |  Sets upload percentage. <br> |
 | [setStatusMessage(msg)](#setstatusmessagemsg) |  Sets a message in a status bar. <br> |
+| [startUpload()](#startupload) |  Manually starts upload process <br> |
 
 
 ## Client events
@@ -103,6 +109,12 @@ _Getter name:_ get_postBackUrl()<br>_Setter name:_ set_postBackUrl(value)
  How AjaxFileUpload displays a progress bar. 
 
 _Getter name:_ get_mode()<br>_Setter name:_ set_mode(value)
+
+### autoStartUpload
+
+ Whether or not automatically start upload files after drag/drop or select in file dialog. The default is false 
+
+_Getter name:_ get_autoStartUpload()<br>_Setter name:_ set_autoStartUpload(value)
 
 ### serverPollingSupport
 
@@ -139,6 +151,12 @@ _Getter name:_ get_chunkSize()<br>_Setter name:_ set_chunkSize(value)
  Whether or not to use absolute path for AjaxFileUploadHandler 
 
 _Getter name:_ get_useAbsoluteHandlerPath()<br>_Setter name:_ set_useAbsoluteHandlerPath(value)
+
+### maxFileSize
+
+ The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. 
+
+_Getter name:_ get_maxFileSize()<br>_Setter name:_ set_maxFileSize(value)
 
 ### clearQueueContainerAfterUpload
 
@@ -182,6 +200,10 @@ _Params:_
     * _Type:_ Object
     * _Description:_ Collection of AjaxFileUpload visual elements
 
+
+### startUpload()
+
+ Manually starts upload process 
 
 ### enableControls(enable)
 
@@ -231,6 +253,17 @@ _Params:_
     * _Description:_ File extension
 
 
+### fileSizeExceeded(fileSize)
+
+ Checks if the file size is larger than the upload size limit. 
+
+_Params:_
+
+* **fileSize**
+    * _Type:_ Number
+    * _Description:_ File size in bytes
+
+
 ### confirmFileIsInvalid(fileItem)
 
  Sends alert to a user that the file type is not acceptable. The processor uses this method after validation. 
@@ -239,7 +272,18 @@ _Params:_
 
 * **fileItem**
     * _Type:_ Object
-    * _Description:_ File trying to be added to queue
+    * _Description:_ A file attempting to be added to the upload queue.
+
+
+### confirmFileIsTooLarge(fileItem)
+
+ Sends alert to a user that the file size is too large. The processor uses this method after validation. 
+
+_Params:_
+
+* **fileItem**
+    * _Type:_ Object
+    * _Description:_ A file attempting to be added to the upload queue.
 
 
 ### doneAndUploadNextFile(fileItem)

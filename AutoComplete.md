@@ -1,6 +1,5 @@
 
 
-
 # AutoCompleteExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/AutoComplete/AutoComplete.aspx))
 
  AutoComplete extends any ASP.NET TextBox control. It associates that control with a popup panel to display words that begin with the prefix that is entered into the text box. 

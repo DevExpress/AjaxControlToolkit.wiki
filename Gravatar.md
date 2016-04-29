@@ -1,6 +1,5 @@
 
 
-
 # Gravatar ([demo](http://ajaxcontroltoolkit.devexpress.com/Gravatar/Gravatar.aspx))
 
  The Gravatar control is an ASP.NET AJAX Control Toolkit control that enables you to use gravatar images on your web forms. Gravatar is a Globally Recognized Avatar provided by Gravatar.com. 

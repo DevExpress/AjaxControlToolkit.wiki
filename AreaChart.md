@@ -1,6 +1,5 @@
 
 
-
 # AreaChart ([demo](http://ajaxcontroltoolkit.devexpress.com/AreaChart/AreaChart.aspx))
 
  The AreaChart control allows rendering an area chart from one or more series of values. 

@@ -1,6 +1,5 @@
 
 
-
 # ListSearchExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/ListSearch/ListSearch.aspx))
 
  ListSearchExtender lets you search for items in the ListBox or DropDownList by typing. The extender performs an incremental search within the ListBox based on what has been typed so far. The prompt message that is displayed when you click the list can be customized along with its CSS class and position. 

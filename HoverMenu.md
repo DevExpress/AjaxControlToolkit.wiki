@@ -1,6 +1,5 @@
 
 
-
 # HoverMenuExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/HoverMenu/HoverMenu.aspx))
 
  HoverMenu is an ASP.NET AJAX Control Toolkit extender that can be attached to any ASP.NET WebControl and associates that control with a popup panel to display additional content. 
@@ -13,6 +12,7 @@
 | --- | --- |
 | HoverCssClass |  A CSS class to apply to the target when the hover menu popup is visible <br> |
 | HoverDelay |  Time in milliseconds before the popup is displayed after hovering over the target control. <br>_**Remarks:**_ _Default is 0._ |
+| OffsetX |  The number of pixels to offset the popup from its default position as specified by PopupPosition. Default is 0 <br> |
 | OffsetY |  The number of pixels to offset the popup from its default position as specified by PopupPosition. Default is 0 <br> |
 | OnHide |  OnHide animation will be played each time the hover menu is hidden. <br> |
 | OnShow |  OnShow animation will be played each time the hover menu is displayed. <br>_**Remarks:**_ _The hover menu will be positioned correctly but hidden. Animation can be used to display the hover menu with other visual effects._ |

@@ -1,6 +1,5 @@
 
 
-
 # ColorPickerExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/ColorPicker/ColorPicker.aspx))
 
  The ColorPicker extender allows you to display a popup color picker when focus is moved to an input element. You can attach the ColorPicker extender to any ASP.NET TextBox control. 

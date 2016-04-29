@@ -1,6 +1,5 @@
 
 
-
 # HtmlEditorExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/HtmlEditorExtender/HtmlEditorExtender.aspx))
 
  HtmlEditorExtender extends to a textbox and creates and renders an editable div instead of a targeted textbox 

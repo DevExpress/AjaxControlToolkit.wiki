@@ -1,6 +1,5 @@
 
 
-
 # DynamicPopulateExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DynamicPopulate/DynamicPopulate.aspx))
 
  DynamicPopulate is an extender that replaces the control content with the result of the Web service or a page method call. 

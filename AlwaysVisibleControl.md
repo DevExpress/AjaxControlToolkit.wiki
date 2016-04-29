@@ -1,6 +1,5 @@
 
 
-
 # AlwaysVisibleControlExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/AlwaysVisibleControl/AlwaysVisibleControl.aspx))
 
  An extender used to add constant visibility to an ASP.NET control. The control that is extended then always moves to a fixed position in the page regardless of how the body is resized or scrolled. 

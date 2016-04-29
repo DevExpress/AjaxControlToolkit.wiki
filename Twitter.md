@@ -1,6 +1,5 @@
 
 
-
 # Twitter ([demo](http://ajaxcontroltoolkit.devexpress.com/Twitter/Twitter.aspx))
 
  Displays tweets from Twitter.com. Supports the Profile mode for showing tweets for a particular user and the Search mode for showing tweets that match a search string. 
