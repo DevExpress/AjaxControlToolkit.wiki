@@ -84,6 +84,7 @@
 | [setPercent(percent)](#setpercentpercent) |  Sets upload percentage. <br> |
 | [setStatusMessage(msg)](#setstatusmessagemsg) |  Sets a message in a status bar. <br> |
 | [startUpload()](#startupload) |  Manually starts upload process <br> |
+| [validateFiles(files)](#validatefilesfiles) |  Validates files in queue before uploading. Returns true if validation is passed, otherwise false <br> |
 
 
 ## Client events
@@ -199,6 +200,17 @@ _Params:_
 * **elements**
     * _Type:_ Object
     * _Description:_ Collection of AjaxFileUpload visual elements
+
+
+### validateFiles(files)
+
+ Validates files in queue before uploading. Returns true if validation is passed, otherwise false 
+
+_Params:_
+
+* **files**
+    * _Type:_ Object
+    * _Description:_ An array of files in the upload queue
 
 
 ### startUpload()
