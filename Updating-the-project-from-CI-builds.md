@@ -1,6 +1,6 @@
 The AJAX Control Toolkit uses [AppVeyor continuous integration system](http://ci.appveyor.com). Every time a new commit is pushed to the repository, automated tests are run and in case of success 4 archives are generated:
 * **AjaxControlToolkit**-build-_xxx_.zip
-* **AjaxControlToolkit.HtmlEditor.Sanitizer*-build-_xxx_.zip
+* **AjaxControlToolkit.HtmlEditor.Sanitizer**-build-_xxx_.zip
 * **AjaxControlToolkit.StaticResources**-build-_xxx_.zip
 * **AjaxControlToolkit.SampleSite**-build-_xxx_.zip
 
