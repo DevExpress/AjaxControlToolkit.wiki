@@ -11,7 +11,7 @@
 * [[Creating a custom localization]]
 * [[Creating a custom control]]
 
-### Reference
+### Reference [v16.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/16.1.1)
 
 Controls:
 * [[Accordion]]
