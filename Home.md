@@ -7,6 +7,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 * [[Upgrading from v7.x and below]]
 * [[Uninstalling the AJAX Control Toolkit]]
 * [[Troubleshooting Installer Issues]]
+* [[Updating the Project from CI Builds]]
 
 ## Tuning and Extensibility
 * [[How to use bundling and CDN]]
