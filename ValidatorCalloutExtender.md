@@ -1,6 +1,4 @@
-
-
-# ValidatorCalloutExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/ValidatorCallout/ValidatorCallout.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/ValidatorCallout/ValidatorCallout.aspx)
 
  ValidatorCallout is an ASP.NET AJAX extender that enhances the functionality of existing ASP.NET validators. 
 

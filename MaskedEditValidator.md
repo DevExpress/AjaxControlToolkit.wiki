@@ -1,6 +1,4 @@
-
-
-# MaskedEditValidator ([demo](http://ajaxcontroltoolkit.devexpress.com/MaskedEdit/MaskedEdit.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/MaskedEdit/MaskedEdit.aspx)
 
  MaskedEditValidator is a custom validator that attaches to the MaskedEdit extender and associates the TextBox and verifies that the input text matches the pattern specified in the MaskedEdit extender. Once associated with a validation group, server- and client-side validation can be performed and used to display messages. 
 
@@ -26,3 +24,4 @@
 | MinimumValueMessage |  A message displayed when the minimum value is exceeded and the TextBox has focus <br> |
 | TooltipMessage |  A message displayed when the TextBox has focus with an empty value <br> |
 | ValidationExpression |  A regular expression used to validate the input <br> |
+

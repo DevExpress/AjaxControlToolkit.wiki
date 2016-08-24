@@ -1,6 +1,4 @@
-
-
-# BubbleChart ([demo](http://ajaxcontroltoolkit.devexpress.com/BubbleChart/BubbleChart.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/BubbleChart/BubbleChart.aspx)
 
  The BubbleChart control enables you to render a bubble chart from one or more series of values. This control is compatible with any browser that supports SVG including Internet Explorer 9 and above. 
 

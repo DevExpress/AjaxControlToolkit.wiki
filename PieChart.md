@@ -1,6 +1,4 @@
-
-
-# PieChart ([demo](http://ajaxcontroltoolkit.devexpress.com/PieChart/PieChart.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/PieChart/PieChart.aspx)
 
  The PieChart control enables you to render a pie chart from one or more PieChartValues. This control is compatible with any browser which supports SVG including Internet Explorer 9 and above. 
 

@@ -1,6 +1,4 @@
-
-
-# BarChart ([demo](http://ajaxcontroltoolkit.devexpress.com/BarChart/BarChart.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/BarChart/BarChart.aspx)
 
  The BarChart control enables you to render a bar chart from one or more series of values. 
 

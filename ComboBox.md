@@ -1,6 +1,4 @@
-
-
-# ComboBox ([demo](http://ajaxcontroltoolkit.devexpress.com/ComboBox/ComboBox.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/ComboBox/ComboBox.aspx)
 
  Like AutoCompleteExtender, a combo box is an ASP.NET AJAX control that combines the flexibility of the TextBox with a list of options from which users are able to choose. 
 
@@ -179,4 +177,5 @@ _Params:_
  An event handler rised when selected index changed 
 
 _Add event handler method:_ add_selectedIndexChanged(handler)<br>_Remove event handler method:_ remove_selectedIndexChanged(handler)<br>_Raise event method:_ raise_selectedIndexChanged()
+
 

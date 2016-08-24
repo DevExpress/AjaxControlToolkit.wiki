@@ -1,6 +1,4 @@
-
-
-# PagingBulletedListExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/PagingBulletedList/PagingBulletedList.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/PagingBulletedList/PagingBulletedList.aspx)
 
  PagingBulletedList is an ASP.NET AJAX extender that can be attached to an ASP.NET BulletedList control and provide client-side sorted paging. It is very flexible and lets you specify either the number of characters used in the heading indices or the maximum number of items to display per index. If the input is not sorted (either on the server or client), it will generate more header indices but still function appropriately. 
 
@@ -104,4 +102,5 @@ _Getter name:_ get_unselectIndexCssClass()<br>_Setter name:_ set_unselectIndexCs
  Fires when the selected index changes 
 
 _Add event handler method:_ add_indexChanged(handler)<br>_Remove event handler method:_ remove_indexChanged(handler)<br>_Raise event method:_ raise_indexChanged()
+
 

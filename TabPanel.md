@@ -1,6 +1,4 @@
-
-
-# TabPanel ([demo](http://ajaxcontroltoolkit.devexpress.com/Tabs/Tabs.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/Tabs/Tabs.aspx)
 
  TabPanel is a part of the TabContainer element. It can be used to organize page content. Each TabPanel defines its HeaderText or HeaderTemplate as well as the ContentTemplate that defines its content.The most recent tab should remain selected after a postback, and the Enabled state of tabs should be preserved after a postback. 
 
@@ -157,4 +155,5 @@ _Add event handler method:_ add_populating(handler)<br>_Remove event handler met
  Fires when tab populating is performed 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
 

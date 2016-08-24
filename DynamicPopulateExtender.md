@@ -1,6 +1,4 @@
-
-
-# DynamicPopulateExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DynamicPopulate/DynamicPopulate.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/DynamicPopulate/DynamicPopulate.aspx)
 
  DynamicPopulate is an extender that replaces the control content with the result of the Web service or a page method call. 
 
@@ -143,4 +141,5 @@ _Add event handler method:_ add_populating(handler)<br>_Remove event handler met
  Fires when populating ends. 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
 

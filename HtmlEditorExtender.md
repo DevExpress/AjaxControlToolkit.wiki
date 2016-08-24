@@ -1,6 +1,4 @@
-
-
-# HtmlEditorExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/HtmlEditorExtender/HtmlEditorExtender.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/HtmlEditorExtender/HtmlEditorExtender.aspx)
 
  HtmlEditorExtender extends to a textbox and creates and renders an editable div instead of a targeted textbox 
 
@@ -113,4 +111,5 @@ _Getter name:_ get_toolbarButtons()<br>_Setter name:_ set_toolbarButtons(value)
  Fires when text change occurs 
 
 _Add event handler method:_ add_change(handler)<br>_Remove event handler method:_ remove_change(handler)
+
 

@@ -1,6 +1,4 @@
-
-
-# AsyncFileUpload ([demo](http://ajaxcontroltoolkit.devexpress.com/AsyncFileUpload/AsyncFileUpload.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/AsyncFileUpload/AsyncFileUpload.aspx)
 
  AsyncFileUpload is an ASP.NET AJAX Control that allows you to asynchronously upload files to the server. The file uploading results can be checked both on the server and client sides. 
 
@@ -191,4 +189,5 @@ _Add event handler method:_ add_uploadComplete(handler)<br>_Remove event handler
  Fires when file uploading encounters an error 
 
 _Add event handler method:_ add_uploadError(handler)<br>_Remove event handler method:_ remove_uploadError(handler)<br>_Raise event method:_ raise_uploadError()
+
 

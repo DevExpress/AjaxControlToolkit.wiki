@@ -1,6 +1,4 @@
-
-
-# HoverMenuExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/HoverMenu/HoverMenu.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/HoverMenu/HoverMenu.aspx)
 
  HoverMenu is an ASP.NET AJAX Control Toolkit extender that can be attached to any ASP.NET WebControl and associates that control with a popup panel to display additional content. 
 
@@ -171,4 +169,5 @@ _Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:
  Fires after the hover menu is hidden. 
 
 _Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
 

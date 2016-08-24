@@ -1,6 +1,4 @@
-
-
-# AutoCompleteExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/AutoComplete/AutoComplete.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/AutoComplete/AutoComplete.aspx)
 
  AutoComplete extends any ASP.NET TextBox control. It associates that control with a popup panel to display words that begin with the prefix that is entered into the text box. 
 
@@ -332,4 +330,5 @@ _Add event handler method:_ add_itemOver(handler)<br>_Remove event handler metho
  Occurs when the mouse cursor is out of the item. 
 
 _Add event handler method:_ add_itemOut(handler)<br>_Remove event handler method:_ remove_itemOut(handler)<br>_Raise event method:_ raise_itemOut()
+
 

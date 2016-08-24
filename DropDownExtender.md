@@ -1,6 +1,4 @@
-
-
-# DropDownExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DropDown/DropDown.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/DropDown/DropDown.aspx)
 
  DropDown is an ASP.NET AJAX extender that can be attached almost to any ASP.NET control to provide a SharePoint-style drop-down menu. 
 
@@ -211,4 +209,5 @@ _Add event handler method:_ add_hoverOver(handler)<br>_Remove event handler meth
  Fires on hovering out of the control. 
 
 _Add event handler method:_ add_hoverOut(handler)<br>_Remove event handler method:_ remove_hoverOut(handler)<br>_Raise event method:_ raise_hoverOut()
+
 

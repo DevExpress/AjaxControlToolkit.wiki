@@ -1,6 +1,4 @@
-
-
-# CascadingDropDown ([demo](http://ajaxcontroltoolkit.devexpress.com/CascadingDropDown/CascadingDropDown.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/CascadingDropDown/CascadingDropDown.aspx)
 
  CascadingDropDown is an ASP.NET AJAX extender that can be attached to an ASP.NET DropDownList control to get automatic population of a set of DropDownList controls. Each time selection of one DropDownList control changes, CascadingDropDown makes a call to a specified web service to retrieve the list of values for the next DropDownList in the set. 
 
@@ -247,4 +245,5 @@ _Add event handler method:_ add_populating(handler)<br>_Remove event handler met
  Fires after the control is populated. 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
 

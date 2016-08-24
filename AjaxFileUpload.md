@@ -1,6 +1,4 @@
-
-
-# AjaxFileUpload ([demo](http://ajaxcontroltoolkit.devexpress.com/AjaxFileUpload/AjaxFileUpload.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/AjaxFileUpload/AjaxFileUpload.aspx)
 
  AjaxFileUpload is an ASP.NET AJAX Control that allows you to asynchronously upload files to the server. 
 
@@ -417,4 +415,5 @@ _Add event handler method:_ add_uploadCompleteAll(handler)<br>_Remove event hand
  An event handler raised when an upload error occurs. 
 
 _Add event handler method:_ add_uploadError(handler)<br>_Remove event handler method:_ remove_uploadError(handler)<br>_Raise event method:_ raise_uploadError()
+
 

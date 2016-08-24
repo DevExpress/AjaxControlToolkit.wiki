@@ -1,6 +1,4 @@
-
-
-# RoundedCornersExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/RoundedCorners/RoundedCorners.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/RoundedCorners/RoundedCorners.aspx)
 
  The RoundedCorners extender applies rounded corners to existing elements. 
 
@@ -94,3 +92,4 @@ _Params:_
 * **value**
     * _Type:_ Boolean
     * _Description:_ True to set the value, false to clear it
+

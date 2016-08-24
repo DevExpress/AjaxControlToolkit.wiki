@@ -1,6 +1,4 @@
-
-
-# DragPanelExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/DragPanel/DragPanel.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/DragPanel/DragPanel.aspx)
 
  This extender attaches the stock floatingBehavior to the panel and is an example of wrapping the existing behavior with an extender. On being attached to the panel, a user can then drag that panel around the browser rendering surface using the mouse. 
 
@@ -49,4 +47,5 @@ _Getter name:_ get_location()<br>_Setter name:_ set_location(value)
  Move event handler. 
 
 _Add event handler method:_ add_move(handler)<br>_Remove event handler method:_ remove_move(handler)
+
 

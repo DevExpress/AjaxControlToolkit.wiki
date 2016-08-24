@@ -1,6 +1,4 @@
-
-
-# NumericUpDownExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/NumericUpDown/NumericUpDown.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/NumericUpDown/NumericUpDown.aspx)
 
  NumericUpDown is an ASP.NET AJAX extender that can be attached to an ASP.NET TextBox control to add the up and down buttons that increment and decrement a value in the TextBox. The increment and decrement actions can be simple +1/-1 arithmetic, cycle through the provided list of values (like months of the year), or call a Web Service to determine the next value. Page authors can also provide custom images to be used instead of the default up/down button graphics. 
 
@@ -163,4 +161,5 @@ _Params:_
  Fires when the current textbox value changes 
 
 _Add event handler method:_ add_currentChanged(handler)<br>_Remove event handler method:_ remove_currentChanged(handler)<br>_Raise event method:_ raise_currentChanged()
+
 

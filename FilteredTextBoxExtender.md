@@ -1,6 +1,4 @@
-
-
-# FilteredTextBoxExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/FilteredTextBox/FilteredTextBox.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/FilteredTextBox/FilteredTextBox.aspx)
 
  FFilteredTextBox is an extender that either allows users to enter only characters that you define into a text box or prevents users from entering specified characters. 
 
@@ -91,4 +89,5 @@ _Add event handler method:_ add_processKey(handler)<br>_Remove event handler met
  Fires when the TextBox is filtered. 
 
 _Add event handler method:_ add_filtered(handler)<br>_Remove event handler method:_ remove_filtered(handler)<br>_Raise event method:_ raise_filtered()
+
 

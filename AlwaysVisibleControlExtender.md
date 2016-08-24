@@ -1,6 +1,4 @@
-
-
-# AlwaysVisibleControlExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/AlwaysVisibleControl/AlwaysVisibleControl.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/AlwaysVisibleControl/AlwaysVisibleControl.aspx)
 
  An extender used to add constant visibility to an ASP.NET control. The control that is extended then always moves to a fixed position in the page regardless of how the body is resized or scrolled. 
 
@@ -12,7 +10,7 @@
 | --- | --- |
 | HorizontalOffset |  A distance to the horizontal edge of the browser in pixels from the same side of the target control. The default is 0. <br> |
 | HorizontalSide |  A horizontal side of the browser to anchor the control against. The default is the Left. <br> |
-| ScrollEffectDuration |  Length of the scrolling effectn seconds when the target control is repositioned. The default is \1\. <br> |
+| ScrollEffectDuration |  Length of the scrolling effectn seconds when the target control is repositioned. The default is 1\. <br> |
 | UseAnimation |  Whether or not to animate the element's transposition. The default is false. <br> |
 | VerticalOffset |  A distance to the vertical edge of the browser in pixels from the same side of the target control. The default is 0. <br> |
 | VerticalSide |  A vertical side of the browser to anchor the control against. The default is the Top. <br> |
@@ -104,4 +102,5 @@ _Add event handler method:_ add_repositioning(handler)<br>_Remove event handler 
  Fires after control reposition 
 
 _Add event handler method:_ add_repositioned(handler)<br>_Remove event handler method:_ remove_repositioned(handler)<br>_Raise event method:_ raise_repositioned()
+
 

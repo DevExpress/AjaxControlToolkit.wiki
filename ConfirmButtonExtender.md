@@ -1,6 +1,4 @@
-
-
-# ConfirmButtonExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/ConfirmButton/ConfirmButton.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/ConfirmButton/ConfirmButton.aspx)
 
  ConfirmButton is an extender that catches button clicks (or click on an instance of a type that is derived from Button) and displays a message to a user. If the user clicks OK, the button or link functions normally. If the user does not click OK, the click event is trapped and the button does not perform its default submit behavior. 
 
@@ -102,4 +100,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires when the control is hidden. 
 
 _Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
 

@@ -1,6 +1,4 @@
-
-
-# SlideShowExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/SlideShow/SlideShow.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/SlideShow/SlideShow.aspx)
 
  SlideShow is an extender that targets image controls and dynamically shows each image for a certain amount of time. 
 
@@ -254,4 +252,5 @@ _Add event handler method:_ add_slideChanged(handler)<br>_Remove event handler m
  Fires when a slide begins to change 
 
 _Add event handler method:_ add_slideChanging(handler)<br>_Remove event handler method:_ remove_slideChanging(handler)<br>_Raise event method:_ raise_slideChanging()
+
 

@@ -1,6 +1,4 @@
-
-
-# LineChart ([demo](http://ajaxcontroltoolkit.devexpress.com/LineChart/LineChart.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/LineChart/LineChart.aspx)
 
  The LineChart control enables you to render a line chart from one or more series of values. This control is compatible with any browser that supports SVG including Internet Explorer 9 and above. This control can display two types of LineCharts: Basic and Stacked. 
 
@@ -216,17 +214,3 @@ _Params:_
 ### drawLines()
 
  Draws lines on the chart 
-
-# LineChartSeries ([demo](http://ajaxcontroltoolkit.devexpress.com/LineChartSeries/LineChartSeries.aspx))
-
-
-
-
-
-## Properties
-
-| Name | Description |
-| --- | --- |
-| Data |  Provides data for a particular series <br> |
-| LineColor |  Enables you to set a line color for a particular series <br> |
-| Name |  The name of the LineChart series <br> |

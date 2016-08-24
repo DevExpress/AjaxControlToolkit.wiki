@@ -1,6 +1,4 @@
-
-
-# MaskedEditExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/MaskedEdit/MaskedEdit.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/MaskedEdit/MaskedEdit.aspx)
 
  MaskedEdit is an ASP.NET AJAX extender that attaches to the TextBox control to restrict what text that can be entered. MaskedEdit applies a mask to the input that permits only certain types of characters/text to be entered. The supported data formats are: Number, Date, Time, and DateTime. 
 
@@ -42,3 +40,4 @@
 | PromptCharacter |  Prompt character <br> |
 | UserDateFormat |  A custom date format <br> |
 | UserTimeFormat |  A custom time format <br> |
+

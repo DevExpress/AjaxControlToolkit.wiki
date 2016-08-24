@@ -1,6 +1,4 @@
-
-
-# CalendarExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/Calendar/Calendar.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/Calendar/Calendar.aspx)
 
  The Calendar control extender can be attached to any ASP.NET TextBox control. It provides client-side date-picking functionality with a customizable date format and UI in a popup control. 
 
@@ -250,4 +248,5 @@ _Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:
  Fires when calendar date selection is changed. 
 
 _Add event handler method:_ add_dateSelectionChanged(handler)<br>_Remove event handler method:_ remove_dateSelectionChanged(handler)<br>_Raise event method:_ raise_dateSelectionChanged()
+
 

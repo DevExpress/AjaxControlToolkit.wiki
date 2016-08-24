@@ -1,6 +1,4 @@
-
-
-# ResizableControlExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/ResizableControl/ResizableControl.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/ResizableControl/ResizableControl.aspx)
 
  ResizableControl is an extender that is attached to any element on a web page and allows a user to resize that control with a handle attached to the lower-right corner of the control. 
 
@@ -141,4 +139,5 @@ _Add event handler method:_ add_resize(handler)<br>_Remove event handler method:
  Fires when the element starts being resized 
 
 _Add event handler method:_ add_resizeBegin(handler)<br>_Remove event handler method:_ remove_resizeBegin(handler)<br>_Raise event method:_ raise_resizeBegin()
+
 

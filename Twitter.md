@@ -1,6 +1,4 @@
-
-
-# Twitter ([demo](http://ajaxcontroltoolkit.devexpress.com/Twitter/Twitter.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/Twitter/Twitter.aspx)
 
  Displays tweets from Twitter.com. Supports the Profile mode for showing tweets for a particular user and the Search mode for showing tweets that match a search string. 
 
@@ -25,3 +23,4 @@
 | Search |  A twitter search query used in Search mode <br>_**Remarks:**_ _You can build complex queries with search operators (https://dev.twitter.com/docs/using-search)_ |
 | StatusTemplate |  A template that contains each status message (tweet) <br>_**Remarks:**_ _An equivalent to the ItemTemplate in ListView_ |
 | Title |  A twitter title that appears in the default layout template <br>_**Remarks:**_ _Enables you to display title text in the header. In Profile mode, the default value is a full user name_ |
+

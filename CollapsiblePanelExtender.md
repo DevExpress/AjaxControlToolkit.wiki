@@ -1,6 +1,4 @@
-
-
-# CollapsiblePanelExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/CollapsiblePanel/CollapsiblePanel.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/CollapsiblePanel/CollapsiblePanel.aspx)
 
  An extender class which adds collapse/expand behavior to an ASP.NET Panel control. The panel that is extended can then be collapsed or expanded by the user of the page, which is handy for doing things like showing or hiding content or maximizing available space. 
 
@@ -265,4 +263,5 @@ _Add event handler method:_ add_expanded(handler)<br>_Remove event handler metho
  Fires when expand completes 
 
 _Add event handler method:_ add_expandComplete(handler)<br>_Remove event handler method:_ remove_expandComplete(handler)<br>_Raise event method:_ raise_expandComplete()
+
 

@@ -1,6 +1,4 @@
-
-
-# Seadragon ([demo](http://ajaxcontroltoolkit.devexpress.com/Seadragon/Seadragon.aspx))
+[Demo Page](http://ajaxcontroltoolkit.devexpress.com/Seadragon/Seadragon.aspx)
 
  The SeaDragon control can be used for viewing images in an interactive manner. Use the mouse to pan and zoom around an image. 
 
@@ -43,7 +41,8 @@
 | ZoomPerSecond |  The factor by which images should zoom in each second the zoom buttons are held down. Default is 2 <br> |
 
 
-# Viewer ([demo](http://ajaxcontroltoolkit.devexpress.com/Viewer/Viewer.aspx))
+
+# Viewer
 
 
 
@@ -307,7 +306,8 @@ _Add event handler method:_ add_animationend(handler)<br>_Remove event handler m
 
 
 
-# Viewport ([demo](http://ajaxcontroltoolkit.devexpress.com/Viewport/Viewport.aspx))
+
+# Viewport
 
 
 
