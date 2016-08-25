@@ -22,6 +22,7 @@
 | OnClientUploadStart |  The name of a JavaScript function executed on the client side before any files are uploaded. <br> |
 | ServerPollingSupport |  Whether or not AjaxFileUpload supports server polling. <br> |
 | ThrobberID |  The ID of a control that is shown on the file upload. The throbber image is displayed for browsers that do not support the HTML5 File API or server-side polling. <br> |
+| UploadHandlerPath |  Upload handler path <br> |
 | UseAbsoluteHandlerPath |  Whether or not to use absolute path for AjaxFileUploadHandler <br> |
 
 
@@ -49,12 +50,14 @@
 | [autoStartUpload](#autostartupload) |  Whether or not automatically start upload files after drag/drop or select in file dialog. The default is false <br> |
 | [chunkSize](#chunksize) |  The size of a chunk used by HTML5 to upload a large file in bytes. <br> |
 | [clearQueueContainerAfterUpload](#clearqueuecontainerafterupload) |  Whether or not to hide the file upload list container after uploading finished <br> |
+| [enabled](#enabled) |  Whether the control is enabled. <br> |
 | [maxFileSize](#maxfilesize) |  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. <br> |
 | [maximumNumberOfFiles](#maximumnumberoffiles) |  A maximum number of files in an upload queue. Default value is 10. <br> |
 | [mode](#mode) |  How AjaxFileUpload displays a progress bar. <br> |
 | [postBackUrl](#postbackurl) |  A url of the page where the control is located. <br> |
 | [serverPollingSupport](#serverpollingsupport) |  Whether or not AjaxFileUpload supports server polling. <br> |
 | [throbber](#throbber) |  A control that is shown while a file is uploading. The throbber image is displayed for browsers that do not support the HTML5 File API or server-side polling. <br> |
+| [uploadHandlerPath](#uploadhandlerpath) |  The path to the upload handler. <br> |
 | [useAbsoluteHandlerPath](#useabsolutehandlerpath) |  Whether or not to use absolute path for AjaxFileUploadHandler <br> |
 
 
@@ -156,6 +159,18 @@ _Getter name:_ get_useAbsoluteHandlerPath()<br>_Setter name:_ set_useAbsoluteHan
  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. 
 
 _Getter name:_ get_maxFileSize()<br>_Setter name:_ set_maxFileSize(value)
+
+### uploadHandlerPath
+
+ The path to the upload handler. 
+
+_Getter name:_ get_uploadHandlerPath()<br>_Setter name:_ set_uploadHandlerPath(value)
+
+### enabled
+
+ Whether the control is enabled. 
+
+_Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
 
 ### clearQueueContainerAfterUpload
 

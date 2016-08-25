@@ -9,6 +9,7 @@
 | Name | Description |
 | --- | --- |
 | AjaxFileUpload |  AjaxFileUpload that is used to upload images <br> |
+| DisplayPreviewTab |  Determines whether or not to display a preview tab/button providing access to HtmlEditorExtender’s preview <br> |
 | DisplaySourceTab |  Determines whether or not to display a source view tab/button to see the source view of HtmlEditorExtender <br> |
 | EnableSanitization |  Determines whether or not to use HTML-sanitization before data transfer to the server <br> |
 | OnClientChange |  The name of a JavaScript function to attach to the client-side Change event <br> |
@@ -36,6 +37,7 @@
 | --- | --- |
 | [buttonHeight](#buttonheight) |  Button height in pixels <br> |
 | [buttonWidth](#buttonwidth) |  Button width in pixels <br> |
+| [displayPreviewTab](#displaypreviewtab) |  Determines whether or not to display a preview tab/button providing access to HtmlEditorExtender�s preview <br> |
 | [displaySourceTab](#displaysourcetab) |  Determines whether or not to display a source view tab/button to see the source view of HtmlEditorExtender <br> |
 | [isDirty](#isdirty) |  Flag indicating that HtmlEditorExtender content is changed <br> |
 | [toolbarButtons](#toolbarbuttons) |  A collection of toolbar buttons <br> |
@@ -69,6 +71,12 @@ _Getter name:_ get_isDirty()
  Determines whether or not to display a source view tab/button to see the source view of HtmlEditorExtender 
 
 _Getter name:_ get_displaySourceTab()<br>_Setter name:_ set_displaySourceTab(value)
+
+### displayPreviewTab
+
+ Determines whether or not to display a preview tab/button providing access to HtmlEditorExtender�s preview 
+
+_Getter name:_ get_displayPreviewTab()<br>_Setter name:_ set_displayPreviewTab(value)
 
 ### buttonWidth
 
