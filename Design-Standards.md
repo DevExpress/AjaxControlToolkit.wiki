@@ -180,7 +180,7 @@ Sys.Extended.UI.MyControl.prototype = {
 }
 ```
 
-## Documentation
+# Documentation
 
 Client-side documentation tags mainly reflect server-side [XML-documentation](https://msdn.microsoft.com/library/b2s063f7(v=vs.100).aspx) with a few exceptions.
 
@@ -203,7 +203,7 @@ MyNamespace.MyClass = function(elements) {
 }
 ```
 
-## Minification of Client Resources
+# Minification of Client Resources
 
 JavaScript files come in two variants: the debug and release version. The debug version’s name ends with **.js**, while the release version’s name ends with **.min.js**
 
