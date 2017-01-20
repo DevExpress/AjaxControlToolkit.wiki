@@ -9,7 +9,7 @@
 
 ### Tuning and Extensibility
 * [[How to Use Bundling and CDN]]
-* [[Creating a custom localization]]
+* [[Creating a Custom Localization]]
 * [[Creating a custom control]]
 
 ### Reference [v16.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/16.1.1)
