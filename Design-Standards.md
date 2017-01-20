@@ -1,16 +1,16 @@
 The design guidelines in this section are intended to encourage good practices that lead to maintainable, supportable, well performing scripts.
 
-1. Choosing a parent class
-2. Implementing class members
-  * Constructor
-  * Disposing
-  * Properties
-  * Events
-  * Event handlers
-  * Enumerations
-  * Overriding base class behavior
-3. Documentation
-4. Minification
+1. [Choosing a parent class](#choosing-a-parent-class)
+2. [Implementing class members](#implementing-class-members)
+  * [Constructor](#constructor)
+  * [Disposing](#disposing)
+  * [Properties](#properties)
+  * [Events](#events)
+  * [Event handlers](#event-handlers)
+  * [Enumerations](#enumerations)
+  * [Overriding base class behavior](#overriding-base-class-behavior)
+3. [Documentation](#documentation)
+4. [Minification](#minification-of-client-resources)
 
 # Choosing a Parent Class
 
