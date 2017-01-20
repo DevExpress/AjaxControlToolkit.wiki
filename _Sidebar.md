@@ -8,7 +8,7 @@
 * [[Updating the Project from CI Builds]]
 
 ### Tuning and Extensibility
-* [[How to use bundling and CDN]]
+* [[How to Use Bundling and CDN]]
 * [[Creating a custom localization]]
 * [[Creating a custom control]]
 
