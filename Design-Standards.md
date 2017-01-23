@@ -152,20 +152,15 @@ This ensures that it refers to the current class instance in the `_handleAmountC
 
 ## Enumerations
 
-Define enumerations using a prototype approach and register them using the `registerEnum` method:
+Define enumerations as a hash:
 
 ```js
-Sys.UI.Key = function Key() {
-}
-
-Sys.UI.Key.prototype = {
+Sys.UI.Key = { 
     left: 37,
     up: 38,
     right: 39,
-    down: 40,
+    down: 40
 }
-
-Sys.UI.Key.registerEnum('Sys.UI.Key');
 ```
 
 ## Overriding Base Class Behavior
