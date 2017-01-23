@@ -184,7 +184,7 @@ Every documented member has a `<member>` tag with an attribute name. This attrib
 * cM: for methods
 * cE: for events
 
-Properties have to be documented with an additional tag <getter> and <setter>, if supported. These tags contain a property `<getter>` and `<setter>` method names.
+Properties have to be documented with an additional tag `<getter>` and `<setter>`, if supported. These tags contain a property `<getter>` and `<setter>` method names.
 
 ```js
 MyNamespace.MyClass = function(elements) {
