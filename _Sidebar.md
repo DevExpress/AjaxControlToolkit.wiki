@@ -11,6 +11,7 @@
 * [[How to Use Bundling and CDN]]
 * [[Creating a Custom Localization]]
 * [[Creating a Custom Control]]
+* [[Design Standards]]
 
 ### Reference [v16.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/16.1.1)
 
