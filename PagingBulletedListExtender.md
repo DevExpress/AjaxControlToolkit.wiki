@@ -41,17 +41,11 @@
 
 ## Client properties
 
-### tabIndex
+### clientSort
 
- DOM elements of the indices 
+ Determines whether or not items should be sorted on the client side 
 
-_Getter name:_ get_tabIndex()
-
-### tabValue
-
- DOM elements of items to display for each index 
-
-_Getter name:_ get_tabValue()
+_Getter name:_ get_clientSort()<br>_Setter name:_ set_clientSort(value)
 
 ### height
 
@@ -71,23 +65,29 @@ _Getter name:_ get_indexSize()<br>_Setter name:_ set_indexSize(value)
 
 _Getter name:_ get_maxItemPerPage()<br>_Setter name:_ set_maxItemPerPage(value)
 
+### selectIndexCssClass
+
+ A CSS class for the selected index 
+
+_Getter name:_ get_selectIndexCssClass()<br>_Setter name:_ set_selectIndexCssClass(value)
+
 ### separator
 
  Separator text to be placed between indices 
 
 _Getter name:_ get_separator()<br>_Setter name:_ set_separator(value)
 
-### clientSort
+### tabIndex
 
- Determines whether or not items should be sorted on the client side 
+ DOM elements of the indices 
 
-_Getter name:_ get_clientSort()<br>_Setter name:_ set_clientSort(value)
+_Getter name:_ get_tabIndex()
 
-### selectIndexCssClass
+### tabValue
 
- A CSS class for the selected index 
+ DOM elements of items to display for each index 
 
-_Getter name:_ get_selectIndexCssClass()<br>_Setter name:_ set_selectIndexCssClass(value)
+_Getter name:_ get_tabValue()
 
 ### unselectIndexCssClass
 

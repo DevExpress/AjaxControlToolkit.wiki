@@ -77,36 +77,6 @@
 
 ## Client properties
 
-### format
-
- A format string used to display the selected date. The default value is d 
-
-_Getter name:_ get_format()<br>_Setter name:_ set_format(value)
-
-### todaysDateFormat
-
- A format string used to display today's date. The default value is MMMM d, yyyy. 
-
-_Getter name:_ get_todaysDateFormat()<br>_Setter name:_ set_todaysDateFormat(value)
-
-### daysModeTitleFormat
-
- A format string used to display Days Mode Title. The default value is MMMM, yyyy. 
-
-_Getter name:_ get_daysModeTitleFormat()<br>_Setter name:_ set_daysModeTitleFormat(value)
-
-### cssClass
-
- The name of a CSS class used to style the calendar. The default value is ajax\_\_calendar 
-
-_Getter name:_ get_cssClass()<br>_Setter name:_ set_cssClass(value)
-
-### enabled
-
- Determines whether or not this behavior is available for the current element. 
-
-_Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
-
 ### animated
 
  Sets whether or not changing modes is animated. The default is true 
@@ -118,6 +88,72 @@ _Getter name:_ get_animated()<br>_Setter name:_ set_animated(value)
  The button to use to show the calendar (optional). 
 
 _Getter name:_ get_button()<br>_Setter name:_ set_button(value)
+
+### clearTime
+
+ Determines whether or not time should be cleared in the edited date/time. The default is false 
+
+_Getter name:_ get_clearTime()<br>_Setter name:_ set_clearTime(value)
+
+### cssClass
+
+ The name of a CSS class used to style the calendar. The default value is ajax\_\_calendar 
+
+_Getter name:_ get_cssClass()<br>_Setter name:_ set_cssClass(value)
+
+### dayCell
+
+ Gets a day cell at the specified row or column 
+
+_Getter name:_ get_dayCell()
+
+### daysModeTitleFormat
+
+ A format string used to display Days Mode Title. The default value is MMMM, yyyy. 
+
+_Getter name:_ get_daysModeTitleFormat()<br>_Setter name:_ set_daysModeTitleFormat(value)
+
+### defaultView
+
+ The default view of the calender. The default value is Days. 
+
+_Getter name:_ get_defaultView()<br>_Setter name:_ set_defaultView(value)
+
+### enabled
+
+ Determines whether or not this behavior is available for the current element. 
+
+_Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
+
+### endDate
+
+ The end date for a range. 
+
+_Getter name:_ get_endDate()<br>_Setter name:_ set_endDate(value)
+
+### firstDayOfWeek
+
+ The first day of the week. The default value is Default 
+
+_Getter name:_ get_firstDayOfWeek()<br>_Setter name:_ set_firstDayOfWeek(value)
+
+### format
+
+ A format string used to display the selected date. The default value is d 
+
+_Getter name:_ get_format()<br>_Setter name:_ set_format(value)
+
+### isOpen
+
+ Determines whether or not the calendar is open. The default value is false 
+
+_Getter name:_ get_isOpen()
+
+### popupPosition
+
+ The popup position of the calendar. The default is BottomLeft 
+
+_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
 
 ### selectedDate
 
@@ -131,17 +167,11 @@ _Getter name:_ get_selectedDate()<br>_Setter name:_ set_selectedDate(value)
 
 _Getter name:_ get_startDate()<br>_Setter name:_ set_startDate(value)
 
-### endDate
+### todayButton
 
- The end date for a range. 
+ The button used to select today's date. 
 
-_Getter name:_ get_endDate()<br>_Setter name:_ set_endDate(value)
-
-### visibleDate
-
- The date currently visible in the calendar. 
-
-_Getter name:_ get_visibleDate()<br>_Setter name:_ set_visibleDate(value)
+_Getter name:_ get_todayButton()
 
 ### todaysDate
 
@@ -149,67 +179,61 @@ _Getter name:_ get_visibleDate()<br>_Setter name:_ set_visibleDate(value)
 
 _Getter name:_ get_todaysDate()<br>_Setter name:_ set_todaysDate(value)
 
-### firstDayOfWeek
+### todaysDateFormat
 
- The first day of the week. The default value is Default 
+ A format string used to display today's date. The default value is MMMM d, yyyy. 
 
-_Getter name:_ get_firstDayOfWeek()<br>_Setter name:_ set_firstDayOfWeek(value)
+_Getter name:_ get_todaysDateFormat()<br>_Setter name:_ set_todaysDateFormat(value)
 
-### todayButton
+### visibleDate
 
- The button used to select today's date. 
+ The date currently visible in the calendar. 
 
-_Getter name:_ get_todayButton()
-
-### popupPosition
-
- The popup position of the calendar. The default is BottomLeft 
-
-_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
-
-### defaultView
-
- The default view of the calender. The default value is Days. 
-
-_Getter name:_ get_defaultView()<br>_Setter name:_ set_defaultView(value)
-
-### isOpen
-
- Determines whether or not the calendar is open. The default value is false 
-
-_Getter name:_ get_isOpen()
-
-### clearTime
-
- Determines whether or not time should be cleared in the edited date/time. The default is false 
-
-_Getter name:_ get_clearTime()<br>_Setter name:_ set_clearTime(value)
-
-### dayCell
-
- Gets a day cell at the specified row or column 
-
-_Getter name:_ get_dayCell()
+_Getter name:_ get_visibleDate()<br>_Setter name:_ set_visibleDate(value)
 
 ## Client methods
-
-### show()
-
- Shows the calendar. 
-
-### hide()
-
- Hides the calendar. 
-
-### focus()
-
- Focuses the calendar. 
 
 ### blur()
 
  Blurs the calendar. 
 
+### focus()
+
+ Focuses the calendar. 
+
+### hide()
+
+ Hides the calendar. 
+
+### show()
+
+ Shows the calendar. 
+
 ## Client events
+
+### dateSelectionChanged
+
+ Fires when calendar date selection is changed. 
+
+_Add event handler method:_ add_dateSelectionChanged(handler)<br>_Remove event handler method:_ remove_dateSelectionChanged(handler)<br>_Raise event method:_ raise_dateSelectionChanged()
+
+
+
+### hidden
+
+ Fires after the calendar is hidden. 
+
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Fires when the calendar is being hidden. 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
 
 ### showing
 
@@ -224,29 +248,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires after the calendar is shown. 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### hiding
-
- Fires when the calendar is being hidden. 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Fires after the calendar is hidden. 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
-
-
-
-### dateSelectionChanged
-
- Fires when calendar date selection is changed. 
-
-_Add event handler method:_ add_dateSelectionChanged(handler)<br>_Remove event handler method:_ remove_dateSelectionChanged(handler)<br>_Raise event method:_ raise_dateSelectionChanged()
 
 

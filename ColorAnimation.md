@@ -44,7 +44,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, property, propertyKey, startValue, endValue)](#ctortarget-duration-fps-property-propertykey-startvalue-endvalue) | <br> |
+| [constructor(target, duration, fps, property, propertyKey, startValue, endValue)](#constructortarget-duration-fps-property-propertykey-startvalue-endvalue) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Get the interpolated color values. <br> |
 | [getRGB(color)](#getrgbcolor) |  Convert the color to an RGB triplet. <br> |
 | [onStart()](#onstart) |  Determine which dimensions of color will be animated. <br> |
@@ -53,17 +53,17 @@
 
 ## Client properties
 
-### startValue
-
- Starting color of the transition formatted as a 7-character hex string (like \#246ACF). <br>_Setter name:_ set_startValue(value)
-
 ### endValue
 
  Ending color of the transition formatted as a 7-character hex string (like \#246ACF). <br>_Setter name:_ set_startValue(value)
 
+### startValue
+
+ Starting color of the transition formatted as a 7-character hex string (like \#246ACF). <br>_Setter name:_ set_startValue(value)
+
 ## Client methods
 
-### .ctor(target, duration, fps, property, propertyKey, startValue, endValue)
+### constructor(target, duration, fps, property, propertyKey, startValue, endValue)
 
 
 
@@ -104,10 +104,6 @@ _Params:_
     * _Description:_ End of the range of values.
 
 
-### onStart()
-
- Determine which dimensions of color will be animated. 
-
 ### getAnimatedValue(percentage)
 
  Get the interpolated color values. 
@@ -129,6 +125,10 @@ _Params:_
     * _Type:_ String
     * _Description:_ Color formatted as a 7-character hex string (like \#246ACF).
 
+
+### onStart()
+
+ Determine which dimensions of color will be animated. 
 
 ### toColor(red, green, blue)
 

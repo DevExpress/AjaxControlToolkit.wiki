@@ -60,23 +60,11 @@
 
 ## Client properties
 
-### isDirty
+### buttonHeight
 
- Flag indicating that HtmlEditorExtender content is changed 
+ Button height in pixels 
 
-_Getter name:_ get_isDirty()
-
-### displaySourceTab
-
- Determines whether or not to display a source view tab/button to see the source view of HtmlEditorExtender 
-
-_Getter name:_ get_displaySourceTab()<br>_Setter name:_ set_displaySourceTab(value)
-
-### displayPreviewTab
-
- Determines whether or not to display a preview tab/button providing access to HtmlEditorExtender�s preview 
-
-_Getter name:_ get_displayPreviewTab()<br>_Setter name:_ set_displayPreviewTab(value)
+_Getter name:_ get_buttonHeight()<br>_Setter name:_ set_buttonHeight(value)
 
 ### buttonWidth
 
@@ -84,11 +72,23 @@ _Getter name:_ get_displayPreviewTab()<br>_Setter name:_ set_displayPreviewTab(v
 
 _Getter name:_ get_buttonWidth()<br>_Setter name:_ set_buttonWidth(value)
 
-### buttonHeight
+### displayPreviewTab
 
- Button height in pixels 
+ Determines whether or not to display a preview tab/button providing access to HtmlEditorExtender�s preview 
 
-_Getter name:_ get_buttonHeight()<br>_Setter name:_ set_buttonHeight(value)
+_Getter name:_ get_displayPreviewTab()<br>_Setter name:_ set_displayPreviewTab(value)
+
+### displaySourceTab
+
+ Determines whether or not to display a source view tab/button to see the source view of HtmlEditorExtender 
+
+_Getter name:_ get_displaySourceTab()<br>_Setter name:_ set_displaySourceTab(value)
+
+### isDirty
+
+ Flag indicating that HtmlEditorExtender content is changed 
+
+_Getter name:_ get_isDirty()
 
 ### toolbarButtons
 
@@ -104,13 +104,13 @@ _Getter name:_ get_toolbarButtons()<br>_Setter name:_ set_toolbarButtons(value)
 
 ## Client methods
 
-### saveSelection()
-
- Saves selected text 
-
 ### restoreSelection()
 
  Restores selected text 
+
+### saveSelection()
+
+ Saves selected text 
 
 ## Client events
 

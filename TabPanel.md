@@ -54,11 +54,29 @@
 
 ## Client properties
 
-### headerText
+### dynamicContextKey
 
- Text to display in the tab 
+ An arbitrary string value to be passed to the dynamically populated web method 
 
-_Getter name:_ get_headerText()<br>_Setter name:_ set_headerText(value)
+_Getter name:_ get_dynamicContextKey()<br>_Setter name:_ set_dynamicContextKey(value)
+
+### dynamicServiceMethod
+
+ The name of the method to call on the page or web service 
+
+_Getter name:_ get_dynamicServiceMethod()<br>_Setter name:_ set_dynamicServiceMethod(value)
+
+### dynamicServicePath
+
+ The URL of the web service to call 
+
+_Getter name:_ get_dynamicServicePath()<br>_Setter name:_ set_dynamicServicePath(value)
+
+### enabled
+
+ Determines whether or not to display the tab for the TabPanel by default 
+
+_Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
 
 ### headerTab
 
@@ -66,11 +84,17 @@ _Getter name:_ get_headerText()<br>_Setter name:_ set_headerText(value)
 
 _Getter name:_ get_headerTab()<br>_Setter name:_ set_headerTab(value)
 
-### enabled
+### headerText
 
- Determines whether or not to display the tab for the TabPanel by default 
+ Text to display in the tab 
 
-_Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
+_Getter name:_ get_headerText()<br>_Setter name:_ set_headerText(value)
+
+### onDemandMode
+
+ Determines whether or not to load the tab (Always, Once, None) when the container's onDemand property is true 
+
+_Getter name:_ get_onDemandMode()<br>_Setter name:_ set_onDemandMode(value)
 
 ### owner
 
@@ -90,35 +114,11 @@ _Getter name:_ get_ownerID()<br>_Setter name:_ set_ownerID(value)
 
 _Getter name:_ get_scrollBars()<br>_Setter name:_ set_scrollBars(value)
 
-### onDemandMode
-
- Determines whether or not to load the tab (Always, Once, None) when the container's onDemand property is true 
-
-_Getter name:_ get_onDemandMode()<br>_Setter name:_ set_onDemandMode(value)
-
 ### tabIndex
 
  The current tab index 
 
 _Getter name:_ get_tabIndex()
-
-### dynamicContextKey
-
- An arbitrary string value to be passed to the dynamically populated web method 
-
-_Getter name:_ get_dynamicContextKey()<br>_Setter name:_ set_dynamicContextKey(value)
-
-### dynamicServicePath
-
- The URL of the web service to call 
-
-_Getter name:_ get_dynamicServicePath()<br>_Setter name:_ set_dynamicServicePath(value)
-
-### dynamicServiceMethod
-
- The name of the method to call on the page or web service 
-
-_Getter name:_ get_dynamicServiceMethod()<br>_Setter name:_ set_dynamicServiceMethod(value)
 
 ### updatePanelID
 
@@ -142,18 +142,18 @@ _Add event handler method:_ add_click(handler)<br>_Remove event handler method:_
 
 
 
-### populating
-
- Fires when tab populating begins 
-
-_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
-
-
-
 ### populated
 
  Fires when tab populating is performed 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
+
+
+### populating
+
+ Fires when tab populating begins 
+
+_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
 
 

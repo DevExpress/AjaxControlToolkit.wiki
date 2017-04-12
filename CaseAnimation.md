@@ -43,7 +43,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, animations, selectScript)](#ctortarget-duration-fps-animations-selectscript) | <br> |
+| [constructor(target, duration, fps, animations, selectScript)](#constructortarget-duration-fps-animations-selectscript) | <br> |
 | [getSelectedIndex()](#getselectedindex) |  Get the index of the animation that is selected to be played. If this returns an index outside the bounds of the child animations array, then nothing is played. <br> |
 
 
@@ -57,7 +57,7 @@ _Getter name:_ get_selectScript()<br>_Setter name:_ set_selectScript(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, animations, selectScript)
+### constructor(target, duration, fps, animations, selectScript)
 
 
 

@@ -26,12 +26,6 @@
 
 ## Client properties
 
-### chartWidth
-
- Width of the chart 
-
-_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
-
 ### chartHeight
 
  Height of the chart 
@@ -44,6 +38,18 @@ _Getter name:_ get_chartHeight()<br>_Setter name:_ set_chartHeight(value)
 
 _Getter name:_ get_chartTitle()<br>_Setter name:_ set_chartTitle(value)
 
+### chartTitleColor
+
+ Font color of the chart title 
+
+_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
+
+### chartWidth
+
+ Width of the chart 
+
+_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+
 ### pieChartClientValues
 
  Provides the list of PieChartValues 
@@ -55,9 +61,3 @@ _Getter name:_ get_pieChartClientValues()<br>_Setter name:_ set_pieChartClientVa
  A theme of the chart 
 
 _Getter name:_ get_theme()<br>_Setter name:_ set_theme(value)
-
-### chartTitleColor
-
- Font color of the chart title 
-
-_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)

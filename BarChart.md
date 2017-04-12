@@ -38,11 +38,23 @@
 
 ## Client properties
 
-### chartWidth
+### baseLineColor
 
- Enables you to customize chart width. 
+ Enables you to set a color of the base lines of the chart. 
 
-_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
+
+### categoriesAxis
+
+ This is a required property. You need to provide a set of values for the category axis to create a bar chart 
+
+_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
+
+### categoryAxisLineColor
+
+ Enables you to set a color of the category axis lines. 
+
+_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
 
 ### chartHeight
 
@@ -56,17 +68,11 @@ _Getter name:_ get_chartHeight()<br>_Setter name:_ set_chartHeight(value)
 
 _Getter name:_ get_chartTitle()<br>_Setter name:_ set_chartTitle(value)
 
-### categoriesAxis
+### chartTitleColor
 
- This is a required property. You need to provide a set of values for the category axis to create a bar chart 
+ Enables you to set a font color of the chart title. 
 
-_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
-
-### clientSeries
-
- A list of series. 
-
-_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
 
 ### chartType
 
@@ -74,23 +80,23 @@ _Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
 
 _Getter name:_ get_chartType()<br>_Setter name:_ set_chartType(value)
 
+### chartWidth
+
+ Enables you to customize chart width. 
+
+_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+
+### clientSeries
+
+ A list of series. 
+
+_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+
 ### theme
 
  Enables you to control the appearance of the bar chart with a Cascading Style Sheet file 
 
 _Getter name:_ get_theme()<br>_Setter name:_ set_theme(value)
-
-### valueAxisLines
-
- Enables you to set interval size for a value axis line. 
-
-_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)
-
-### chartTitleColor
-
- Enables you to set a font color of the chart title. 
-
-_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
 
 ### valueAxisLineColor
 
@@ -98,14 +104,8 @@ _Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value
 
 _Getter name:_ get_valueAxisLineColor()<br>_Setter name:_ set_valueAxisLineColor(value)
 
-### categoryAxisLineColor
+### valueAxisLines
 
- Enables you to set a color of the category axis lines. 
+ Enables you to set interval size for a value axis line. 
 
-_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
-
-### baseLineColor
-
- Enables you to set a color of the base lines of the chart. 
-
-_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
+_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)

@@ -10,7 +10,7 @@
 | --- | --- |
 | CompletionInterval |  Time in milliseconds when the timer will kick in to get suggestions using the web service. The default is 1000 <br> |
 | CompletionListCssClass |  A CSS class that will be used to style the completion list flyout. <br> |
-| CompletionListElementID |  ID of an element that will serve as the completion list. <br> |
+| CompletionListElementID |  ID of an element that will serve as the completion list. <br>_**Remarks:**_ _Deprecated. Use the default flyout and style that using the CssClass properties._ |
 | CompletionListHighlightedItemCssClass |  A CSS class that will be used to style a highlighted item in the autocomplete list. <br> |
 | CompletionListItemCssClass |  A CSS class that will be used to style an item in the autocomplete list. <br> |
 | CompletionSetCount |  A number of suggestions to be provided. The default is 10 <br> |
@@ -57,7 +57,7 @@
 | [delimiterCharacters](#delimitercharacters) |  The character(s) used to seperate words for autocomplete <br> |
 | [enableCaching](#enablecaching) |  Whether suggestions retrieved from the webservice should be cached <br> |
 | [firstRowSelected](#firstrowselected) |  A flag to determine if the first option in the flyout is selected or not. The default is false <br> |
-| [get_onHide](#getonhide) |  Generic OnHide Animation's JSON definition <br> |
+| [get_onHide](#get_onhide) |  Generic OnHide Animation's JSON definition <br> |
 | [highlightedItemCssClass](#highlighteditemcssclass) |  A CSS class name that will be used to style a highlighted item in the list. <br> |
 | [isMultiWord](#ismultiword) |  Whether the behavior is currently in multi-word mode <br> |
 | [minimumPrefixLength](#minimumprefixlength) |  Minimum text prefix length required to call the webservice. The default is 3 <br> |
@@ -97,53 +97,11 @@
 
 ## Client properties
 
-### servicePath
-
- Web service url 
-
-_Getter name:_ get_servicePath()<br>_Setter name:_ set_servicePath(value)
-
-### serviceMethod
-
- Web service method 
-
-_Getter name:_ get_serviceMethod()<br>_Setter name:_ set_serviceMethod(value)
-
-### contextKey
-
- User/page specific context provided to an optional overload of the web method described by ServiceMethod/ServicePath. If the context key is used, it should have the same signature with an additional parameter named contextKey of a string type. 
-
-_Getter name:_ get_contextKey()<br>_Setter name:_ set_contextKey(value)
-
-### useContextKey
-
- Whether or not the ContextKey property should be used. This will be automatically enabled if the ContextKey property is ever set (on either the client or the server). If the context key is used, it should have the same signature with an additional parameter named contextKey of a string type. The default is false 
-
-_Getter name:_ get_useContextKey()<br>_Setter name:_ set_useContextKey(value)
-
-### minimumPrefixLength
-
- Minimum text prefix length required to call the webservice. The default is 3 
-
-_Getter name:_ get_minimumPrefixLength()<br>_Setter name:_ set_minimumPrefixLength(value)
-
-### completionSetCount
-
- Maximum completion set size. The default is 10 
-
-_Getter name:_ get_completionSetCount()<br>_Setter name:_ set_completionSetCount(value)
-
 ### completionInterval
 
  Auto completion timer interval in milliseconds. The default is 1000 
 
 _Getter name:_ get_completionInterval()<br>_Setter name:_ set_completionInterval(value)
-
-### completionListElementID
-
- ID of the completion div element 
-
-_Getter name:_ get_completionListElementID()<br>_Setter name:_ set_completionListElementID(value)
 
 ### completionList
 
@@ -151,17 +109,17 @@ _Getter name:_ get_completionListElementID()<br>_Setter name:_ set_completionLis
 
 _Getter name:_ get_completionList()<br>_Setter name:_ set_completionList(value)
 
-### enableCaching
-
- Whether suggestions retrieved from the webservice should be cached 
-
-_Getter name:_ get_enableCaching()<br>_Setter name:_ set_enableCaching(value)
-
 ### completionListCssClass
 
  A CSS class name that will be used to style the completion list element. 
 
 _Getter name:_ get_completionListCssClass()<br>_Setter name:_ set_completionListCssClass(value)
+
+### completionListElementID
+
+ ID of the completion div element 
+
+_Getter name:_ get_completionListElementID()<br>_Setter name:_ set_completionListElementID(value)
 
 ### completionListItemCssClass
 
@@ -169,11 +127,17 @@ _Getter name:_ get_completionListCssClass()<br>_Setter name:_ set_completionList
 
 _Getter name:_ get_completionListItemCssClass()<br>_Setter name:_ set_completionListItemCssClass(value)
 
-### highlightedItemCssClass
+### completionSetCount
 
- A CSS class name that will be used to style a highlighted item in the list. 
+ Maximum completion set size. The default is 10 
 
-_Getter name:_ get_highlightedItemCssClass()<br>_Setter name:_ set_highlightedItemCssClass(value)
+_Getter name:_ get_completionSetCount()<br>_Setter name:_ set_completionSetCount(value)
+
+### contextKey
+
+ User/page specific context provided to an optional overload of the web method described by ServiceMethod/ServicePath. If the context key is used, it should have the same signature with an additional parameter named contextKey of a string type. 
+
+_Getter name:_ get_contextKey()<br>_Setter name:_ set_contextKey(value)
 
 ### delimiterCharacters
 
@@ -181,23 +145,47 @@ _Getter name:_ get_highlightedItemCssClass()<br>_Setter name:_ set_highlightedIt
 
 _Getter name:_ get_delimiterCharacters()<br>_Setter name:_ set_delimiterCharacters(value)
 
+### enableCaching
+
+ Whether suggestions retrieved from the webservice should be cached 
+
+_Getter name:_ get_enableCaching()<br>_Setter name:_ set_enableCaching(value)
+
 ### firstRowSelected
 
  A flag to determine if the first option in the flyout is selected or not. The default is false 
 
 _Getter name:_ get_firstRowSelected()<br>_Setter name:_ set_firstRowSelected(value)
 
-### showOnlyCurrentWordInCompletionListItem
+### get_onHide
 
- If Delimiter characters are specified and showOnlyCurrentWordInCompletionListItem is set to true, then the completion list displays suggestions just for the current word, otherwise, it displays the whole string that will show up in the TextBox if that item is selected, which is the current default. The default is false 
+ Generic OnHide Animation's JSON definition 
 
-_Getter name:_ get_showOnlyCurrentWordInCompletionListItem()<br>_Setter name:_ set_showOnlyCurrentWordInCompletionListItem(value)
+_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
+
+### highlightedItemCssClass
+
+ A CSS class name that will be used to style a highlighted item in the list. 
+
+_Getter name:_ get_highlightedItemCssClass()<br>_Setter name:_ set_highlightedItemCssClass(value)
 
 ### isMultiWord
 
  Whether the behavior is currently in multi-word mode 
 
 _Getter name:_ get_isMultiword()
+
+### minimumPrefixLength
+
+ Minimum text prefix length required to call the webservice. The default is 3 
+
+_Getter name:_ get_minimumPrefixLength()<br>_Setter name:_ set_minimumPrefixLength(value)
+
+### onHideBehavior
+
+ Generic OnHide Animation's behavior 
+
+_Getter name:_ get_onHideBehavior()
 
 ### onShow
 
@@ -211,17 +199,29 @@ _Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
 
 _Getter name:_ get_onShowBehavior()
 
-### get_onHide
+### serviceMethod
 
- Generic OnHide Animation's JSON definition 
+ Web service method 
 
-_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
+_Getter name:_ get_serviceMethod()<br>_Setter name:_ set_serviceMethod(value)
 
-### onHideBehavior
+### servicePath
 
- Generic OnHide Animation's behavior 
+ Web service url 
 
-_Getter name:_ get_onHideBehavior()
+_Getter name:_ get_servicePath()<br>_Setter name:_ set_servicePath(value)
+
+### showOnlyCurrentWordInCompletionListItem
+
+ If Delimiter characters are specified and showOnlyCurrentWordInCompletionListItem is set to true, then the completion list displays suggestions just for the current word, otherwise, it displays the whole string that will show up in the TextBox if that item is selected, which is the current default. The default is false 
+
+_Getter name:_ get_showOnlyCurrentWordInCompletionListItem()<br>_Setter name:_ set_showOnlyCurrentWordInCompletionListItem(value)
+
+### useContextKey
+
+ Whether or not the ContextKey property should be used. This will be automatically enabled if the ContextKey property is ever set (on either the client or the server). If the context key is used, it should have the same signature with an additional parameter named contextKey of a string type. The default is false 
+
+_Getter name:_ get_useContextKey()<br>_Setter name:_ set_useContextKey(value)
 
 ## Methods
 
@@ -243,29 +243,61 @@ _Params:_
 
 ## Client methods
 
-### showPopup()
-
- Shows the completion list popup 
-
 ### hidePopup()
 
  Hides the completion list popup 
-
-### onShow()
-
- Play the OnShow animation 
 
 ### onHide()
 
  Play the OnHide animation 
 
+### onShow()
+
+ Play the OnShow animation 
+
+### showPopup()
+
+ Shows the completion list popup 
+
 ## Client events
 
-### populating
+### hidden
 
- Occurs when a control is populating. 
+ Occurs when a control is hidden. 
 
-_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Occurs when a control is hiding. 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
+
+### itemOut
+
+ Occurs when the mouse cursor is out of the item. 
+
+_Add event handler method:_ add_itemOut(handler)<br>_Remove event handler method:_ remove_itemOut(handler)<br>_Raise event method:_ raise_itemOut()
+
+
+
+### itemOver
+
+ Occurs when the mouse cursor is over item. 
+
+_Add event handler method:_ add_itemOver(handler)<br>_Remove event handler method:_ remove_itemOver(handler)<br>_Raise event method:_ raise_itemOver()
+
+
+
+### itemSelected
+
+ Occurs when an item is selected. 
+
+_Add event handler method:_ add_itemSelected(handler)<br>_Remove event handler method:_ remove_itemSelected(handler)<br>_Raise event method:_ raise_itemSelected()
 
 
 
@@ -274,6 +306,14 @@ _Add event handler method:_ add_populating(handler)<br>_Remove event handler met
  Occurs when a control is populated. 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
+
+
+### populating
+
+ Occurs when a control is populating. 
+
+_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
 
 
 
@@ -290,45 +330,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Occurs when a control is shown. 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### hiding
-
- Occurs when a control is hiding. 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Occurs when a control is hidden. 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
-
-
-
-### itemSelected
-
- Occurs when an item is selected. 
-
-_Add event handler method:_ add_itemSelected(handler)<br>_Remove event handler method:_ remove_itemSelected(handler)<br>_Raise event method:_ raise_itemSelected()
-
-
-
-### itemOver
-
- Occurs when the mouse cursor is over item. 
-
-_Add event handler method:_ add_itemOver(handler)<br>_Remove event handler method:_ remove_itemOver(handler)<br>_Raise event method:_ raise_itemOver()
-
-
-
-### itemOut
-
- Occurs when the mouse cursor is out of the item. 
-
-_Add event handler method:_ add_itemOut(handler)<br>_Remove event handler method:_ remove_itemOut(handler)<br>_Raise event method:_ raise_itemOut()
 
 

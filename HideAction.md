@@ -43,7 +43,8 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, visible)](#ctortarget-duration-fps-visible) | <br> |
+| [constructor(target, duration, fps, visible)](#constructortarget-duration-fps-visible) | <br> |
+| [doAction()](#doaction) |  Hides the target element. <br> |
 
 
 ## Client properties
@@ -56,7 +57,7 @@ _Getter name:_ get_visible()<br>_Setter name:_ set_visible(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, visible)
+### constructor(target, duration, fps, visible)
 
 
 
@@ -81,3 +82,7 @@ _Params:_
     * _Type:_ Boolean
     * _Description:_ true to show the target, false to hide it. The default value is false.
 
+
+### doAction()
+
+ Hides the target element. 

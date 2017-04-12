@@ -35,6 +35,12 @@
 
 ## Client properties
 
+### borderColor
+
+ A string that contains the color of the border and therefore of the rounded corners 
+
+_Getter name:_ get_borderColor()<br>_Setter name:_ set_borderColor(value)
+
 ### color
 
  A string that contains the background color of the rounded corner areas 
@@ -43,23 +49,17 @@ _**Remarks:**_ _By default, this property gets the background color of the panel
 
 _Getter name:_ get_color()<br>_Setter name:_ set_color(value)
 
-### radius
-
- An integer value that specifies the radius of the corners (and the height of the added area). The default is 5 The default is 5 
-
-_Getter name:_ get_radius()<br>_Setter name:_ set_radius(value)
-
 ### corners
 
  A Sys.Extended.UI.BoxCorners object that specifies which corners should be rounded 
 
 _Getter name:_ get_corners()<br>_Setter name:_ set_corners(value)
 
-### borderColor
+### radius
 
- A string that contains the color of the border and therefore of the rounded corners 
+ An integer value that specifies the radius of the corners (and the height of the added area). The default is 5 The default is 5 
 
-_Getter name:_ get_borderColor()<br>_Setter name:_ set_borderColor(value)
+_Getter name:_ get_radius()<br>_Setter name:_ set_radius(value)
 
 ## Client methods
 

@@ -102,57 +102,23 @@
 
 ## Client properties
 
-### sliderInitialized
+### boundControlID
 
- Determines whether or not this slider is initialized 
+ ID of a control to use for a single handle 
 
-_**Remarks:**_ _For backward compatibility with the original slider_
+_Getter name:_ get_boundControlID()<br>_Setter name:_ set_boundControlID(value)
 
-_Getter name:_ get_sliderInitialized()
+### cssClass
 
-### values
+ A master style to apply to slider graphical elements 
 
- A list of all handle values as a comma-delimited string 
+_Getter name:_ get_cssClass()<br>_Setter name:_ set_cssClass(value)
 
-_**Remarks:**_ _This is required for automated toolkit test behavior. Returns a comma-delimited string of handle values_
+### decimals
 
-_Getter name:_ get_values()
+ The number of decimal digits in a single slider's value 
 
-### value
-
- A value of a single bound control for backward compatibility of the existing slider and tests. Can be used only in this context 
-
-_Getter name:_ get_value()<br>_Setter name:_ set_value(value)
-
-### minimum
-
- The lowest value on the slider 
-
-_Getter name:_ get_minimum()<br>_Setter name:_ set_minimum(value)
-
-### maximum
-
- The highest value on the slider 
-
-_Getter name:_ get_maximum()<br>_Setter name:_ set_maximum(value)
-
-### length
-
- The slider rail length in pixels 
-
-_Getter name:_ get_length()<br>_Setter name:_ set_length(value)
-
-### steps
-
- Determines the number of discrete locations on the slider. Otherwise, the slider is continous 
-
-_Getter name:_ get_steps()<br>_Setter name:_ set_steps(value)
-
-### orientation
-
- Determines if the slider's orientation is horizontal or vertical 
-
-_Getter name:_ get_orientation()<br>_Setter name:_ set_orientation(value)
+_Getter name:_ get_decimals()<br>_Setter name:_ set_decimals(value)
 
 ### enableHandleAnimation
 
@@ -160,59 +126,11 @@ _Getter name:_ get_orientation()<br>_Setter name:_ set_orientation(value)
 
 _Getter name:_ get_enableHandleAnimation()<br>_Setter name:_ set_enableHandleAnimation(value)
 
-### handleAnimationDuration
-
- Determines the total duration of the animation effect in seconds 
-
-_Getter name:_ get_handleAnimationDuration()<br>_Setter name:_ set_handleAnimationDuration(value)
-
-### raiseChangeOnlyOnMouseUp
-
- Determines if changes events to the slider's values are raised during dragging. Otherwise, they are raised when dragging is completed 
-
-_Getter name:_ get_raiseChangeOnlyOnMouseUp()<br>_Setter name:_ set_raiseChangeOnlyOnMouseUp(value)
-
-### showInnerRail
-
- Determines if the slider will show an inner selected range rail. Otherwise, it will be displayed as a uniform rail 
-
-_Getter name:_ get_showInnerRail()<br>_Setter name:_ set_showInnerRail(value)
-
-### showHandleHoverStyle
-
- Determines if the slider handles will show a style effect when they are hovered over 
-
-_Getter name:_ get_showHandleHoverStyle()<br>_Setter name:_ set_showHandleHoverStyle(value)
-
-### showHandleDragStyle
-
- Determines if the slider handles will show a style effect when they are being dragged 
-
-_Getter name:_ get_showHandleDragStyle()<br>_Setter name:_ set_showHandleDragStyle(value)
-
-### innerRailStyle
-
- Determines how the inner rail style is handled 
-
-_Getter name:_ get_innerRailStyle()<br>_Setter name:_ set_innerRailStyle(value)
-
 ### enableInnerRangeDrag
 
  Determines if the inner rail range can be dragged as a whole moving both handles defining it 
 
 _Getter name:_ get_enableInnerRangeDrag()<br>_Setter name:_ set_enableInnerRangeDrag(value)
-
-### enableRailClick
-
- Determines if clicking the rail will detect and move the closest handle 
-
-_Getter name:_ get_enableRailClick()<br>_Setter name:_ set_enableRailClick(value)
-
-### isReadOnly
-
- Determines if the slider and its values can be manipulated 
-
-_Getter name:_ get_isReadOnly()<br>_Setter name:_ set_isReadOnly(value)
 
 ### enableKeyboard
 
@@ -226,35 +144,17 @@ _Getter name:_ get_enableKeyboard()<br>_Setter name:_ set_enableKeyboard(value)
 
 _Getter name:_ get_enableMouseWheel()<br>_Setter name:_ set_enableMouseWheel(value)
 
-### increment
+### enableRailClick
 
- Determines the number of slider points to increment or decrement using the keyboard or mouse wheel. It is ignored if the steps property is used 
+ Determines if clicking the rail will detect and move the closest handle 
 
-_Getter name:_ get_increment()<br>_Setter name:_ set_increment(value)
+_Getter name:_ get_enableRailClick()<br>_Setter name:_ set_enableRailClick(value)
 
-### tooltipText
+### handleAnimationDuration
 
- Determines the text to display as a tooltip; {0} denotes the current handle's value in the format string 
+ Determines the total duration of the animation effect in seconds 
 
-_Getter name:_ get_tooltipText()<br>_Setter name:_ set_tooltipText(value)
-
-### multiHandleSliderTargets
-
- The list of controls used to bind slider handle values. These should be Label or TextBox controls 
-
-_Getter name:_ get_multiHandleSliderTargets()<br>_Setter name:_ set_multiHandleSliderTargets(value)
-
-### cssClass
-
- A master style to apply to slider graphical elements 
-
-_Getter name:_ get_cssClass()<br>_Setter name:_ set_cssClass(value)
-
-### boundControlID
-
- ID of a control to use for a single handle 
-
-_Getter name:_ get_boundControlID()<br>_Setter name:_ set_boundControlID(value)
+_Getter name:_ get_handleAnimationDuration()<br>_Setter name:_ set_handleAnimationDuration(value)
 
 ### handleCssClass
 
@@ -268,17 +168,117 @@ _Getter name:_ get_handleCssClass()<br>_Setter name:_ set_handleCssClass(value)
 
 _Getter name:_ get_handleImageUrl()<br>_Setter name:_ set_handleImageUrl(value)
 
+### increment
+
+ Determines the number of slider points to increment or decrement using the keyboard or mouse wheel. It is ignored if the steps property is used 
+
+_Getter name:_ get_increment()<br>_Setter name:_ set_increment(value)
+
+### innerRailStyle
+
+ Determines how the inner rail style is handled 
+
+_Getter name:_ get_innerRailStyle()<br>_Setter name:_ set_innerRailStyle(value)
+
+### isReadOnly
+
+ Determines if the slider and its values can be manipulated 
+
+_Getter name:_ get_isReadOnly()<br>_Setter name:_ set_isReadOnly(value)
+
+### length
+
+ The slider rail length in pixels 
+
+_Getter name:_ get_length()<br>_Setter name:_ set_length(value)
+
+### maximum
+
+ The highest value on the slider 
+
+_Getter name:_ get_maximum()<br>_Setter name:_ set_maximum(value)
+
+### minimum
+
+ The lowest value on the slider 
+
+_Getter name:_ get_minimum()<br>_Setter name:_ set_minimum(value)
+
+### multiHandleSliderTargets
+
+ The list of controls used to bind slider handle values. These should be Label or TextBox controls 
+
+_Getter name:_ get_multiHandleSliderTargets()<br>_Setter name:_ set_multiHandleSliderTargets(value)
+
+### orientation
+
+ Determines if the slider's orientation is horizontal or vertical 
+
+_Getter name:_ get_orientation()<br>_Setter name:_ set_orientation(value)
+
 ### railCssClass
 
  A CSS class for the slider's rail element 
 
 _Getter name:_ get_railCssClass()<br>_Setter name:_ set_railCssClass(value)
 
-### decimals
+### raiseChangeOnlyOnMouseUp
 
- The number of decimal digits in a single slider's value 
+ Determines if changes events to the slider's values are raised during dragging. Otherwise, they are raised when dragging is completed 
 
-_Getter name:_ get_decimals()<br>_Setter name:_ set_decimals(value)
+_Getter name:_ get_raiseChangeOnlyOnMouseUp()<br>_Setter name:_ set_raiseChangeOnlyOnMouseUp(value)
+
+### showHandleDragStyle
+
+ Determines if the slider handles will show a style effect when they are being dragged 
+
+_Getter name:_ get_showHandleDragStyle()<br>_Setter name:_ set_showHandleDragStyle(value)
+
+### showHandleHoverStyle
+
+ Determines if the slider handles will show a style effect when they are hovered over 
+
+_Getter name:_ get_showHandleHoverStyle()<br>_Setter name:_ set_showHandleHoverStyle(value)
+
+### showInnerRail
+
+ Determines if the slider will show an inner selected range rail. Otherwise, it will be displayed as a uniform rail 
+
+_Getter name:_ get_showInnerRail()<br>_Setter name:_ set_showInnerRail(value)
+
+### sliderInitialized
+
+ Determines whether or not this slider is initialized 
+
+_**Remarks:**_ _For backward compatibility with the original slider_
+
+_Getter name:_ get_sliderInitialized()
+
+### steps
+
+ Determines the number of discrete locations on the slider. Otherwise, the slider is continous 
+
+_Getter name:_ get_steps()<br>_Setter name:_ set_steps(value)
+
+### tooltipText
+
+ Determines the text to display as a tooltip; {0} denotes the current handle's value in the format string 
+
+_Getter name:_ get_tooltipText()<br>_Setter name:_ set_tooltipText(value)
+
+### value
+
+ A value of a single bound control for backward compatibility of the existing slider and tests. Can be used only in this context 
+
+_Getter name:_ get_value()<br>_Setter name:_ set_value(value)
+
+### values
+
+ A list of all handle values as a comma-delimited string 
+
+_**Remarks:**_ _This is required for automated toolkit test behavior. Returns a comma-delimited string of handle values_
+
+_Getter name:_ get_values()
 
 ## Client methods
 
@@ -292,6 +292,18 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Handle index
 
+
+### onDrag()
+
+ Raises the OnDrag event 
+
+### onDragEnd()
+
+ Raises the OnDragEnd event 
+
+### onDragStart()
+
+ Raises the OnDragStart event 
 
 ### setValue(index, value)
 
@@ -309,35 +321,7 @@ _Params:_
     * _Description:_ Value
 
 
-### onDragStart()
-
- Raises the OnDragStart event 
-
-### onDrag()
-
- Raises the OnDrag event 
-
-### onDragEnd()
-
- Raises the OnDragEnd event 
-
 ## Client events
-
-### load
-
- The event is raised when the slider is completely loaded on the page 
-
-_Add event handler method:_ add_load(handler)<br>_Remove event handler method:_ remove_load(handler)
-
-
-
-### dragStart
-
- The event is raised when a user initiates the drag operation on the slider 
-
-_Add event handler method:_ add_dragStart(handler)<br>_Remove event handler method:_ remove_dragStart(handler)
-
-
 
 ### drag
 
@@ -352,6 +336,22 @@ _Add event handler method:_ add_drag(handler)<br>_Remove event handler method:_ 
  The event is raised when the user drops the slider 
 
 _Add event handler method:_ add_dragEnd(handler)<br>_Remove event handler method:_ remove_dragEnd(handler)
+
+
+
+### dragStart
+
+ The event is raised when a user initiates the drag operation on the slider 
+
+_Add event handler method:_ add_dragStart(handler)<br>_Remove event handler method:_ remove_dragStart(handler)
+
+
+
+### load
+
+ The event is raised when the slider is completely loaded on the page 
+
+_Add event handler method:_ add_load(handler)<br>_Remove event handler method:_ remove_load(handler)
 
 
 

@@ -40,17 +40,17 @@
 
 ## Client properties
 
-### onUpdating
+### alwaysFinishOnUpdatingAnimation
 
- Generic animation played as when any UpdatePanel begins updating 
+ An optional property that makes sure the OnUpdated event will fire only after the onUpdating event is completed 
 
-_Getter name:_ get_onUpdating()<br>_Setter name:_ set_onUpdating(value)
+_Getter name:_ get_alwaysFinishOnUpdatingAnimation()<br>_Setter name:_ set_alwaysFinishOnUpdatingAnimation(value)
 
-### onUpdatingBehavior
+### childrenAsTriggers
 
- Generic OnUpdating Animation's behavior 
+ An optional property that enables update panel animation if the postback is caused by a panel's immediate children 
 
-_Getter name:_ get_onUpdatingBehavior()
+_Getter name:_ get_childrenAsTriggers()<br>_Setter name:_ set_childrenAsTriggers(value)
 
 ### onUpdated
 
@@ -64,11 +64,17 @@ _Getter name:_ get_onUpdated()<br>_Setter name:_ set_onUpdated(value)
 
 _Getter name:_ get_onUpdatedBehavior()
 
-### alwaysFinishOnUpdatingAnimation
+### onUpdating
 
- An optional property that makes sure the OnUpdated event will fire only after the onUpdating event is completed 
+ Generic animation played as when any UpdatePanel begins updating 
 
-_Getter name:_ get_alwaysFinishOnUpdatingAnimation()<br>_Setter name:_ set_alwaysFinishOnUpdatingAnimation(value)
+_Getter name:_ get_onUpdating()<br>_Setter name:_ set_onUpdating(value)
+
+### onUpdatingBehavior
+
+ Generic OnUpdating Animation's behavior 
+
+_Getter name:_ get_onUpdatingBehavior()
 
 ### triggerControlsClientID
 
@@ -76,23 +82,17 @@ _Getter name:_ get_alwaysFinishOnUpdatingAnimation()<br>_Setter name:_ set_alway
 
 _Getter name:_ get_triggerControlsClientID()<br>_Setter name:_ set_triggerControlsClientID(value)
 
-### updatePanelID
-
- ID of the target update panel 
-
-_Getter name:_ get_updatePanelID()<br>_Setter name:_ set_updatePanelID(value)
-
 ### updatePanelClientID
 
  Client ID of the target update panel 
 
 _Getter name:_ get_updatePanelClientID()<br>_Setter name:_ set_updatePanelClientID(value)
 
-### childrenAsTriggers
+### updatePanelID
 
- An optional property that enables update panel animation if the postback is caused by a panel's immediate children 
+ ID of the target update panel 
 
-_Getter name:_ get_childrenAsTriggers()<br>_Setter name:_ set_childrenAsTriggers(value)
+_Getter name:_ get_updatePanelID()<br>_Setter name:_ set_updatePanelID(value)
 
 ## Methods
 

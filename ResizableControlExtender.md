@@ -68,17 +68,11 @@ _Getter name:_ get_handleOffsetX()<br>_Setter name:_ set_handleOffsetX(value)
 
 _Getter name:_ get_handleOffsetY()<br>_Setter name:_ set_handleOffsetY(value)
 
-### minimumWidth
+### maximumHeight
 
- Minimum width of the resizable element 
+ Maximum height of the resizable element 
 
-_Getter name:_ get_minimumWidth()<br>_Setter name:_ set_minimumWidth(value)
-
-### minimumHeight
-
- Minimum height of the resizable element 
-
-_Getter name:_ get_minimumHeight()<br>_Setter name:_ set_minimumHeight(value)
+_Getter name:_ get_maximumHeight()<br>_Setter name:_ set_maximumHeight(value)
 
 ### maximumWidth
 
@@ -86,17 +80,17 @@ _Getter name:_ get_minimumHeight()<br>_Setter name:_ set_minimumHeight(value)
 
 _Getter name:_ get_maximumWidth()<br>_Setter name:_ set_maximumWidth(value)
 
-### maximumHeight
+### minimumHeight
 
- Maximum height of the resizable element 
+ Minimum height of the resizable element 
 
-_Getter name:_ get_maximumHeight()<br>_Setter name:_ set_maximumHeight(value)
+_Getter name:_ get_minimumHeight()<br>_Setter name:_ set_minimumHeight(value)
 
-### resizing
+### minimumWidth
 
- The Resizing event handler 
+ Minimum width of the resizable element 
 
-_Getter name:_ get_resizing()<br>_Setter name:_ set_resizing(value)
+_Getter name:_ get_minimumWidth()<br>_Setter name:_ set_minimumWidth(value)
 
 ### resize
 
@@ -110,6 +104,12 @@ _Getter name:_ get_resize()<br>_Setter name:_ set_resize(value)
 
 _Getter name:_ get_resizeBegin()<br>_Setter name:_ set_resizeBegin(value)
 
+### resizing
+
+ The Resizing event handler 
+
+_Getter name:_ get_resizing()<br>_Setter name:_ set_resizing(value)
+
 ### size
 
  Size of the target (of the form {width, height}) 
@@ -117,14 +117,6 @@ _Getter name:_ get_resizeBegin()<br>_Setter name:_ set_resizeBegin(value)
 _Getter name:_ get_size()<br>_Setter name:_ set_size(value)
 
 ## Client events
-
-### resizing
-
- Fires as the element is being resized 
-
-_Add event handler method:_ add_resizing(handler)<br>_Remove event handler method:_ remove_resizing(handler)<br>_Raise event method:_ raise_resizing()
-
-
 
 ### resize
 
@@ -139,5 +131,13 @@ _Add event handler method:_ add_resize(handler)<br>_Remove event handler method:
  Fires when the element starts being resized 
 
 _Add event handler method:_ add_resizeBegin(handler)<br>_Remove event handler method:_ remove_resizeBegin(handler)<br>_Raise event method:_ raise_resizeBegin()
+
+
+
+### resizing
+
+ Fires as the element is being resized 
+
+_Add event handler method:_ add_resizing(handler)<br>_Remove event handler method:_ remove_resizing(handler)<br>_Raise event method:_ raise_resizing()
 
 

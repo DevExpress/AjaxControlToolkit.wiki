@@ -31,11 +31,11 @@
 
 ## Client properties
 
-### watermarkText
+### text
 
- Text to show when the control has no value 
+ Text of the target TextBox 
 
-_Getter name:_ get_watermarkText()<br>_Setter name:_ set_watermarkText(value)
+_Getter name:_ get_text()<br>_Setter name:_ set_text(value)
 
 ### watermarkCssClass
 
@@ -43,11 +43,11 @@ _Getter name:_ get_watermarkText()<br>_Setter name:_ set_watermarkText(value)
 
 _Getter name:_ get_watermarkCssClass()<br>_Setter name:_ set_watermarkCssClass(value)
 
-### text
+### watermarkText
 
- Text of the target TextBox 
+ Text to show when the control has no value 
 
-_Getter name:_ get_text()<br>_Setter name:_ set_text(value)
+_Getter name:_ get_watermarkText()<br>_Setter name:_ set_watermarkText(value)
 
 ## Client methods
 

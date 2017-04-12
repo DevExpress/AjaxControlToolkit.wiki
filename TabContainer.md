@@ -67,23 +67,17 @@
 
 ## Client properties
 
-### activeTabIndex
-
- The first tab to show 
-
-_Getter name:_ get_activeTabIndex()<br>_Setter name:_ set_activeTabIndex(value)
-
-### tabs
-
- A collection of tabs 
-
-_Getter name:_ get_tabs()
-
 ### activeTab
 
  The currently active tab 
 
 _Getter name:_ get_activeTab()<br>_Setter name:_ set_activeTab(value)
+
+### activeTabIndex
+
+ The first tab to show 
+
+_Getter name:_ get_activeTabIndex()<br>_Setter name:_ set_activeTabIndex(value)
 
 ### autoPostBackId
 
@@ -91,11 +85,23 @@ _Getter name:_ get_activeTab()<br>_Setter name:_ set_activeTab(value)
 
 _Getter name:_ get_autoPostBackId()<br>_Setter name:_ set_autoPostBackId(value)
 
+### onDemand
+
+ Determines whether or not to render/load tabs on demand or all tabs on page load 
+
+_Getter name:_ get_onDemand()<br>_Setter name:_ set_onDemand(value)
+
 ### scrollBars
 
  Determines whether or not to display scrollbars (None, Horizontal, Vertical, Both, Auto) in the TabContainer body 
 
 _Getter name:_ get_scrollBars()<br>_Setter name:_ set_scrollBars(value)
+
+### tabs
+
+ A collection of tabs 
+
+_Getter name:_ get_tabs()
 
 ### tabStripPlacement
 
@@ -108,12 +114,6 @@ _Getter name:_ get_tabStripPlacement()<br>_Setter name:_ set_tabStripPlacement(v
  Determines whether or not to render tabs on the left or right side of the container 
 
 _Getter name:_ get_useVerticalStripPlacement()<br>_Setter name:_ set_useVerticalStripPlacement(value)
-
-### onDemand
-
- Determines whether or not to render/load tabs on demand or all tabs on page load 
-
-_Getter name:_ get_onDemand()<br>_Setter name:_ set_onDemand(value)
 
 ## Client methods
 
@@ -131,6 +131,17 @@ _Params:_
 ### getLastTab(includeDisabled)
 
  Returns TabContainer's last tab 
+
+_Params:_
+
+* **includeDisabled**
+    * _Type:_ Boolean
+    * _Description:_ Include disabled tabs
+
+
+### getNearestTab(includeDisabled)
+
+ Returns TabContainer's nearest tab 
 
 _Params:_
 
@@ -159,17 +170,6 @@ _Params:_
 * **includeDisabled**
     * _Type:_ Boolean
     * _Description:_ Include disabled Tabs
-
-
-### getNearestTab(includeDisabled)
-
- Returns TabContainer's nearest tab 
-
-_Params:_
-
-* **includeDisabled**
-    * _Type:_ Boolean
-    * _Description:_ Include disabled tabs
 
 
 ### saveClientState()

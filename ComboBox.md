@@ -72,48 +72,6 @@
 
 ## Client properties
 
-### comboTableControl
-
- A ComboBox table control. 
-
-_Getter name:_ get_comboTableControl()<br>_Setter name:_ set_comboTableControl(value)
-
-### textBoxControl
-
- A TextBox control. 
-
-_Getter name:_ get_textBoxControl()<br>_Setter name:_ set_textBoxControl(value)
-
-### buttonControl
-
- A Button control. 
-
-_Getter name:_ get_buttonControl()<br>_Setter name:_ set_buttonControl(value)
-
-### optionListControl
-
- An OptionList control. 
-
-_Getter name:_ get_optionListControl()<br>_Setter name:_ set_optionListControl(value)
-
-### hiddenFieldControl
-
- A hidden field control. 
-
-_Getter name:_ get_hiddenFieldControl()<br>_Setter name:_ set_hiddenFieldControl(value)
-
-### selectedIndex
-
- The ComboBox selected item index. 
-
-_Getter name:_ get_selectedIndex()<br>_Setter name:_ set_selectedIndex(value)
-
-### autoPostBack
-
- Determined whether or not to use AutoPostBack. 
-
-_Getter name:_ get_autoPostBack()<br>_Setter name:_ set_autoPostBack(value)
-
 ### autoCompleteMode
 
  Determines how the ComboBox automatically completes typed text. 
@@ -121,6 +79,30 @@ _Getter name:_ get_autoPostBack()<br>_Setter name:_ set_autoPostBack(value)
 _**Remarks:**_ _When "Suggest" is specified, the ComboBox will show the list, highlight the first matched item, and if necessary, scroll the list to show the highlighted item. If "Append" is specified, the ComboBox will append the remainder of the first matched item to the user-typed text and highlight the appended text. When "SuggestAppend" is specified, both of the above behaviors are applied. If "None" (the default value) is specified, the ComboBox's auto-complete behaviors are disabled._
 
 _Getter name:_ get_autoCompleteMode()<br>_Setter name:_ set_autoCompleteMode(value)
+
+### autoPostBack
+
+ Determined whether or not to use AutoPostBack. 
+
+_Getter name:_ get_autoPostBack()<br>_Setter name:_ set_autoPostBack(value)
+
+### buttonControl
+
+ A Button control. 
+
+_Getter name:_ get_buttonControl()<br>_Setter name:_ set_buttonControl(value)
+
+### caseSensitive
+
+ Specifies whether user-typed text matches items in the list in a case-sensitive manner. The default is false. 
+
+_Getter name:_ get_caseSensitive()<br>_Setter name:_ set_caseSensitive(value)
+
+### comboTableControl
+
+ A ComboBox table control. 
+
+_Getter name:_ get_comboTableControl()<br>_Setter name:_ set_comboTableControl(value)
 
 ### dropDownStyle
 
@@ -130,17 +112,35 @@ _**Remarks:**_ _If "DropDownList" is specified, users are not allowed to enter t
 
 _Getter name:_ get_dropDownStyle()<br>_Setter name:_ set_dropDownStyle(value)
 
-### caseSensitive
+### hiddenFieldControl
 
- Specifies whether user-typed text matches items in the list in a case-sensitive manner. The default is false. 
+ A hidden field control. 
 
-_Getter name:_ get_caseSensitive()<br>_Setter name:_ set_caseSensitive(value)
+_Getter name:_ get_hiddenFieldControl()<br>_Setter name:_ set_hiddenFieldControl(value)
 
 ### listItemHoverCssClass
 
  When specified, replaces the default styles applied to highlighted items in the list with a custom css class. 
 
 _Getter name:_ get_listItemHoverCssClass()<br>_Setter name:_ set_listItemHoverCssClass(value)
+
+### optionListControl
+
+ An OptionList control. 
+
+_Getter name:_ get_optionListControl()<br>_Setter name:_ set_optionListControl(value)
+
+### selectedIndex
+
+ The ComboBox selected item index. 
+
+_Getter name:_ get_selectedIndex()<br>_Setter name:_ set_selectedIndex(value)
+
+### textBoxControl
+
+ A TextBox control. 
+
+_Getter name:_ get_textBoxControl()<br>_Setter name:_ set_textBoxControl(value)
 
 ## Methods
 

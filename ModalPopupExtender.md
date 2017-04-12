@@ -70,41 +70,17 @@
 
 ## Client properties
 
-### popupControlID
-
- ID of an element to display as a modal popup 
-
-_Getter name:_ get_popupControlID()<br>_Setter name:_ set_popupControlID(value)
-
-### x
-
- The distance from the left side of the modal popup to the left border of the browser window in pixels 
-
-_Getter name:_ get_x()<br>_Setter name:_ set_x(value)
-
-### y
-
- The distance from the top side of the modal popup to the top border of the browser window in pixels 
-
-_Getter name:_ get_y()<br>_Setter name:_ set_y(value)
-
-### popupDragHandleControlID
-
- ID of an element to display as a drag handle for the modal popup 
-
-_Getter name:_ get_popupDragHandleControlID()<br>_Setter name:_ set_popupDragHandleControlID(value)
-
 ### backgroundCssClass
 
  A CSS class to apply to the background when the modal popup is displayed 
 
 _Getter name:_ get_backgroundCssClass()<br>_Setter name:_ set_backgroundCssClass(value)
 
-### dropShadow
+### cancelControlID
 
- A Boolean value that specifies whether or not a drop shadow should be added to the modal popup 
+ ID of an element that cancels the modal popup 
 
-_Getter name:_ get_dropShadow()<br>_Setter name:_ set_dropShadow(value)
+_Getter name:_ get_cancelControlID()<br>_Setter name:_ set_cancelControlID(value)
 
 ### drag
 
@@ -114,23 +90,17 @@ _**Remarks:**_ _This property is obsolete._
 
 _Getter name:_ get_drag()<br>_Setter name:_ set_drag(value)
 
+### dropShadow
+
+ A Boolean value that specifies whether or not a drop shadow should be added to the modal popup 
+
+_Getter name:_ get_dropShadow()<br>_Setter name:_ set_dropShadow(value)
+
 ### okControlID
 
  ID of an element that dismisses the modal popup 
 
 _Getter name:_ get_okControlID()<br>_Setter name:_ set_okControlID(value)
-
-### cancelControlID
-
- ID of an element that cancels the modal popup 
-
-_Getter name:_ get_cancelControlID()<br>_Setter name:_ set_cancelControlID(value)
-
-### onOkScript
-
- A script to run when the modal popup is dismissed by the element specified using the okControlID property 
-
-_Getter name:_ get_onOkScript()<br>_Setter name:_ set_onOkScript(value)
 
 ### onCancelScript
 
@@ -138,11 +108,23 @@ _Getter name:_ get_onOkScript()<br>_Setter name:_ set_onOkScript(value)
 
 _Getter name:_ get_onCancelScript()<br>_Setter name:_ set_onCancelScript(value)
 
-### repositionMode
+### onHidden
 
- The Sys.Extended.UI.ModalPopupRepositionMode object that determines whether the modal popup should be repositioned on window resize or scroll 
+ A JSON definition of generic OnShowing Animation. Played before the Popup is hidden 
 
-_Getter name:_ get_repositionMode()<br>_Setter name:_ set_repositionMode(value)
+_Getter name:_ get_onHidden()<br>_Setter name:_ set_onHidden(value)
+
+### onHiding
+
+ A JSON definition of generic OnShowing Animation. Played before the Popup is being hidden 
+
+_Getter name:_ get_onHiding()<br>_Setter name:_ set_onHiding(value)
+
+### onOkScript
+
+ A script to run when the modal popup is dismissed by the element specified using the okControlID property 
+
+_Getter name:_ get_onOkScript()<br>_Setter name:_ set_onOkScript(value)
 
 ### onShowing
 
@@ -156,37 +138,71 @@ _Getter name:_ get_onShowing()<br>_Setter name:_ set_onShowing(value)
 
 _Getter name:_ get_onShown()<br>_Setter name:_ set_onShown(value)
 
-### onHiding
+### popupControlID
 
- A JSON definition of generic OnShowing Animation. Played before the Popup is being hidden 
+ ID of an element to display as a modal popup 
 
-_Getter name:_ get_onHiding()<br>_Setter name:_ set_onHiding(value)
+_Getter name:_ get_popupControlID()<br>_Setter name:_ set_popupControlID(value)
 
-### onHidden
+### popupDragHandleControlID
 
- A JSON definition of generic OnShowing Animation. Played before the Popup is hidden 
+ ID of an element to display as a drag handle for the modal popup 
 
-_Getter name:_ get_onHidden()<br>_Setter name:_ set_onHidden(value)
+_Getter name:_ get_popupDragHandleControlID()<br>_Setter name:_ set_popupDragHandleControlID(value)
+
+### repositionMode
+
+ The Sys.Extended.UI.ModalPopupRepositionMode object that determines whether the modal popup should be repositioned on window resize or scroll 
+
+_Getter name:_ get_repositionMode()<br>_Setter name:_ set_repositionMode(value)
+
+### x
+
+ The distance from the left side of the modal popup to the left border of the browser window in pixels 
+
+_Getter name:_ get_x()<br>_Setter name:_ set_x(value)
+
+### y
+
+ The distance from the top side of the modal popup to the top border of the browser window in pixels 
+
+_Getter name:_ get_y()<br>_Setter name:_ set_y(value)
 
 ## Client methods
-
-### show()
-
- Displays an element that is referenced by the PopupControlID property as a modal dialog box 
 
 ### disableTab()
 
  Changes tab indices so that tabbing moves focus only through the modal dialog box 
 
-### restoreTab()
-
- Restores tab indices from the page 
-
 ### hide()
 
  Hides an element that is referenced by the PopupControlID property 
 
+### restoreTab()
+
+ Restores tab indices from the page 
+
+### show()
+
+ Displays an element that is referenced by the PopupControlID property as a modal dialog box 
+
 ## Client events
+
+### hidden
+
+ Fires when the popup is hidden 
+
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Fires when the popup is being hidden 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
 
 ### showing
 
@@ -201,21 +217,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires when the popup is shown 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### hiding
-
- Fires when the popup is being hidden 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Fires when the popup is hidden 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
 
 

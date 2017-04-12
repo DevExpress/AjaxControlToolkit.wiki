@@ -56,41 +56,19 @@
 
 ## Client properties
 
-### onShow
-
- A JSON definition of a generic OnShow animation. 
-
-_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
-
-### onShowBehavior
-
- The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnShow animation behavior. 
-
-_Getter name:_ get_onShowBehavior()
-
-### onHide
-
- A JSON definition of a genericOnHide animation. 
-
-_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
-
-### onHideBehavior
-
- The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnHide animation behavior. 
-
-_Getter name:_ get_onHideBehavior()
-
-### popupElement
-
- Sys.UI.DomElement that acts as a popup and is displayed on hovering. 
-
-_Getter name:_ get_popupElement()<br>_Setter name:_ set_popupElement(value)
-
 ### hoverCssClass
 
  A CSS class used on hovering. 
 
 _Getter name:_ get_hoverCssClass()<br>_Setter name:_ set_hoverCssClass(value)
+
+### hoverDelay
+
+ A number representing a time delay after the mouse enters the target and before the popup is shown (in milliseconds). 
+
+_**Remarks:**_ _Default is 0._
+
+_Getter name:_ get_hoverDelay()<br>_Setter name:_ set_hoverDelay(value)
 
 ### offsetX
 
@@ -104,13 +82,29 @@ _Getter name:_ get_offsetX()<br>_Setter name:_ set_offsetX(value)
 
 _Getter name:_ get_offsetY()<br>_Setter name:_ set_offsetY(value)
 
-### popupPosition
+### onHide
 
- The Sys.Extended.UI.HoverMenuPopupPosition object that contains the location where the popup should be positioned relative to the target control. 
+ A JSON definition of a genericOnHide animation. 
 
-_**Remarks:**_ _Can be Left, Right, Top, Bottom, Center. Center is default_
+_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
 
-_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
+### onHideBehavior
+
+ The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnHide animation behavior. 
+
+_Getter name:_ get_onHideBehavior()
+
+### onShow
+
+ A JSON definition of a generic OnShow animation. 
+
+_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+
+### onShowBehavior
+
+ The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnShow animation behavior. 
+
+_Getter name:_ get_onShowBehavior()
 
 ### popDelay
 
@@ -120,25 +114,47 @@ _**Remarks:**_ _Default is 100._
 
 _Getter name:_ get_popDelay()<br>_Setter name:_ set_popDelay(value)
 
-### hoverDelay
+### popupElement
 
- A number representing a time delay after the mouse enters the target and before the popup is shown (in milliseconds). 
+ Sys.UI.DomElement that acts as a popup and is displayed on hovering. 
 
-_**Remarks:**_ _Default is 0._
+_Getter name:_ get_popupElement()<br>_Setter name:_ set_popupElement(value)
 
-_Getter name:_ get_hoverDelay()<br>_Setter name:_ set_hoverDelay(value)
+### popupPosition
+
+ The Sys.Extended.UI.HoverMenuPopupPosition object that contains the location where the popup should be positioned relative to the target control. 
+
+_**Remarks:**_ _Can be Left, Right, Top, Bottom, Center. Center is default_
+
+_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
 
 ## Client methods
-
-### onShow()
-
- Plays OnHide animation. 
 
 ### onHide()
 
  Plays OnHide animation. 
 
+### onShow()
+
+ Plays OnHide animation. 
+
 ## Client events
+
+### hidden
+
+ Fires after the hover menu is hidden. 
+
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Fires when the hover menu is being hidden. 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
 
 ### showing
 
@@ -153,21 +169,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires after the hover menu is shown. 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### hiding
-
- Fires when the hover menu is being hidden. 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Fires after the hover menu is hidden. 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
 
 

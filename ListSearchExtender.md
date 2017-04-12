@@ -45,17 +45,13 @@
 
 ## Client properties
 
-### onShow
+### isSorted
 
- A JSON definition of generic OnShow animation 
+ A Boolean value used to determine whether or not the list has been sorted upon population 
 
-_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+_**Remarks:**_ _True indicates that all values in the List are already sorted upon population_
 
-### onShowBehavior
-
- The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing generic OnShow animation behavior 
-
-_Getter name:_ get_onShowBehavior()
+_Getter name:_ get_isSorted()<br>_Setter name:_ set_isSorted(value)
 
 ### onHide
 
@@ -69,11 +65,17 @@ _Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
 
 _Getter name:_ get_onHideBehavior()
 
-### promptText
+### onShow
 
- Prompt text displayed when a user clicks the list 
+ A JSON definition of generic OnShow animation 
 
-_Getter name:_ get_promptText()<br>_Setter name:_ set_promptText(value)
+_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+
+### onShowBehavior
+
+ The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing generic OnShow animation behavior 
+
+_Getter name:_ get_onShowBehavior()
 
 ### promptCssClass
 
@@ -87,25 +89,11 @@ _Getter name:_ get_promptCssClass()<br>_Setter name:_ set_promptCssClass(value)
 
 _Getter name:_ get_promptPosition()<br>_Setter name:_ set_promptPosition(value)
 
-### raiseImmediateOnChange
+### promptText
 
- A Boolean value indicating whether or not the OnChange event should be raised as soon as the selected element is changed when the list loses focus or when a user hits Enter 
+ Prompt text displayed when a user clicks the list 
 
-_Getter name:_ get_raiseImmediateOnChange()<br>_Setter name:_ set_raiseImmediateOnChange(value)
-
-### queryTimeout
-
- The number indicating timeout in milliseconds upon which the search query will be cleared. Zero means no auto reset 
-
-_Getter name:_ get_queryTimeout()<br>_Setter name:_ set_queryTimeout(value)
-
-### isSorted
-
- A Boolean value used to determine whether or not the list has been sorted upon population 
-
-_**Remarks:**_ _True indicates that all values in the List are already sorted upon population_
-
-_Getter name:_ get_isSorted()<br>_Setter name:_ set_isSorted(value)
+_Getter name:_ get_promptText()<br>_Setter name:_ set_promptText(value)
 
 ### queryPattern
 
@@ -113,12 +101,24 @@ _Getter name:_ get_isSorted()<br>_Setter name:_ set_isSorted(value)
 
 _Getter name:_ get_queryPattern()<br>_Setter name:_ set_queryPattern(value)
 
+### queryTimeout
+
+ The number indicating timeout in milliseconds upon which the search query will be cleared. Zero means no auto reset 
+
+_Getter name:_ get_queryTimeout()<br>_Setter name:_ set_queryTimeout(value)
+
+### raiseImmediateOnChange
+
+ A Boolean value indicating whether or not the OnChange event should be raised as soon as the selected element is changed when the list loses focus or when a user hits Enter 
+
+_Getter name:_ get_raiseImmediateOnChange()<br>_Setter name:_ set_raiseImmediateOnChange(value)
+
 ## Client methods
-
-### onShow()
-
- Plays OnShow animation 
 
 ### onHide()
 
  Plays OnHide animation 
+
+### onShow()
+
+ Plays OnShow animation 

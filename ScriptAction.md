@@ -36,28 +36,28 @@
 
 | Name | Description |
 | --- | --- |
-| [get_script](#getscript) |  JavaScript to execute. <br> |
+| [script](#script) |  JavaScript code to execute. <br> |
 
 
 ## Client methods
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, script)](#ctortarget-duration-fps-script) | <br> |
+| [constructor(target, duration, fps, script)](#constructortarget-duration-fps-script) | <br> |
 | [doAction()](#doaction) |  Executes the script. <br> |
 
 
 ## Client properties
 
-### get_script
+### script
 
- JavaScript to execute. 
+ JavaScript code to execute. 
 
 _Getter name:_ get_script()<br>_Setter name:_ set_script(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, script)
+### constructor(target, duration, fps, script)
 
 
 

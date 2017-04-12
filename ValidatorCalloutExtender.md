@@ -45,59 +45,11 @@
 
 ## Client properties
 
-### onShow
-
- Generic OnShow animation for the ValidatorCallout extender 
-
-_**Remarks:**_ _The OnShow animation will be played each time the validation popup is displayed. The popup will be positioned correctly, but hidden. The animation can be used to display the popup along with any other visual effects. See Animation Reference for more details_
-
-_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
-
-### onShowBehavior
-
- Generic OnShow Animation's behavior 
-
-_Getter name:_ get_onShowBehavior()
-
-### onHide
-
- Generic OnHide animation for the ValidatorCallout extender 
-
-_**Remarks:**_ _The OnHide animation will be played each time the validation popup is hidden_
-
-_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
-
-### onHideBehavior
-
- Generic OnHide Animation's behavior 
-
-_Getter name:_ get_onHideBehavior()
-
-### warningIconImageUrl
-
- The path to a custom warning icon image 
-
-_Getter name:_ get_warningIconImageUrl()<br>_Setter name:_ set_warningIconImageUrl(value)
-
 ### closeImageUrl
 
  The path to a custom close image 
 
 _Getter name:_ get_closeImageUrl()<br>_Setter name:_ set_closeImageUrl(value)
-
-### width
-
- The width of the callout 
-
-_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
-
-### popupPosition
-
- Indicates where the ValidatorCallout popup should appear relatively to the control to validate 
-
-_**Remarks:**_ _Possible values: \* BottomLeft \* BottomRight \* TopLeft \* TopRight \* Left \* Right_
-
-_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
 
 ### cssClass
 
@@ -113,11 +65,55 @@ _Getter name:_ get_cssClass()<br>_Setter name:_ set_cssClass(value)
 
 _Getter name:_ get_highlightCssClass()<br>_Setter name:_ set_highlightCssClass(value)
 
+### onHide
+
+ Generic OnHide animation for the ValidatorCallout extender 
+
+_**Remarks:**_ _The OnHide animation will be played each time the validation popup is hidden_
+
+_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
+
+### onHideBehavior
+
+ Generic OnHide Animation's behavior 
+
+_Getter name:_ get_onHideBehavior()
+
+### onShow
+
+ Generic OnShow animation for the ValidatorCallout extender 
+
+_**Remarks:**_ _The OnShow animation will be played each time the validation popup is displayed. The popup will be positioned correctly, but hidden. The animation can be used to display the popup along with any other visual effects. See Animation Reference for more details_
+
+_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+
+### onShowBehavior
+
+ Generic OnShow Animation's behavior 
+
+_Getter name:_ get_onShowBehavior()
+
+### popupPosition
+
+ Indicates where the ValidatorCallout popup should appear relatively to the control to validate 
+
+_**Remarks:**_ _Possible values: \* BottomLeft \* BottomRight \* TopLeft \* TopRight \* Left \* Right_
+
+_Getter name:_ get_popupPosition()<br>_Setter name:_ set_popupPosition(value)
+
+### warningIconImageUrl
+
+ The path to a custom warning icon image 
+
+_Getter name:_ get_warningIconImageUrl()<br>_Setter name:_ set_warningIconImageUrl(value)
+
+### width
+
+ The width of the callout 
+
+_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
+
 ## Client methods
-
-### show()
-
- Shows the ValidatorCallout popup 
 
 ### hide()
 
@@ -126,3 +122,7 @@ _Getter name:_ get_highlightCssClass()<br>_Setter name:_ set_highlightCssClass(v
 ### isOpen()
 
  Determines whether the ValidatorCallout popup is opened 
+
+### show()
+
+ Shows the ValidatorCallout popup 

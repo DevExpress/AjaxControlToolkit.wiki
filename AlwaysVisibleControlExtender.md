@@ -57,18 +57,6 @@ _Getter name:_ get_horizontalOffset()<br>_Setter name:_ set_horizontalOffset(val
 
 _Getter name:_ get_horizontalSide()<br>_Setter name:_ set_horizontalSide(value)
 
-### verticalOffset
-
- A distance to the vertical edge of the browser in pixels from the same side of the target control. The default is 0 pixels. 
-
-_Getter name:_ get_verticalOffset()<br>_Setter name:_ set_verticalOffset(value)
-
-### verticalSide
-
- A vertical side of the browser to anchor the control against. The default is the Top side. 
-
-_Getter name:_ get_verticalSide()<br>_Setter name:_ set_verticalSide(value)
-
 ### scrollEffectDuration
 
  Length of the scrolling effectn seconds when the target control is repositioned. The default is 1 
@@ -81,6 +69,18 @@ _Getter name:_ get_scrollEffectDuration()<br>_Setter name:_ set_scrollEffectDura
 
 _Getter name:_ get_useAnimation()<br>_Setter name:_ set_useAnimation(value)
 
+### verticalOffset
+
+ A distance to the vertical edge of the browser in pixels from the same side of the target control. The default is 0 pixels. 
+
+_Getter name:_ get_verticalOffset()<br>_Setter name:_ set_verticalOffset(value)
+
+### verticalSide
+
+ A vertical side of the browser to anchor the control against. The default is the Top side. 
+
+_Getter name:_ get_verticalSide()<br>_Setter name:_ set_verticalSide(value)
+
 ## Methods
 
 ### EnsureValid()
@@ -89,18 +89,18 @@ _Getter name:_ get_useAnimation()<br>_Setter name:_ set_useAnimation(value)
 
 ## Client events
 
-### repositioning
-
- Fires before control reposition 
-
-_Add event handler method:_ add_repositioning(handler)<br>_Remove event handler method:_ remove_repositioning(handler)<br>_Raise event method:_ raise_repositioning()
-
-
-
 ### repositioned
 
  Fires after control reposition 
 
 _Add event handler method:_ add_repositioned(handler)<br>_Remove event handler method:_ remove_repositioned(handler)<br>_Raise event method:_ raise_repositioned()
+
+
+
+### repositioning
+
+ Fires before control reposition 
+
+_Add event handler method:_ add_repositioning(handler)<br>_Remove event handler method:_ remove_repositioning(handler)<br>_Raise event method:_ raise_repositioning()
 
 

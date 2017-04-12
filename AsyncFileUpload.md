@@ -78,47 +78,11 @@
 
 ## Client properties
 
-### hiddenField
-
- Stores the file path. 
-
-_Getter name:_ get_hiddenField()<br>_Setter name:_ set_hiddenField(value)
-
-### inputFile
-
- Inputs an element with type='file'. 
-
-_Getter name:_ get_inputFile()<br>_Setter name:_ set_inputFile(value)
-
-### innerTB
-
- An inner throbber. 
-
-_Getter name:_ get_innerTB()<br>_Setter name:_ set_innerTB(value)
-
-### postBackUrl
-
- Url that receives posted data relative to the form. 
-
-_Getter name:_ get_postBackUrl()<br>_Setter name:_ set_postBackUrl(value)
-
-### formName
-
- A name of the form. 
-
-_Getter name:_ get_formName()<br>_Setter name:_ set_formName(value)
-
 ### completeBackColor
 
  The control's background color on upload complete. The default value - 'Lime'. 
 
 _Getter name:_ get_completeBackColor()<br>_Setter name:_ set_completeBackColor(value)
-
-### uploadingBackColor
-
- The control's background color when uploading is in progress. The default value - 'White'. 
-
-_Getter name:_ get_uploadingBackColor()<br>_Setter name:_ set_uploadingBackColor(value)
 
 ### errorBackColor
 
@@ -126,11 +90,47 @@ _Getter name:_ get_uploadingBackColor()<br>_Setter name:_ set_uploadingBackColor
 
 _Getter name:_ get_errorBackColor()<br>_Setter name:_ set_errorBackColor(value)
 
+### formName
+
+ A name of the form. 
+
+_Getter name:_ get_formName()<br>_Setter name:_ set_formName(value)
+
+### hiddenField
+
+ Stores the file path. 
+
+_Getter name:_ get_hiddenField()<br>_Setter name:_ set_hiddenField(value)
+
+### innerTB
+
+ An inner throbber. 
+
+_Getter name:_ get_innerTB()<br>_Setter name:_ set_innerTB(value)
+
+### inputFile
+
+ Inputs an element with type='file'. 
+
+_Getter name:_ get_inputFile()<br>_Setter name:_ set_inputFile(value)
+
+### postBackUrl
+
+ Url that receives posted data relative to the form. 
+
+_Getter name:_ get_postBackUrl()<br>_Setter name:_ set_postBackUrl(value)
+
 ### throbber
 
  The control that is shown while the file is being uploaded. 
 
 _Getter name:_ get_throbber()<br>_Setter name:_ set_throbber(value)
+
+### uploadingBackColor
+
+ The control's background color when uploading is in progress. The default value - 'White'. 
+
+_Getter name:_ get_uploadingBackColor()<br>_Setter name:_ set_uploadingBackColor(value)
 
 ## Methods
 
@@ -168,14 +168,6 @@ _Params:_
 
 ## Client events
 
-### uploadStarted
-
- Occurs when file uploading starts. 
-
-_Add event handler method:_ add_uploadStarted(handler)<br>_Remove event handler method:_ remove_uploadStarted(handler)<br>_Raise event method:_ raise_uploadStarted()
-
-
-
 ### uploadComplete
 
  Occurs when file uploading is completed. 
@@ -189,5 +181,13 @@ _Add event handler method:_ add_uploadComplete(handler)<br>_Remove event handler
  Fires when file uploading encounters an error 
 
 _Add event handler method:_ add_uploadError(handler)<br>_Remove event handler method:_ remove_uploadError(handler)<br>_Raise event method:_ raise_uploadError()
+
+
+
+### uploadStarted
+
+ Occurs when file uploading starts. 
+
+_Add event handler method:_ add_uploadStarted(handler)<br>_Remove event handler method:_ remove_uploadStarted(handler)<br>_Raise event method:_ raise_uploadStarted()
 
 

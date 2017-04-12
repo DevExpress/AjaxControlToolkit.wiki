@@ -47,17 +47,23 @@
 
 ## Client properties
 
-### displayValues
+### baseLineColor
 
- Whether or not show series values. 
+ Color of a base line. 
 
-_Getter name:_ get_displayValues()<br>_Setter name:_ set_displayValues(value)
+_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
 
-### chartWidth
+### categoriesAxis
 
- Chart width in pixels. Default value is 300 
+ Comma-separated text for each category rendered below X axis 
 
-_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
+
+### categoryAxisLineColor
+
+ Color of a category axis line. 
+
+_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
 
 ### chartHeight
 
@@ -71,17 +77,11 @@ _Getter name:_ get_chartHeight()<br>_Setter name:_ set_chartHeight(value)
 
 _Getter name:_ get_chartTitle()<br>_Setter name:_ set_chartTitle(value)
 
-### categoriesAxis
+### chartTitleColor
 
- Comma-separated text for each category rendered below X axis 
+ Color of a chart title. 
 
-_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
-
-### clientSeries
-
- A list of series. 
-
-_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
 
 ### chartType
 
@@ -89,23 +89,29 @@ _Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
 
 _Getter name:_ get_chartType()<br>_Setter name:_ set_chartType(value)
 
+### chartWidth
+
+ Chart width in pixels. Default value is 300 
+
+_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+
+### clientSeries
+
+ A list of series. 
+
+_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+
+### displayValues
+
+ Whether or not show series values. 
+
+_Getter name:_ get_displayValues()<br>_Setter name:_ set_displayValues(value)
+
 ### theme
 
  A CSS file name for AreaChart. The default value is 'AreaChart'. 
 
 _Getter name:_ get_theme()<br>_Setter name:_ set_theme(value)
-
-### valueAxisLines
-
- Value axis lines count. The default value is 9. 
-
-_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)
-
-### chartTitleColor
-
- Color of a chart title. 
-
-_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
 
 ### valueAxisLineColor
 
@@ -113,17 +119,11 @@ _Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value
 
 _Getter name:_ get_valueAxisLineColor()<br>_Setter name:_ set_valueAxisLineColor(value)
 
-### categoryAxisLineColor
+### valueAxisLines
 
- Color of a category axis line. 
+ Value axis lines count. The default value is 9. 
 
-_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
-
-### baseLineColor
-
- Color of a base line. 
-
-_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
+_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)
 
 ## Client methods
 

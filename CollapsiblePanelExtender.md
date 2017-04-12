@@ -73,35 +73,17 @@
 
 ## Client properties
 
-### targetHeight
+### autoCollapse
 
- Wrap the height of the panel 
+ Whether to automatically collapse the target when the mouse is moved off of it 
 
-_Getter name:_ get_targetHeight()<br>_Setter name:_ set_targetHeight(value)
+_Getter name:_ get_autoCollapse()<br>_Setter name:_ set_autoCollapse(value)
 
-### targetWidth
+### autoExpand
 
- Wrap the width of the panel 
+ Whether to automatically expand the target when the mouse is moved over it 
 
-_Getter name:_ get_targetWidth()<br>_Setter name:_ set_targetWidth(value)
-
-### collapsed
-
- Whether or not the panel is collapsed 
-
-_Getter name:_ get_collapsed()<br>_Setter name:_ set_collapsed(value)
-
-### collapsedSize
-
- The size of the target, in pixels, when it is in the collapsed state 
-
-_Getter name:_ get_collapsedSize()<br>_Setter name:_ set_collapsedSize(value)
-
-### expandedSize
-
- The size of the target, in pixels, when it is in the expanded state 
-
-_Getter name:_ get_expandedSize()<br>_Setter name:_ set_expandedSize(value)
+_Getter name:_ get_autoExpand()<br>_Setter name:_ set_autoExpand(value)
 
 ### collapseControlID
 
@@ -109,11 +91,65 @@ _Getter name:_ get_expandedSize()<br>_Setter name:_ set_expandedSize(value)
 
 _Getter name:_ get_collapseControlID()<br>_Setter name:_ set_collapseControlID(value)
 
+### collapsed
+
+ Whether or not the panel is collapsed 
+
+_Getter name:_ get_collapsed()<br>_Setter name:_ set_collapsed(value)
+
+### collapsedImage
+
+ Path to an image to show in the element specified by ImageControlID when the target is collapsed 
+
+_Getter name:_ get_collapsedImage()<br>_Setter name:_ set_collapsedImage(value)
+
+### collapsedSize
+
+ The size of the target, in pixels, when it is in the collapsed state 
+
+_Getter name:_ get_collapsedSize()<br>_Setter name:_ set_collapsedSize(value)
+
+### collapsedText
+
+ Text to show in the element specified by TextLabelID when the target is collapsed. This text is also used as the alternate text of the image if ImageControlID has been provided 
+
+_Getter name:_ get_collapsedText()<br>_Setter name:_ set_collapsedText(value)
+
 ### expandControlID
 
  ID of the control used to expand the target when clicked 
 
 _Getter name:_ get_expandControlID()<br>_Setter name:_ set_expandControlID(value)
+
+### expandDirection
+
+ Direction the panel will expand and collapse (can be either "Vertical" or "Horizontal") 
+
+_Getter name:_ get_expandDirection()<br>_Setter name:_ set_expandDirection(value)
+
+### expandedImage
+
+ Path to an image to show in the element specified by ImageControlID when the target is expanded 
+
+_Getter name:_ get_expandedImage()<br>_Setter name:_ set_expandedImage(value)
+
+### expandedSize
+
+ The size of the target, in pixels, when it is in the expanded state 
+
+_Getter name:_ get_expandedSize()<br>_Setter name:_ set_expandedSize(value)
+
+### expandedText
+
+ Text to show in the element specified by TextLabelID when the target is expanded. This text is also used as the alternate text of the image if ImageControlID has been provided 
+
+_Getter name:_ get_expandedText()<br>_Setter name:_ set_expandedText(value)
+
+### imageControlID
+
+ ID of the <img> element where an icon indicating the collapsed status of the target will be placed 
+
+_Getter name:_ get_imageControlID()<br>_Setter name:_ set_imageControlID(value)
 
 ### scrollContents
 
@@ -127,65 +163,29 @@ _Getter name:_ get_scrollContents()<br>_Setter name:_ set_scrollContents(value)
 
 _Getter name:_ get_suppressPostBack()<br>_Setter name:_ set_suppressPostBack(value)
 
+### targetHeight
+
+ Wrap the height of the panel 
+
+_Getter name:_ get_targetHeight()<br>_Setter name:_ set_targetHeight(value)
+
+### targetWidth
+
+ Wrap the width of the panel 
+
+_Getter name:_ get_targetWidth()<br>_Setter name:_ set_targetWidth(value)
+
 ### textLabelID
 
  ID of the element where the "status text" for the target will be placed 
 
 _Getter name:_ get_textLabelID()<br>_Setter name:_ set_textLabelID(value)
 
-### expandedText
-
- Text to show in the element specified by TextLabelID when the target is expanded. This text is also used as the alternate text of the image if ImageControlID has been provided 
-
-_Getter name:_ get_expandedText()<br>_Setter name:_ set_expandedText(value)
-
-### collapsedText
-
- Text to show in the element specified by TextLabelID when the target is collapsed. This text is also used as the alternate text of the image if ImageControlID has been provided 
-
-_Getter name:_ get_collapsedText()<br>_Setter name:_ set_collapsedText(value)
-
-### imageControlID
-
- ID of the <img> element where an icon indicating the collapsed status of the target will be placed 
-
-_Getter name:_ get_imageControlID()<br>_Setter name:_ set_imageControlID(value)
-
-### expandedImage
-
- Path to an image to show in the element specified by ImageControlID when the target is expanded 
-
-_Getter name:_ get_expandedImage()<br>_Setter name:_ set_expandedImage(value)
-
-### collapsedImage
-
- Path to an image to show in the element specified by ImageControlID when the target is collapsed 
-
-_Getter name:_ get_collapsedImage()<br>_Setter name:_ set_collapsedImage(value)
-
-### autoExpand
-
- Whether to automatically expand the target when the mouse is moved over it 
-
-_Getter name:_ get_autoExpand()<br>_Setter name:_ set_autoExpand(value)
-
-### autoCollapse
-
- Whether to automatically collapse the target when the mouse is moved off of it 
-
-_Getter name:_ get_autoCollapse()<br>_Setter name:_ set_autoCollapse(value)
-
-### expandDirection
-
- Direction the panel will expand and collapse (can be either "Vertical" or "Horizontal") 
-
-_Getter name:_ get_expandDirection()<br>_Setter name:_ set_expandDirection(value)
-
 ## Client methods
 
-### togglePanel(eventObj)
+### collapsePanel(eventObj)
 
- Event handler to expand or collapse the panel (based on its current state) This is the public function that should be called instead of \_toggle if you wish to programmatically open and close the collapsible panel 
+ Collapse the panel. Public function that users should call if they wish to operate the collapsible panel programmatically 
 
 _Params:_
 
@@ -205,9 +205,9 @@ _Params:_
     * _Description:_ Event info
 
 
-### collapsePanel(eventObj)
+### togglePanel(eventObj)
 
- Collapse the panel. Public function that users should call if they wish to operate the collapsible panel programmatically 
+ Event handler to expand or collapse the panel (based on its current state) This is the public function that should be called instead of \_toggle if you wish to programmatically open and close the collapsible panel 
 
 _Params:_
 
@@ -218,11 +218,11 @@ _Params:_
 
 ## Client events
 
-### collapsing
+### collapseComplete
 
- Fires when control is collapsing 
+ Fires when collapse completes 
 
-_Add event handler method:_ add_collapsing(handler)<br>_Remove event handler method:_ remove_collapsing(handler)<br>_Raise event method:_ raise_collapsing()
+_Add event handler method:_ add_collapseComplete(handler)<br>_Remove event handler method:_ remove_collapseComplete(handler)<br>_Raise event method:_ raise_collapseComplete()
 
 
 
@@ -234,19 +234,19 @@ _Add event handler method:_ add_collapsed(handler)<br>_Remove event handler meth
 
 
 
-### collapseComplete
+### collapsing
 
- Fires when collapse completes 
+ Fires when control is collapsing 
 
-_Add event handler method:_ add_collapseComplete(handler)<br>_Remove event handler method:_ remove_collapseComplete(handler)<br>_Raise event method:_ raise_collapseComplete()
+_Add event handler method:_ add_collapsing(handler)<br>_Remove event handler method:_ remove_collapsing(handler)<br>_Raise event method:_ raise_collapsing()
 
 
 
-### expanding
+### expandComplete
 
- Fires when control is expanding 
+ Fires when expand completes 
 
-_Add event handler method:_ add_expanding(handler)<br>_Remove event handler method:_ remove_expanding(handler)<br>_Raise event method:_ raise_expanding()
+_Add event handler method:_ add_expandComplete(handler)<br>_Remove event handler method:_ remove_expandComplete(handler)<br>_Raise event method:_ raise_expandComplete()
 
 
 
@@ -258,10 +258,10 @@ _Add event handler method:_ add_expanded(handler)<br>_Remove event handler metho
 
 
 
-### expandComplete
+### expanding
 
- Fires when expand completes 
+ Fires when control is expanding 
 
-_Add event handler method:_ add_expandComplete(handler)<br>_Remove event handler method:_ remove_expandComplete(handler)<br>_Raise event method:_ raise_expandComplete()
+_Add event handler method:_ add_expanding(handler)<br>_Remove event handler method:_ remove_expanding(handler)<br>_Raise event method:_ raise_expanding()
 
 

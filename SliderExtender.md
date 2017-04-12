@@ -70,6 +70,24 @@
 
 ## Client properties
 
+### boundControlID
+
+ ID of the TextBox or Label that dynamically displays the slider's value 
+
+_Getter name:_ get_boundControlID()<br>_Setter name:_ set_boundControlID(value)
+
+### clientState
+
+ A client state 
+
+_Getter name:_ get_clientState()<br>_Setter name:_ set_clientState(value)
+
+### decimals
+
+ A number of decimal digits for the value 
+
+_Getter name:_ get_decimals()<br>_Setter name:_ set_decimals(value)
+
 ### dragDataType
 
  A slider drag data type 
@@ -88,65 +106,17 @@ _Getter name:_ dragMode()
 
 _Getter name:_ get_dropTargetElement()
 
-### value
-
- A slider current value 
-
-_Getter name:_ get_value()<br>_Setter name:_ set_value(value)
-
-### railCssClass
-
- A CSS class for the slider's rail 
-
-_Getter name:_ get_railCssClass()<br>_Setter name:_ set_railCssClass(value)
-
-### handleImageUrl
-
- The URL of an image to display as the slider's handle 
-
-_Getter name:_ get_handleImageUrl()<br>_Setter name:_ set_handleImageUrl(value)
-
-### handleCssClass
-
- A CSS class for the slider's handle 
-
-_Getter name:_ get_handleCssClass()<br>_Setter name:_ set_handleCssClass(value)
-
-### minimum
-
- Minimum value allowed 
-
-_Getter name:_ get_minimum()<br>_Setter name:_ set_minimum(value)
-
-### maximum
-
- Maximum value allowed 
-
-_Getter name:_ get_maximum()<br>_Setter name:_ set_maximum(value)
-
-### orientation
-
- Slider orientation 
-
-_Getter name:_ get_orientation()<br>_Setter name:_ set_orientation(value)
-
-### steps
-
- A number of discrete values inside the slider's range 
-
-_Getter name:_ get_steps()<br>_Setter name:_ set_steps(value)
-
-### decimals
-
- A number of decimal digits for the value 
-
-_Getter name:_ get_decimals()<br>_Setter name:_ set_decimals(value)
-
 ### enableHandleAnimation
 
  Enable/disable the handle animation 
 
 _Getter name:_ get_enableHandleAnimation()<br>_Setter name:_ set_enableHandleAnimation(value)
+
+### enableKeyboard
+
+ Determines if the slider will respond to arrow keys when it has focus 
+
+_Getter name:_ get_enableKeyboard()<br>_Setter name:_ set_enableKeyboard(value)
 
 ### handleAnimationDuration
 
@@ -154,11 +124,17 @@ _Getter name:_ get_enableHandleAnimation()<br>_Setter name:_ set_enableHandleAni
 
 _Getter name:_ get_handleAnimationDuration()<br>_Setter name:_ set_handleAnimationDuration(value)
 
-### boundControlID
+### handleCssClass
 
- ID of the TextBox or Label that dynamically displays the slider's value 
+ A CSS class for the slider's handle 
 
-_Getter name:_ get_boundControlID()<br>_Setter name:_ set_boundControlID(value)
+_Getter name:_ get_handleCssClass()<br>_Setter name:_ set_handleCssClass(value)
+
+### handleImageUrl
+
+ The URL of an image to display as the slider's handle 
+
+_Getter name:_ get_handleImageUrl()<br>_Setter name:_ set_handleImageUrl(value)
 
 ### length
 
@@ -166,11 +142,41 @@ _Getter name:_ get_boundControlID()<br>_Setter name:_ set_boundControlID(value)
 
 _Getter name:_ get_length()<br>_Setter name:_ set_length(value)
 
+### maximum
+
+ Maximum value allowed 
+
+_Getter name:_ get_maximum()<br>_Setter name:_ set_maximum(value)
+
+### minimum
+
+ Minimum value allowed 
+
+_Getter name:_ get_minimum()<br>_Setter name:_ set_minimum(value)
+
+### orientation
+
+ Slider orientation 
+
+_Getter name:_ get_orientation()<br>_Setter name:_ set_orientation(value)
+
+### railCssClass
+
+ A CSS class for the slider's rail 
+
+_Getter name:_ get_railCssClass()<br>_Setter name:_ set_railCssClass(value)
+
 ### raiseChangeOnlyOnMouseUp
 
  If true, fires the change event on the extended TextBox only when the left mouse button is released mouse button is released 
 
 _Getter name:_ get_raiseChangeOnlyOnMouseUp()<br>_Setter name:_ set_raiseChangeOnlyOnMouseUp(value)
+
+### steps
+
+ A number of discrete values inside the slider's range 
+
+_Getter name:_ get_steps()<br>_Setter name:_ set_steps(value)
 
 ### tooltipText
 
@@ -180,17 +186,11 @@ _**Remarks:**_ _The {0} placeholder in the text is replaced with the current val
 
 _Getter name:_ get_tooltipText()<br>_Setter name:_ set_tooltipText(value)
 
-### enableKeyboard
+### value
 
- Determines if the slider will respond to arrow keys when it has focus 
+ A slider current value 
 
-_Getter name:_ get_enableKeyboard()<br>_Setter name:_ set_enableKeyboard(value)
-
-### clientState
-
- A client state 
-
-_Getter name:_ get_clientState()<br>_Setter name:_ set_clientState(value)
+_Getter name:_ get_value()<br>_Setter name:_ set_value(value)
 
 ## Client methods
 
@@ -204,19 +204,19 @@ _Getter name:_ get_clientState()<br>_Setter name:_ set_clientState(value)
 
 ## Client events
 
+### slideEnd
+
+ Fires when sliding ends 
+
+_Add event handler method:_ add_slideEnd(handler)<br>_Remove event handler method:_ remove_slideEnd(handler)
+
+
+
 ### sliderInitialized
 
  Fires when the slider is initialized 
 
 _Add event handler method:_ add_sliderInitialized(handler)<br>_Remove event handler method:_ remove_sliderInitialized(handler)
-
-
-
-### valueChanged
-
- Fires when the slider value changes 
-
-_Add event handler method:_ add_valueChanged(handler)<br>_Remove event handler method:_ remove_valueChanged(handler)
 
 
 
@@ -228,10 +228,10 @@ _Add event handler method:_ add_slideStart(handler)<br>_Remove event handler met
 
 
 
-### slideEnd
+### valueChanged
 
- Fires when sliding ends 
+ Fires when the slider value changes 
 
-_Add event handler method:_ add_slideEnd(handler)<br>_Remove event handler method:_ remove_slideEnd(handler)
+_Add event handler method:_ add_valueChanged(handler)<br>_Remove event handler method:_ remove_valueChanged(handler)
 
 

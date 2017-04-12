@@ -64,17 +64,29 @@
 
 ## Client properties
 
-### displayValues
+### areaDataLabel
 
- Whether or not show series values. 
+ Enables you to set text/label that will be shown in the tooltip and describe a area data value 
 
-_Getter name:_ get_displayValues()<br>_Setter name:_ set_displayValues(value)
+_Getter name:_ get_areaDataLabel()<br>_Setter name:_ set_areaDataLabel(value)
 
-### chartWidth
+### baseLineColor
 
- Enables you to customize chart width 
+ Enables you to set a color of the chart's base lines 
 
-_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
+
+### categoriesAxis
+
+ Provides a set of values for the category axis to create a line chart 
+
+_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
+
+### categoryAxisLineColor
+
+ Enables you to set a color of category axis lines 
+
+_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
 
 ### chartHeight
 
@@ -88,17 +100,11 @@ _Getter name:_ get_chartHeight()<br>_Setter name:_ set_chartHeight(value)
 
 _Getter name:_ get_chartTitle()<br>_Setter name:_ set_chartTitle(value)
 
-### categoriesAxis
+### chartTitleColor
 
- Provides a set of values for the category axis to create a line chart 
+ Enables you to set a font color of the chart's title 
 
-_Getter name:_ get_categoriesAxis()<br>_Setter name:_ set_categoriesAxis(value)
-
-### clientSeries
-
- Provides a list of series 
-
-_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
 
 ### chartType
 
@@ -106,41 +112,29 @@ _Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
 
 _Getter name:_ get_chartType()<br>_Setter name:_ set_chartType(value)
 
+### chartWidth
+
+ Enables you to customize chart width 
+
+_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+
+### clientSeries
+
+ Provides a list of series 
+
+_Getter name:_ get_clientSeries()<br>_Setter name:_ set_clientSeries(value)
+
+### displayValues
+
+ Whether or not show series values. 
+
+_Getter name:_ get_displayValues()<br>_Setter name:_ set_displayValues(value)
+
 ### theme
 
  Enables you to control the appearance of a line chart with a CSS file 
 
 _Getter name:_ get_theme()<br>_Setter name:_ set_theme(value)
-
-### valueAxisLines
-
- Enables you to set interval size for a value axis line 
-
-_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)
-
-### chartTitleColor
-
- Enables you to set a font color of the chart's title 
-
-_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
-
-### valueAxisLineColor
-
- Enables you to set a color of a value axis line 
-
-_Getter name:_ get_valueAxisLineColor()<br>_Setter name:_ set_valueAxisLineColor(value)
-
-### categoryAxisLineColor
-
- Enables you to set a color of category axis lines 
-
-_Getter name:_ get_categoryAxisLineColor()<br>_Setter name:_ set_categoryAxisLineColor(value)
-
-### baseLineColor
-
- Enables you to set a color of the chart's base lines 
-
-_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
 
 ### tooltipBackgroundColor
 
@@ -148,23 +142,29 @@ _Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
 
 _Getter name:_ get_tooltipBackgroundColor()<br>_Setter name:_ set_tooltipBackgroundColor(value)
 
-### tooltipFontColor
-
- Enables you to set a font color of the tooltip box 
-
-_Getter name:_ get_tooltipFontColor()<br>_Setter name:_ set_tooltipFontColor(value)
-
 ### tooltipBorderColor
 
  Enables you to set a border color of the tooltip box 
 
 _Getter name:_ get_tooltipBorderColor()<br>_Setter name:_ set_tooltipBorderColor(value)
 
-### areaDataLabel
+### tooltipFontColor
 
- Enables you to set text/label that will be shown in the tooltip and describe a area data value 
+ Enables you to set a font color of the tooltip box 
 
-_Getter name:_ get_areaDataLabel()<br>_Setter name:_ set_areaDataLabel(value)
+_Getter name:_ get_tooltipFontColor()<br>_Setter name:_ set_tooltipFontColor(value)
+
+### valueAxisLineColor
+
+ Enables you to set a color of a value axis line 
+
+_Getter name:_ get_valueAxisLineColor()<br>_Setter name:_ set_valueAxisLineColor(value)
+
+### valueAxisLines
+
+ Enables you to set interval size for a value axis line 
+
+_Getter name:_ get_valueAxisLines()<br>_Setter name:_ set_valueAxisLines(value)
 
 ## Client methods
 
@@ -187,6 +187,10 @@ _Params:_
 
  Calculates label values for the value axis to display on the chart 
 
+### drawAxisValues()
+
+ Writes horizontal and vertical axis values of the chart 
+
 ### drawBackgroundHorizontalLines()
 
  Draws background horizontal lines of the chart 
@@ -203,14 +207,10 @@ _Params:_
 
  Draws legends of the chart 
 
-### drawAxisValues()
+### drawLines()
 
- Writes horizontal and vertical axis values of the chart 
+ Draws lines on the chart 
 
 ### initializeSVG()
 
  Creates SVG and its initial content 
-
-### drawLines()
-
- Draws lines on the chart 

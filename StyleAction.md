@@ -37,14 +37,14 @@
 | Name | Description |
 | --- | --- |
 | [attribute](#attribute) |  Style attribute to set (this must be in a JavaScript friendly format, i.e. backgroundColor instead of background-color). <br> |
-| [value](#value) |  Value to set the attribute. <br> |
+| [value](#value) |  The attribute's value. <br> |
 
 
 ## Client methods
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, attribute, value)](#ctortarget-duration-fps-attribute-value) | <br> |
+| [constructor(target, duration, fps, attribute, value)](#constructortarget-duration-fps-attribute-value) | <br> |
 | [doAction()](#doaction) |  Assigns the value to the style's attribute. <br> |
 
 
@@ -58,13 +58,13 @@ _Getter name:_ get_attribute()<br>_Setter name:_ set_attribute(value)
 
 ### value
 
- Value to set the attribute. 
+ The attribute's value. 
 
 _Getter name:_ get_value()<br>_Setter name:_ set_value(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, attribute, value)
+### constructor(target, duration, fps, attribute, value)
 
 
 

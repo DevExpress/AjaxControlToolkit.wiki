@@ -43,11 +43,13 @@
 
 ## Client properties
 
-### onClientCancel
+### confirmOnFormSubmit
 
- A string that contains a client script that executes when the Cancel button is clicked in the confirm dialog box. 
+ A Boolean value that specifies that the confirm dialog box should not be displayed until the form is submitted. 
 
-_Getter name:_ get_onClientCancel()<br>_Setter name:_ set_onClientCancel(value)
+_**Remarks:**_ _This is useful if a page contains ASP.NET validator controls and the confirm dialog box should be displayed only after all validation checks pass._
+
+_Getter name:_ get_confirmOnFormSubmit()<br>_Setter name:_ set_confirmOnFormSubmit(value)
 
 ### confirmText
 
@@ -57,19 +59,17 @@ _**Remarks:**_ _HTML entities can be used for a newline character._
 
 _Getter name:_ get_confirmText()<br>_Setter name:_ set_confirmText(value)
 
-### confirmOnFormSubmit
-
- A Boolean value that specifies that the confirm dialog box should not be displayed until the form is submitted. 
-
-_**Remarks:**_ _This is useful if a page contains ASP.NET validator controls and the confirm dialog box should be displayed only after all validation checks pass._
-
-_Getter name:_ get_confirmOnFormSubmit()<br>_Setter name:_ set_confirmOnFormSubmit(value)
-
 ### displayModalPopupID
 
  A string that contains the ID of the ModalPopupBehavior control for use instead of the default window.confirm dialog box. 
 
 _Getter name:_ get_displayModalPopupID()<br>_Setter name:_ set_displayModalPopupID(value)
+
+### onClientCancel
+
+ A string that contains a client script that executes when the Cancel button is clicked in the confirm dialog box. 
+
+_Getter name:_ get_onClientCancel()<br>_Setter name:_ set_onClientCancel(value)
 
 ### postBackScript
 
@@ -87,18 +87,18 @@ _**Remarks:**_ _Called in OnLoad by default, but can be called later if the Moda
 
 ## Client events
 
-### showing
-
- Fires when the control is being shown. 
-
-_Add event handler method:_ add_showing(handler)<br>_Remove event handler method:_ remove_showing(handler)<br>_Raise event method:_ raise_showing()
-
-
-
 ### hidden
 
  Fires when the control is hidden. 
 
 _Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### showing
+
+ Fires when the control is being shown. 
+
+_Add event handler method:_ add_showing(handler)<br>_Remove event handler method:_ remove_showing(handler)<br>_Raise event method:_ raise_showing()
 
 

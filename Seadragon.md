@@ -100,17 +100,11 @@
 
 ## Client properties
 
-### xmlPath
+### alwaysBlend
 
- An XML path 
+ Determines whether or not tiles should always blend in and out, not just when they're first loaded. Default is false 
 
-_Getter name:_ get_xmlPath()<br>_Setter name:_ set_xmlPath(value)
-
-### debugMode
-
- Determines whether or not the debug mode is enabled 
-
-_Getter name:_ get_debugMode()<br>_Setter name:_ set_debugMode(value)
+_Getter name:_ get_alwaysBlend()<br>_Setter name:_ set_alwaysBlend(value)
 
 ### animationTime
 
@@ -118,77 +112,17 @@ _Getter name:_ get_debugMode()<br>_Setter name:_ set_debugMode(value)
 
 _Getter name:_ get_animationTime()<br>_Setter name:_ set_animationTime(value)
 
-### blendTime
-
- The amount of time in seconds that new tiles take to blend from transparent to opaque. Default is 0.5 
-
-_Getter name:_ get_blendTime()<br>_Setter name:_ set_blendTime(value)
-
-### alwaysBlend
-
- Determines whether or not tiles should always blend in and out, not just when they're first loaded. Default is false 
-
-_Getter name:_ get_alwaysBlend()<br>_Setter name:_ set_alwaysBlend(value)
-
 ### autoHideControls
 
  Determines whether or not controls should be automatically hidden when a user moves the mouse away from the viewer and the image has stopped animating. Default is true 
 
 _Getter name:_ get_autoHideControl()<br>_Setter name:_ set_autoHideControl(value)
 
-### immediateRender
+### blendTime
 
- Determines whether or not the most appropriate tiles should always be rendered before any low-resolution tiles are rendered. The sharpening effect is lost, and instead a visible tiling effect occurs. Default is false 
+ The amount of time in seconds that new tiles take to blend from transparent to opaque. Default is 0.5 
 
-_Getter name:_ get_immediateRender()<br>_Setter name:_ set_immediateRender(value)
-
-### wrapHorizontal
-
- Determines whether or not the control uses horizontal wrapping 
-
-_Getter name:_ get_wrapHorizontal()<br>_Setter name:_ set_wrapHorizontal(value)
-
-### wrapVertical
-
- Determines whether or not the control uses vertical wrapping 
-
-_Getter name:_ get_wrapVertical()<br>_Setter name:_ set_wrapVertical(value)
-
-### minZoomDimension
-
- Minimum size (in screen pixels) of a dimension that can be obtained from zooming out. Default is 16 
-
-_Getter name:_ get_minZoomDimension()<br>_Setter name:_ set_minZoomDimension(value)
-
-### maxZoomPixelRatio
-
- Maximum pixel ratio (screen pixel to content pixel) that can be obtained from zooming in. Default is 4 
-
-_Getter name:_ get_maxZoomPixelRation()<br>_Setter name:_ set_maxZoomPixelRation(value)
-
-### visibilityRatio
-
- Minimum portion of the viewport that must show visible content in both dimensions. Default is 0.1 
-
-_Getter name:_ get_visibilityRatio()<br>_Setter name:_ set_visibilityRatio(value)
-
-### springStiffness
-
- Determines how sharply springs used for animations move. Default is 5.0 
-
-_Getter name:_ get_springStiffness()<br>_Setter name:_ set_springStiffness(value)
-
-### imageLoaderLimit
-
- Maximum number of concurrent image downloads that can be performed by each viewer. Default is 2 
-
-_Getter name:_ get_imageLoaderLimit()<br>_Setter name:_ set_imageLoaderLimit(value)
-
-### clickTimeThreshold
-
- Maximum number of milliseconds that can pass between a mousedown and mouseup for an action to be considered as a quick click. Default is 200 
-
-_Getter name:_ get_clickTimeThreshold()<br>_Setter name:_ set_clickTimeThreshold(value)
+_Getter name:_ get_blendTime()<br>_Setter name:_ set_blendTime(value)
 
 ### clickDistThreshold
 
@@ -196,17 +130,35 @@ _Getter name:_ get_clickTimeThreshold()<br>_Setter name:_ set_clickTimeThreshold
 
 _Getter name:_ get_clickDistThreshold()<br>_Setter name:_ set_clickDistThreshold(value)
 
-### zoomPerClick
+### clickTimeThreshold
 
- The factor by which images should zoom in on being clicked. Default is 2 
+ Maximum number of milliseconds that can pass between a mousedown and mouseup for an action to be considered as a quick click. Default is 200 
 
-_Getter name:_ get_zoomPerClick()<br>_Setter name:_ set_zoomPerClick(value)
+_Getter name:_ get_clickTimeThreshold()<br>_Setter name:_ set_clickTimeThreshold(value)
 
-### zoomPerSecond
+### controls
 
- The factor by which images should zoom in each second the zoom buttons are held down. Default is 2 
+ A list of controls 
 
-_Getter name:_ get_zoomPerSecond()<br>_Setter name:_ set_zoomPerSecond(value)
+_Getter name:_ get_controls()<br>_Setter name:_ set_controls(value)
+
+### debugMode
+
+ Determines whether or not the debug mode is enabled 
+
+_Getter name:_ get_debugMode()<br>_Setter name:_ set_debugMode(value)
+
+### imageLoaderLimit
+
+ Maximum number of concurrent image downloads that can be performed by each viewer. Default is 2 
+
+_Getter name:_ get_imageLoaderLimit()<br>_Setter name:_ set_imageLoaderLimit(value)
+
+### immediateRender
+
+ Determines whether or not the most appropriate tiles should always be rendered before any low-resolution tiles are rendered. The sharpening effect is lost, and instead a visible tiling effect occurs. Default is false 
+
+_Getter name:_ get_immediateRender()<br>_Setter name:_ set_immediateRender(value)
 
 ### maxImageCacheCount
 
@@ -214,11 +166,11 @@ _Getter name:_ get_zoomPerSecond()<br>_Setter name:_ set_zoomPerSecond(value)
 
 _Getter name:_ get_maxImageCacheCount()<br>_Setter name:_ set_maxImageCacheCount(value)
 
-### showNavigationControl
+### maxZoomPixelRatio
 
- Determines whether or not navigation buttons should be shown 
+ Maximum pixel ratio (screen pixel to content pixel) that can be obtained from zooming in. Default is 4 
 
-_Getter name:_ get_showNavigationControl()<br>_Setter name:_ set_showNavigationControl(value)
+_Getter name:_ get_maxZoomPixelRation()<br>_Setter name:_ set_maxZoomPixelRation(value)
 
 ### minPixelRatio
 
@@ -226,17 +178,17 @@ _Getter name:_ get_showNavigationControl()<br>_Setter name:_ set_showNavigationC
 
 _Getter name:_ get_minPixelRatio()<br>_Setter name:_ set_minPixelRatio(value)
 
+### minZoomDimension
+
+ Minimum size (in screen pixels) of a dimension that can be obtained from zooming out. Default is 16 
+
+_Getter name:_ get_minZoomDimension()<br>_Setter name:_ set_minZoomDimension(value)
+
 ### mouseNavEnabled
 
  Determines whether or not mouse navigation is enabled 
 
 _Getter name:_ get_mouseNavEnabled()<br>_Setter name:_ set_mouseNavEnabled(value)
-
-### controls
-
- A list of controls 
-
-_Getter name:_ get_controls()<br>_Setter name:_ set_controls(value)
 
 ### overlays
 
@@ -250,6 +202,54 @@ _Getter name:_ get_overlays()<br>_Setter name:_ set_overlays(value)
 
 _Getter name:_ get_prefixUrl()<br>_Setter name:_ set_prefixUrl(value)
 
+### showNavigationControl
+
+ Determines whether or not navigation buttons should be shown 
+
+_Getter name:_ get_showNavigationControl()<br>_Setter name:_ set_showNavigationControl(value)
+
+### springStiffness
+
+ Determines how sharply springs used for animations move. Default is 5.0 
+
+_Getter name:_ get_springStiffness()<br>_Setter name:_ set_springStiffness(value)
+
+### visibilityRatio
+
+ Minimum portion of the viewport that must show visible content in both dimensions. Default is 0.1 
+
+_Getter name:_ get_visibilityRatio()<br>_Setter name:_ set_visibilityRatio(value)
+
+### wrapHorizontal
+
+ Determines whether or not the control uses horizontal wrapping 
+
+_Getter name:_ get_wrapHorizontal()<br>_Setter name:_ set_wrapHorizontal(value)
+
+### wrapVertical
+
+ Determines whether or not the control uses vertical wrapping 
+
+_Getter name:_ get_wrapVertical()<br>_Setter name:_ set_wrapVertical(value)
+
+### xmlPath
+
+ An XML path 
+
+_Getter name:_ get_xmlPath()<br>_Setter name:_ set_xmlPath(value)
+
+### zoomPerClick
+
+ The factor by which images should zoom in on being clicked. Default is 2 
+
+_Getter name:_ get_zoomPerClick()<br>_Setter name:_ set_zoomPerClick(value)
+
+### zoomPerSecond
+
+ The factor by which images should zoom in each second the zoom buttons are held down. Default is 2 
+
+_Getter name:_ get_zoomPerSecond()<br>_Setter name:_ set_zoomPerSecond(value)
+
 ## Client methods
 
 ### getNavControl()
@@ -258,11 +258,19 @@ _Getter name:_ get_prefixUrl()<br>_Setter name:_ set_prefixUrl(value)
 
 ## Client events
 
-### open
+### animationend
 
- Fires when the viewer opens 
+ Fires when animation ends 
 
-_Add event handler method:_ add_open(handler)<br>_Remove event handler method:_ remove_open(handler)
+_Add event handler method:_ add_animationend(handler)<br>_Remove event handler method:_ remove_animationend(handler)
+
+
+
+### animationstart
+
+ Fires when animation starts 
+
+_Add event handler method:_ add_animationstart(handler)<br>_Remove event handler method:_ remove_animationstart(handler)
 
 
 
@@ -282,27 +290,19 @@ _Add event handler method:_ add_ignore(handler)<br>_Remove event handler method:
 
 
 
+### open
+
+ Fires when the viewer opens 
+
+_Add event handler method:_ add_open(handler)<br>_Remove event handler method:_ remove_open(handler)
+
+
+
 ### resize
 
  Fires on viewer resizing 
 
 _Add event handler method:_ add_resize(handler)<br>_Remove event handler method:_ remove_resize(handler)
-
-
-
-### animationstart
-
- Fires when animation starts 
-
-_Add event handler method:_ add_animationstart(handler)<br>_Remove event handler method:_ remove_animationstart(handler)
-
-
-
-### animationend
-
- Fires when animation ends 
-
-_Add event handler method:_ add_animationend(handler)<br>_Remove event handler method:_ remove_animationend(handler)
 
 
 
@@ -330,10 +330,6 @@ _Add event handler method:_ add_animationend(handler)<br>_Remove event handler m
 
  Returns viewport aspect ratio 
 
-### getContainerSize()
-
- Returns viewport container size 
-
 ### getBounds()
 
  Returns viewport bounds 
@@ -341,6 +337,10 @@ _Add event handler method:_ add_animationend(handler)<br>_Remove event handler m
 ### getCenter()
 
  Returns viewport center point 
+
+### getContainerSize()
+
+ Returns viewport container size 
 
 ### getZoom()
 

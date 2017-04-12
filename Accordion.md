@@ -44,6 +44,96 @@
 | ItemDataBound |  An event to raise when an item (i.e. Pane's Header or Content) is data bound <br> |
 
 
+## Client properties
+
+| Name | Description |
+| --- | --- |
+| [autoSize](#autosize) |  Controls how the Accordion changes its size to occupy space on a web page. <br> |
+| [fadeTransitions](#fadetransitions) |  True - to use the fading transition effect for Accordion panes, false - for standard transitions. <br> |
+| [framesPerSecond](#framespersecond) |  The number of steps per second in transition animations. The default value is 30 frames per second. <br> |
+| [headerCssClass](#headercssclass) |  The name of the CSS class applied to headers. <br> |
+| [headerSelectedCssClass](#headerselectedcssclass) |  The name of the CSS class applied to the selected header. <br> |
+| [requireOpenedPane](#requireopenedpane) |  True - to force the Accordion to always have one pane expanded, false - to enable end-users to close all panes. <br> |
+| [selectedIndex](#selectedindex) |  The index of a pane selected to display its content. <br> |
+| [suppressHeaderPostbacks](#suppressheaderpostbacks) |  A Boolean value specifying whether the Accordion control will not be interrupted by the default click event of the anchor tag specified in the header element's template. If set to true, this property prevents any client event handler that may interrupt the activity of the Accordion control. <br> |
+| [transitionDuration](#transitionduration) |  The number of milliseconds a transition effect takes to complete. The default value is 250ms. <br> |
+
+
+## Client methods
+
+| Name | Description |
+| --- | --- |
+| [addPane(header, content)](#addpaneheader-content) |  Creates a new Accordion pane and adds it to the Panes collection. The method provides references to the created pane's header and content DIVs. <br> |
+| [getCount()](#getcount) |  Returns the total number of panes. <br> |
+| [getPane(index)](#getpaneindex) |  Returns an Accordion pane specified by its index. If no index is provided, the currently selected pane is returned. <br> |
+
+
+## Client events
+
+| Name | Description |
+| --- | --- |
+| [selectedIndexChanged](#selectedindexchanged) |  Fires after a pane header is clicked and the Accordion changes the selected pane. <br> |
+| [selectedIndexChanging](#selectedindexchanging) |  Fires after a pane header is clicked but before the Accordion changes the selected pane. <br> |
+
+
+## Client properties
+
+### autoSize
+
+ Controls how the Accordion changes its size to occupy space on a web page. 
+
+_**Remarks:**_ _If set to None, the Accordion grows/shrinks vertically without restriction when its pane is expanded/collapsed; this can cause other elements on a web page to move up and down with it. If set to Limit, the Accordion never grows larger than the value specified by its Height property; this will cause the Accordion content to scroll if it is too large to be displayed. If set to Fill, the Accordion always keeps the same size as its Height property. This will cause the content to be expanded or shrunk if it isn't of the right size._
+
+_Getter name:_ get_autoSize()
+
+### fadeTransitions
+
+ True - to use the fading transition effect for Accordion panes, false - for standard transitions. 
+
+_Getter name:_ get_fadeTransitions()<br>_Setter name:_ set_fadeTransitions(value)
+
+### framesPerSecond
+
+ The number of steps per second in transition animations. The default value is 30 frames per second. 
+
+_Getter name:_ get_framesPerSecond()<br>_Setter name:_ set_framesPerSecond(value)
+
+### headerCssClass
+
+ The name of the CSS class applied to headers. 
+
+_Getter name:_ get_headerCssClass()<br>_Setter name:_ set_headerCssClass(value)
+
+### headerSelectedCssClass
+
+ The name of the CSS class applied to the selected header. 
+
+_Getter name:_ get_headerSelectedCssClass()<br>_Setter name:_ get_headerSelectedCssClass(value)
+
+### requireOpenedPane
+
+ True - to force the Accordion to always have one pane expanded, false - to enable end-users to close all panes. 
+
+_Getter name:_ get_requireOpenedPane()<br>_Setter name:_ set_requireOpenedPane(value)
+
+### selectedIndex
+
+ The index of a pane selected to display its content. 
+
+_Getter name:_ get_selectedIndex()<br>_Setter name:_ set_selectedIndex(value)
+
+### suppressHeaderPostbacks
+
+ A Boolean value specifying whether the Accordion control will not be interrupted by the default click event of the anchor tag specified in the header element's template. If set to true, this property prevents any client event handler that may interrupt the activity of the Accordion control. 
+
+_Getter name:_ get_suppressHeaderPostbacks()<br>_Setter name:_ set_suppressHeaderPostbacks(value)
+
+### transitionDuration
+
+ The number of milliseconds a transition effect takes to complete. The default value is 250ms. 
+
+_Getter name:_ get_transitionDuration()<br>_Setter name:_ set_transitionDuration(value)
+
 ## Methods
 
 ### DataBind()
@@ -59,4 +149,55 @@ _Params:_
 * **id**
     * _Type:_ String
     * _Description:_ ID of the control to find
+
+
+## Client methods
+
+### addPane(header, content)
+
+ Creates a new Accordion pane and adds it to the Panes collection. The method provides references to the created pane's header and content DIVs. 
+
+_Params:_
+
+* **header**
+    * _Type:_ Object
+    * _Description:_ header element of the new Accordion pane
+
+
+* **content**
+    * _Type:_ Object
+    * _Description:_ content element of the new Accordion pane
+
+
+### getCount()
+
+ Returns the total number of panes. 
+
+### getPane(index)
+
+ Returns an Accordion pane specified by its index. If no index is provided, the currently selected pane is returned. 
+
+_Params:_
+
+* **index**
+    * _Type:_ Number
+    * _Description:_ index of the desired Accordion pane. If the index is not provided, we use the currently selected index. In the event the provided index (or the currently selected index) is outside the bounds of the panes collection, we return null.
+
+
+## Client events
+
+### selectedIndexChanged
+
+ Fires after a pane header is clicked and the Accordion changes the selected pane. 
+
+_Add event handler method:_ add_selectedIndexChanged(handler)<br>_Remove event handler method:_ remove_selectedIndexChanged(handler)<br>_Raise event method:_ raise_selectedIndexChanged()
+
+
+
+### selectedIndexChanging
+
+ Fires after a pane header is clicked but before the Accordion changes the selected pane. 
+
+_Add event handler method:_ add_selectedIndexChanging(handler)<br>_Remove event handler method:_ remove_selectedIndexChanging(handler)<br>_Raise event method:_ raise_selectedIndexChanging()
+
 

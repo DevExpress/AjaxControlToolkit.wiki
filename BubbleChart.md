@@ -52,11 +52,35 @@
 
 ## Client properties
 
-### chartWidth
+### axislabelFontColor
 
- Enables you to customize the chart width. The default is 300 
+ Enables you to set the axis label font color. The default is \#000000 
 
-_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
+_Getter name:_ get_axislabelFontColor()<br>_Setter name:_ set_axislabelFontColor(value)
+
+### baseLineColor
+
+ Enables you to set the color of the base lines of the chart 
+
+_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
+
+### bubbleChartClientValues
+
+ A list of values. 
+
+_Getter name:_ get_bubbleChartClientValues()<br>_Setter name:_ set_bubbleChartClientValues(value)
+
+### bubbleLabel
+
+ Enables you to set the text/label that will be shown in the tooltip and describe a bubble value. 
+
+_Getter name:_ get_bubbleLabel()<br>_Setter name:_ set_bubbleLabel(value)
+
+### bubbleSizes
+
+ Enables you to set the number of different sizes of the bubbles 
+
+_Getter name:_ get_bubbleSizes()<br>_Setter name:_ set_bubbleSizes(value)
 
 ### chartHeight
 
@@ -70,11 +94,17 @@ _Getter name:_ get_chartHeight()<br>_Setter name:_ set_chartHeight(value)
 
 _Getter name:_ get_chartTitle()<br>_Setter name:_ set_chartTitle(value)
 
-### bubbleChartClientValues
+### chartTitleColor
 
- A list of values. 
+ A font color of the chart title. 
 
-_Getter name:_ get_bubbleChartClientValues()<br>_Setter name:_ set_bubbleChartClientValues(value)
+_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
+
+### chartWidth
+
+ Enables you to customize the chart width. The default is 300 
+
+_Getter name:_ get_chartWidth()<br>_Setter name:_ set_chartWidth(value)
 
 ### theme
 
@@ -82,59 +112,11 @@ _Getter name:_ get_bubbleChartClientValues()<br>_Setter name:_ set_bubbleChartCl
 
 _Getter name:_ get_theme()<br>_Setter name:_ set_theme(value)
 
-### yAxisLines
-
- Enables you to set interval size for the Y axis line of the chart. The default is 6 
-
-_Getter name:_ get_yAxisLines()<br>_Setter name:_ set_yAxisLines(value)
-
-### xAxisLines
-
- Enables you to set interval size for the X axis line of the chart. The default is 6 
-
-_Getter name:_ get_xAxisLines()<br>_Setter name:_ set_xAxisLines(value)
-
-### bubbleSizes
-
- Enables you to set the number of different sizes of the bubbles 
-
-_Getter name:_ get_bubbleSizes()<br>_Setter name:_ set_bubbleSizes(value)
-
-### chartTitleColor
-
- A font color of the chart title. 
-
-_Getter name:_ get_chartTitleColor()<br>_Setter name:_ set_chartTitleColor(value)
-
-### yAxisLineColor
-
- Enables you to set the color of the Y axis lines of the chart 
-
-_Getter name:_ get_yAxisLineColor()<br>_Setter name:_ set_yAxisLineColor(value)
-
-### xAxisLineColor
-
- Enables you to set the color of the X axis lines of the chart 
-
-_Getter name:_ get_xAxisLineColor()<br>_Setter name:_ set_xAxisLineColor(value)
-
-### baseLineColor
-
- Enables you to set the color of the base lines of the chart 
-
-_Getter name:_ get_baseLineColor()<br>_Setter name:_ set_baseLineColor(value)
-
 ### tooltipBackgroundColor
 
  Enables you to set a background color of the tooltip box. The default is \#FFFFFF 
 
 _Getter name:_ get_tooltipBackgroundColor()<br>_Setter name:_ set_tooltipBackgroundColor(value)
-
-### tooltipFontColor
-
- Enables you to set a font color of the tooltip box. The default is \#0E426C 
-
-_Getter name:_ get_tooltipFontColor()<br>_Setter name:_ set_tooptipFontColor(value)
 
 ### tooltipBorderColor
 
@@ -142,11 +124,29 @@ _Getter name:_ get_tooltipFontColor()<br>_Setter name:_ set_tooptipFontColor(val
 
 _Getter name:_ get_tooltipBorderColor()<br>_Setter name:_ set_tooltipBorderColor(value)
 
+### tooltipFontColor
+
+ Enables you to set a font color of the tooltip box. The default is \#0E426C 
+
+_Getter name:_ get_tooltipFontColor()<br>_Setter name:_ set_tooptipFontColor(value)
+
 ### xAxisLabel
 
  Enables you to set the text/label to describe what data is in XAxis. 
 
 _Getter name:_ get_xAxisLabel()<br>_Setter name:_ set_xAxisLabel(value)
+
+### xAxisLineColor
+
+ Enables you to set the color of the X axis lines of the chart 
+
+_Getter name:_ get_xAxisLineColor()<br>_Setter name:_ set_xAxisLineColor(value)
+
+### xAxisLines
+
+ Enables you to set interval size for the X axis line of the chart. The default is 6 
+
+_Getter name:_ get_xAxisLines()<br>_Setter name:_ set_xAxisLines(value)
 
 ### yAxisLabel
 
@@ -154,14 +154,14 @@ _Getter name:_ get_xAxisLabel()<br>_Setter name:_ set_xAxisLabel(value)
 
 _Getter name:_ get_yAxisLabel()<br>_Setter name:_ set_yAxisLabel(value)
 
-### bubbleLabel
+### yAxisLineColor
 
- Enables you to set the text/label that will be shown in the tooltip and describe a bubble value. 
+ Enables you to set the color of the Y axis lines of the chart 
 
-_Getter name:_ get_bubbleLabel()<br>_Setter name:_ set_bubbleLabel(value)
+_Getter name:_ get_yAxisLineColor()<br>_Setter name:_ set_yAxisLineColor(value)
 
-### axislabelFontColor
+### yAxisLines
 
- Enables you to set the axis label font color. The default is \#000000 
+ Enables you to set interval size for the Y axis line of the chart. The default is 6 
 
-_Getter name:_ get_axislabelFontColor()<br>_Setter name:_ set_axislabelFontColor(value)
+_Getter name:_ get_yAxisLines()<br>_Setter name:_ set_yAxisLines(value)

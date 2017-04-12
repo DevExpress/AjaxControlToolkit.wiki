@@ -44,31 +44,17 @@ _**Remarks:**_ _The default is .5._
 
 _Getter name:_ get_opacity()<br>_Setter name:_ set_opacity(value)
 
-### rounded
-
- A Boolean value that specifies whether or not corners of the target and drop shadow should be rounded. 
-
-_Getter name:_ get_rounded()<br>_Setter name:_ set_rounded(value)
-
 ### radius
 
  An integer that specifies the radius of rounded corners in pixels. 
 
 _Getter name:_ get_radius()<br>_Setter name:_ set_radius(value)
 
-### width
+### rounded
 
- An integer that specifies the drop shadow width in pixels. 
+ A Boolean value that specifies whether or not corners of the target and drop shadow should be rounded. 
 
-_**Remarks:**_ _The default is 5._
-
-_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
-
-### trackPositionDelay
-
- A number that specifies the length of the timer interval that is used when tracking the targer position. 
-
-_Getter name:_ get_trackPositionDelay()<br>_Setter name:_ set_trackPositionDelay(value)
+_Getter name:_ get_rounded()<br>_Setter name:_ set_rounded(value)
 
 ### trackPosition
 
@@ -77,6 +63,20 @@ _Getter name:_ get_trackPositionDelay()<br>_Setter name:_ set_trackPositionDelay
 _**Remarks:**_ _Set this property to true if the panel is absolutely positioned or if it might move at runtime. The default is false._
 
 _Getter name:_ get_trackPosition()<br>_Setter name:_ set_trackPosition(value)
+
+### trackPositionDelay
+
+ A number that specifies the length of the timer interval that is used when tracking the targer position. 
+
+_Getter name:_ get_trackPositionDelay()<br>_Setter name:_ set_trackPositionDelay(value)
+
+### width
+
+ An integer that specifies the drop shadow width in pixels. 
+
+_**Remarks:**_ _The default is 5._
+
+_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
 
 ## Client methods
 

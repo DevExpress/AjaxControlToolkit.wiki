@@ -68,36 +68,6 @@
 
 ## Client properties
 
-### onShow
-
- A JSON definition of generic OnShow Animation 
-
-_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
-
-### onShowBehavior
-
- Generic OnShow Animation behavior 
-
-_Getter name:_ get_onShowBehavior()
-
-### onHide
-
- A JSON definition of generic OnHide Animation 
-
-_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
-
-### onHideBehavior
-
- Generic OnHide Animation behavior 
-
-_Getter name:_ get_onHideBehavior()
-
-### popupControlID
-
- The ID of the control to display 
-
-_Getter name:_ get_popupControlID()<br>_Setter name:_ set_popupControlID(value)
-
 ### commitProperty
 
  The property of a control being extended that should be set with the result of the popup 
@@ -109,12 +79,6 @@ _Getter name:_ get_commitProperty()<br>_Setter name:_ set_commitProperty(value)
  An additional script to run after the result of the popup is set 
 
 _Getter name:_ get_commitScript()<br>_Setter name:_ set_commitScript(value)
-
-### position
-
- Determines where the popup should be positioned relative to the target control (Left, Right, Top, Bottom, or Center) 
-
-_Getter name:_ get_position()<br>_Setter name:_ set_position(value)
 
 ### extenderControlID
 
@@ -134,11 +98,47 @@ _Getter name:_ get_offsetX()<br>_Setter name:_ set_offsetX(value)
 
 _Getter name:_ get_offsetY()<br>_Setter name:_ set_offsetY(value)
 
+### onHide
+
+ A JSON definition of generic OnHide Animation 
+
+_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
+
+### onHideBehavior
+
+ Generic OnHide Animation behavior 
+
+_Getter name:_ get_onHideBehavior()
+
+### onShow
+
+ A JSON definition of generic OnShow Animation 
+
+_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+
+### onShowBehavior
+
+ Generic OnShow Animation behavior 
+
+_Getter name:_ get_onShowBehavior()
+
+### popupControlID
+
+ The ID of the control to display 
+
+_Getter name:_ get_popupControlID()<br>_Setter name:_ set_popupControlID(value)
+
 ### popupVisible
 
  Determines whether or not the popup is visible 
 
 _Getter name:_ get_popupVisible()
+
+### position
+
+ Determines where the popup should be positioned relative to the target control (Left, Right, Top, Bottom, or Center) 
+
+_Getter name:_ get_position()<br>_Setter name:_ set_position(value)
 
 ## Methods
 
@@ -172,23 +172,39 @@ _Params:_
 
 ## Client methods
 
-### showPopup()
-
- Shows the popup 
-
 ### hidePopup()
 
  Hides the popup 
-
-### onShow()
-
- Plays OnShow animation 
 
 ### onHide()
 
  Plays OnHide animation 
 
+### onShow()
+
+ Plays OnShow animation 
+
+### showPopup()
+
+ Shows the popup 
+
 ## Client events
+
+### hidden
+
+ Firs after the popup is hidden 
+
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Fires when the popup is being hidden 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
 
 ### showing
 
@@ -203,21 +219,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires after the popup is shown 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### hiding
-
- Fires when the popup is being hidden 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Firs after the popup is hidden 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
 
 

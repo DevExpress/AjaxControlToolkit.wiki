@@ -36,7 +36,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps)](#ctortarget-duration-fps) | <br> |
+| [constructor(target, duration, fps)](#constructortarget-duration-fps) | <br> |
 | [doAction()](#doaction) |  The doAction method must be implemented by all actions. <br> |
 | [getAnimatedValue()](#getanimatedvalue) |  Empty implementation of required abstract method. <br> |
 | [onEnd()](#onend) |  Calls the doAction method when the animation completes. <br> |
@@ -45,7 +45,7 @@
 
 ## Client methods
 
-### .ctor(target, duration, fps)
+### constructor(target, duration, fps)
 
 
 
@@ -66,10 +66,6 @@ _Params:_
     * _Description:_ Number of steps per second. The default is 25.
 
 
-### onEnd()
-
- Calls the doAction method when the animation completes. 
-
 ### doAction()
 
  The doAction method must be implemented by all actions. 
@@ -77,6 +73,10 @@ _Params:_
 ### getAnimatedValue()
 
  Empty implementation of required abstract method. 
+
+### onEnd()
+
+ Calls the doAction method when the animation completes. 
 
 ### setValue()
 

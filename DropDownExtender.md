@@ -64,48 +64,6 @@
 
 ## Client properties
 
-### onShow
-
- A JSON definition of a generic OnShow animation. 
-
-_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
-
-### onShowBehavior
-
- The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnShow animation behavior. 
-
-_Getter name:_ get_onShowBehaior()
-
-### onHide
-
- A JSON definition of a generic OnHide animation. 
-
-_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
-
-### onHideBehavior
-
- The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnHide animation behavior. 
-
-_Getter name:_ get_onHideBehavior()
-
-### dropDownControl
-
- A drop-down control. 
-
-_Getter name:_ get_dropDownControl()<br>_Setter name:_ set_dropDownControl(value)
-
-### highlightBorderColor
-
- TThe highlighted border color of the DropDown control. 
-
-_Getter name:_ get_highlightBorderColor()<br>_Setter name:_ set_highlightBorderColor(value)
-
-### highlightBackgroundColor
-
- The highlighted background color of the DropDown control. 
-
-_Getter name:_ get_highlightBackgroundColor()<br>_Setter name:_ set_highlightBackgroundColor(value)
-
 ### dropArrowBackgroundColor
 
  The arrow's background color of the DropDown control. 
@@ -124,11 +82,23 @@ _Getter name:_ get_dropArrowImageUrl()<br>_Setter name:_ set_dropArrowImageUrl(v
 
 _Getter name:_ get_dropArrowWidth()<br>_Setter name:_ set_dropArrowWidth(value)
 
-### isOver
+### dropDownControl
 
- A Boolean value that specifies whether or not the cursor is over the DropDown control. 
+ A drop-down control. 
 
-_Getter name:_ get_isOver()
+_Getter name:_ get_dropDownControl()<br>_Setter name:_ set_dropDownControl(value)
+
+### highlightBackgroundColor
+
+ The highlighted background color of the DropDown control. 
+
+_Getter name:_ get_highlightBackgroundColor()<br>_Setter name:_ set_highlightBackgroundColor(value)
+
+### highlightBorderColor
+
+ TThe highlighted border color of the DropDown control. 
+
+_Getter name:_ get_highlightBorderColor()<br>_Setter name:_ set_highlightBorderColor(value)
 
 ### isOpen
 
@@ -136,25 +106,95 @@ _Getter name:_ get_isOver()
 
 _Getter name:_ get_isOpen()
 
+### isOver
+
+ A Boolean value that specifies whether or not the cursor is over the DropDown control. 
+
+_Getter name:_ get_isOver()
+
+### onHide
+
+ A JSON definition of a generic OnHide animation. 
+
+_Getter name:_ get_onHide()<br>_Setter name:_ set_onHide(value)
+
+### onHideBehavior
+
+ The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnHide animation behavior. 
+
+_Getter name:_ get_onHideBehavior()
+
+### onShow
+
+ A JSON definition of a generic OnShow animation. 
+
+_Getter name:_ get_onShow()<br>_Setter name:_ set_onShow(value)
+
+### onShowBehavior
+
+ The Sys.Extended.UI.Animation.GenericAnimationBehavior object containing the generic OnShow animation behavior. 
+
+_Getter name:_ get_onShowBehaior()
+
 ## Client methods
-
-### show()
-
- Shows a drop-down list. 
 
 ### hide()
 
  Hides a drop-down list. 
 
-### onShow()
-
- Plays OnShow animation. 
-
 ### onHide()
 
  Play OnHide animation. 
 
+### onShow()
+
+ Plays OnShow animation. 
+
+### show()
+
+ Shows a drop-down list. 
+
 ## Client events
+
+### hidden
+
+ Fires after the control is hidden. 
+
+_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
+
+
+
+### hiding
+
+ Fires when the control is being hidden. 
+
+_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
+
+
+
+### hoverOut
+
+ Fires on hovering out of the control. 
+
+_Add event handler method:_ add_hoverOut(handler)<br>_Remove event handler method:_ remove_hoverOut(handler)<br>_Raise event method:_ raise_hoverOut()
+
+
+
+### hoverOver
+
+ Fires on hovering over the control. 
+
+_Add event handler method:_ add_hoverOver(handler)<br>_Remove event handler method:_ remove_hoverOver(handler)<br>_Raise event method:_ raise_hoverOver()
+
+
+
+### popup
+
+ Fires when the popup is shown. 
+
+_Add event handler method:_ add_popup(handler)<br>_Remove event handler method:_ remove_popup(handler)<br>_Raise event method:_ raise_popup()
+
+
 
 ### showing
 
@@ -169,45 +209,5 @@ _Add event handler method:_ add_showing(handler)<br>_Remove event handler method
  Fires after the control is shown. 
 
 _Add event handler method:_ add_shown(handler)<br>_Remove event handler method:_ remove_shown(handler)<br>_Raise event method:_ raise_shown()
-
-
-
-### popup
-
- Fires when the popup is shown. 
-
-_Add event handler method:_ add_popup(handler)<br>_Remove event handler method:_ remove_popup(handler)<br>_Raise event method:_ raise_popup()
-
-
-
-### hiding
-
- Fires when the control is being hidden. 
-
-_Add event handler method:_ add_hiding(handler)<br>_Remove event handler method:_ remove_hiding(handler)<br>_Raise event method:_ raise_hiding()
-
-
-
-### hidden
-
- Fires after the control is hidden. 
-
-_Add event handler method:_ add_hidden(handler)<br>_Remove event handler method:_ remove_hidden(handler)<br>_Raise event method:_ raise_hidden()
-
-
-
-### hoverOver
-
- Fires on hovering over the control. 
-
-_Add event handler method:_ add_hoverOver(handler)<br>_Remove event handler method:_ remove_hoverOver(handler)<br>_Raise event method:_ raise_hoverOver()
-
-
-
-### hoverOut
-
- Fires on hovering out of the control. 
-
-_Add event handler method:_ add_hoverOut(handler)<br>_Remove event handler method:_ remove_hoverOut(handler)<br>_Raise event method:_ raise_hoverOut()
 
 

@@ -50,6 +50,12 @@
 
 ## Client properties
 
+### cacheDynamicResults
+
+ A Boolean value that specifies whether or not the results of the target element population should be cached and not fetched again after the first load. 
+
+_Getter name:_ get_cacheDynamicResults()<br>_Setter name:_ set_cacheDynamicResults(value)
+
 ### clearContentsDuringUpdate
 
  A Boolean value that specifies whether or the target content should be cleared when the update begins. 
@@ -62,11 +68,23 @@ _Getter name:_ get_clearContentsDuringUpdate()<br>_Setter name:_ set_clearConten
 
 _Getter name:_ get_contextKey()<br>_Setter name:_ set_contextKey(value)
 
+### customScript
+
+ The script to invoke instead of calling a Web service or page method. 
+
+_Getter name:_ get_customScript()<br>_Setter name:_ set_customScript(value)
+
 ### populateTriggerID
 
  TA name of an element that can be clicked to trigger the target element population. 
 
 _Getter name:_ get_populateTriggerID()<br>_Setter name:_ set_populateTriggerID(value)
+
+### serviceMethod
+
+ The method name to call on the Web service or a page. 
+
+_Getter name:_ get_serviceMethod()<br>_Setter name:_ set_serviceMethod(value)
 
 ### servicePath
 
@@ -76,29 +94,11 @@ _**Remarks:**_ _This property is optional. If the ServicePath property is not se
 
 _Getter name:_ get_servicePath()<br>_Setter name:_ set_servicePath(value)
 
-### serviceMethod
-
- The method name to call on the Web service or a page. 
-
-_Getter name:_ get_serviceMethod()<br>_Setter name:_ set_serviceMethod(value)
-
-### cacheDynamicResults
-
- A Boolean value that specifies whether or not the results of the target element population should be cached and not fetched again after the first load. 
-
-_Getter name:_ get_cacheDynamicResults()<br>_Setter name:_ set_cacheDynamicResults(value)
-
 ### updatingCssClass
 
  The name of the CSS class to apply to the target during asynchronous calls. 
 
 _Getter name:_ get_updatingCssClass()<br>_Setter name:_ set_updatingCssClass(value)
-
-### customScript
-
- The script to invoke instead of calling a Web service or page method. 
-
-_Getter name:_ get_customScript()<br>_Setter name:_ set_customScript(value)
 
 ## Client methods
 
@@ -128,18 +128,18 @@ _Params:_
 
 ## Client events
 
-### populating
-
- Fires when populating starts. 
-
-_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
-
-
-
 ### populated
 
  Fires when populating ends. 
 
 _Add event handler method:_ add_populated(handler)<br>_Remove event handler method:_ remove_populated(handler)<br>_Raise event method:_ raise_populated()
+
+
+
+### populating
+
+ Fires when populating starts. 
+
+_Add event handler method:_ add_populating(handler)<br>_Remove event handler method:_ remove_populating(handler)<br>_Raise event method:_ raise_populating()
 
 
