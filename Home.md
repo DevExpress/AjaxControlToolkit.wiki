@@ -36,7 +36,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 
 _Google Chrome, Opera, FireFox, and Safari apply updates automatically, thus there are no configuration recommendations for these browsers_
 
-## Reference [v16.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/16.1.1)
+## Reference [v17.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/17.1.1)
 
 Controls:
 * [[Accordion]]
