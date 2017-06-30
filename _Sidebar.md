@@ -18,6 +18,7 @@
 Controls:
 * [[Accordion]]
 * [[AjaxFileUpload]]
+  * [[Setup|AjaxFileUpload setup]]
 * [[AreaChart]]
 * [[AsyncFileUpload]]
 * [[BarChart]]
