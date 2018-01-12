@@ -9,6 +9,7 @@
 | Name | Description |
 | --- | --- |
 | Category |  A category of this DropDownList (used when communicating with the helper web service). <br> |
+| ClearSelectedItemOnParentChange |  Always clear selected item when parent value changes. <br> |
 | ContextKey |  User/page specific context provided to an optional overload of the web method described by ServiceMethod/ServicePath. If the context key is used, it should have the same signature with an additional parameter named contextKey of the sting type. <br> |
 | EmptyText |  Optional text for an option displayed when the list is empty. <br> |
 | EmptyValue |  An optional value for an option displayed when the list is empty. <br> |
@@ -38,6 +39,7 @@
 | Name | Description |
 | --- | --- |
 | [category](#category) |  A string containing a category of this dropdown. <br> |
+| [clearSelectedItemOnParentChange](#clearselecteditemonparentchange) |  Always clear selected item when parent value changes. <br> |
 | [contextKey](#contextkey) |  A string containing user or page-specific context provided to an optional overload of the Web method described by ServiceMethod or ServicePath. <br> |
 | [emptyText](#emptytext) |  A string containing text for an option displayed when the list is empty. <br> |
 | [emptyValue](#emptyvalue) |  A string containing a value for an option displayed when the list is empty. <br> |
@@ -69,6 +71,12 @@
  A string containing a category of this dropdown. 
 
 _Getter name:_ get_category()<br>_Setter name:_ set_category(value)
+
+### clearSelectedItemOnParentChange
+
+ Always clear selected item when parent value changes. 
+
+_Getter name:_ get_clearSelectedItemOnParentChange()<br>_Setter name:_ set_clearSelectedItemOnParentChange(value)
 
 ### contextKey
 

@@ -14,7 +14,7 @@
 | DynamicServicePath |  The URL of the web service to call <br> |
 | Enabled |  Determines whether or not to display a tab for the TabPanel by default <br>_**Remarks:**_ _This can be changed on the client side_ |
 | HeaderTemplate |  TemplateInstance.Single ITemplate to use to render the header <br> |
-| HeaderText |  Text to display in the tab <br> _**Remarks:**_ _This property renders HTML to a page. Encode this property value as a plain text if the source of a value is not trusted to avoid XSS attacks_|
+| HeaderText |  Text to display in the tab <br>_**Remarks:**_ _This property renders HTML to a page. Encode this property value as a plain text if the source of the value is not trusted to avoid XSS attacks_ |
 | OnClientClick |  The name of a JavaScript function to attach to the tab's client-side Click event <br> |
 | OnClientPopulated |  A handler to attach to the client-side populated event <br> |
 | OnClientPopulating |  A handler to attach to the client-side populating event <br> |
