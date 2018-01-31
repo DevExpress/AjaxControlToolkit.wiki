@@ -28,7 +28,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 
 ## Browser support
 
-* Internet Explorer 8+ ((with the proper [Document mode](https://msdn.microsoft.com/en-us/library/ff405803(v=vs.85).aspx) applied))
+* Internet Explorer 8+ (with the proper [Document mode](https://msdn.microsoft.com/en-us/library/ff405803(v=vs.85).aspx) applied)
 * Google Chrome - most recent stable version
 * Opera - most recent stable version
 * Mozilla Firefox - most recent stable version
