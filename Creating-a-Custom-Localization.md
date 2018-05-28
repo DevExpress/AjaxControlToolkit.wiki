@@ -1,5 +1,5 @@
 In this tutorial, you will learn how to add custom localization to AJAX Control Toolkit.
-To learn how to install the toolkit, see the [Step-by-Step Installation Guide] page.
+To learn how to install the toolkit, see the [[Step-by-Step Installation Guide]] page.
 
 ### Add JavaScript files with localization resources
 
