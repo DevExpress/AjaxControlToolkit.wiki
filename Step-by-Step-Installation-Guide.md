@@ -36,6 +36,10 @@
 
 * Open an .aspx page and register assembly for this page:
 
+  ```
+  <%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
+  ```
+
 [[images/Screenshot_RegisterAssembly.jpg]]
 
 **Note**: TagPrefix can be changed according to your needs.
