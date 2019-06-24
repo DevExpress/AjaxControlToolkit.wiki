@@ -13,7 +13,7 @@
 * [[Creating a Custom Control]]
 * [[Design Standards]]
 
-### Reference [v18.1.1](https://github.com/DevExpress/AjaxControlToolkit/releases/tag/18.1.1)
+### Reference
 
 Controls:
 * [[Accordion]]
