@@ -15,7 +15,7 @@
 | IsInFileUploadPostBack |  This will be true when a postback will be performed from the control. This can be used to avoid execution of unnecessary code during a partial postback. The default is false. <br>_**Remarks:**_ _Deprecated. Always false._ |
 | MaxFileSize |  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. The default is 0. <br> |
 | MaximumNumberOfFiles |  A maximum number of files in an upload queue. The default is 10. <br> |
-| Mode |  How AjaxFileUpload displays a progress bar. The default is Auto. <br> |
+| Mode |  Specifies how AjaxFileUpload uploads files. If set to Auto or Client and the client browser supports HTML 5, AjaxFileUpload uploads files using AJAX requests. If set to Server or the browser does not support HTML 5, AjaxFileUpload uploads files by posting the HTML form. The default is Auto. <br> |
 | OnClientUploadComplete |  The name of a JavaScript function executed on the client side after a file is uploaded successfully. <br> |
 | OnClientUploadCompleteAll |  The client script that executes when all of files in queue uploaded, or when user hits Cancel button to stop uploading <br> |
 | OnClientUploadError |  The name of a JavaScript function executed on the client side if the file upload failed. <br> |
@@ -53,7 +53,7 @@
 | [enabled](#enabled) |  Whether the control is enabled. <br> |
 | [maxFileSize](#maxfilesize) |  The maximum size of a file to be uploaded in Kbytes. A non-positive value means the size is unlimited. <br> |
 | [maximumNumberOfFiles](#maximumnumberoffiles) |  A maximum number of files in an upload queue. Default value is 10. <br> |
-| [mode](#mode) |  How AjaxFileUpload displays a progress bar. <br> |
+| [mode](#mode) |  Specifies how AjaxFileUpload uploads files. If set to Auto or Client and the client browser supports HTML 5, AjaxFileUpload uploads files using AJAX requests. If set to Server or the browser does not support HTML 5, AjaxFileUpload uploads files by posting the HTML form. The default is Auto. <br> |
 | [postBackUrl](#postbackurl) |  A url of the page where the control is located. <br> |
 | [serverPollingSupport](#serverpollingsupport) |  Whether or not AjaxFileUpload supports server polling. <br> |
 | [throbber](#throbber) |  A control that is shown while a file is uploading. The throbber image is displayed for browsers that do not support the HTML5 File API or server-side polling. <br> |
@@ -144,7 +144,7 @@ _Getter name:_ get_maximumNumberOfFiles()<br>_Setter name:_ set_maximumNumberOfF
 
 ### mode
 
- How AjaxFileUpload displays a progress bar. 
+ Specifies how AjaxFileUpload uploads files. If set to Auto or Client and the client browser supports HTML 5, AjaxFileUpload uploads files using AJAX requests. If set to Server or the browser does not support HTML 5, AjaxFileUpload uploads files by posting the HTML form. The default is Auto. 
 
 _Getter name:_ get_mode()<br>_Setter name:_ set_mode(value)
 
